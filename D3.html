@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="ko" class=""><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D3 수술 예방 항생제 표</title>
+<style>
+@font-face{font-family:"Noto Sans KR";src:url("file:///C:/Windows/Fonts/NotoSansKR-VF.ttf");font-weight:100 900}
+@font-face{font-family:"Noto Serif KR";src:url("file:///C:/Windows/Fonts/NotoSerifKR-VF.ttf");font-weight:200 900}
+:root{--ac:#6b4f2a;--ink:#1d1d1f;--mut:#5b6470;--rule:#c9cfd6;--bg:#f5f7f9;
+  --red:#c0392b;--org:#d35400;--blu:#1f5fbf;--grn:#2e8b57;--wrn:#b7791f}
+@page{size:182mm 257mm;margin:20mm 16mm 22mm 21mm;
+  @bottom-right{content:counter(page);font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}}
+@page :left{margin:20mm 21mm 22mm 16mm;
+  @top-left{content:"D. 부록";font:500 7.5pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}
+  @bottom-left{content:counter(page);font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}
+  @bottom-right{content:none}}
+@page :right{@top-right{content:"D3  수술 예방 항생제 표";font:500 7.5pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}}
+@page :first{@top-right{content:none}@top-left{content:none}
+  @right-top{content:"D3";background:#6b4f2a;color:#fff;font:800 10pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center;vertical-align:middle;width:11mm;height:24mm;margin:22mm 0 0 5mm;border-radius:2mm 0 0 2mm}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font:400 9.2pt/1.62 "Noto Sans KR",sans-serif;color:var(--ink);
+  font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:break-word;orphans:2;widows:2}
+/* 장 첫 쪽 */
+.opener{position:relative;padding:0 0 3mm;margin-bottom:3.5mm;border-bottom:2.2pt solid var(--ac)}
+.opener .part{font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.08em;color:var(--ac)}
+.opener .num{font:800 28pt/1 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ac);margin:1.5mm 0 1mm}
+.opener h1{font:700 17pt/1.3 "Noto Serif KR",serif;margin:0;letter-spacing:-.01em}
+.tab{position:absolute;top:0;right:-16mm;width:9mm;height:26mm;background:var(--ac);color:#fff;
+  font:800 9pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;writing-mode:vertical-rl;text-align:center;line-height:9mm;border-radius:2mm 0 0 2mm}
+/* 절 제목 */
+h2{font:700 13pt/1.35 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:9mm 0 3mm;break-after:avoid;color:var(--ink)}
+h2.sec{display:flex;align-items:baseline;gap:2.5mm;border-bottom:.6pt solid var(--rule);padding-bottom:1.6mm}
+h2.sec .no{color:var(--ac);font-weight:800;font-size:15pt}
+h3{font:700 10.6pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:6mm 0 2mm;color:var(--ac);break-after:avoid}
+h4{font:700 9.4pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:4.5mm 0 1.5mm;color:var(--mut);letter-spacing:.04em;break-after:avoid}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2.4mm;padding-left:5mm}
+li{margin:.4mm 0}
+li::marker{color:var(--ac)}
+strong{font-weight:700}
+em{font-style:normal;color:#4a5568}
+.nb{white-space:nowrap}
+h2 + *,h3 + *,h4 + *{break-before:avoid}
+li:has(> ol),li:has(> ul){break-inside:avoid}
+h2 .hosp{border:0;background:none;font:inherit;color:var(--wrn);padding:0;vertical-align:baseline}
+/* 실행 카드 */
+.card{border:1pt solid var(--ac);border-radius:2.2mm;overflow:hidden;background:var(--bg);break-inside:avoid;margin:0 0 4mm}
+.card-h{display:flex;justify-content:space-between;background:var(--ac);color:#fff;padding:1.4mm 3.2mm;font:700 10pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.06em}
+.card-h .cc{font-weight:800;opacity:.85}
+.card table{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.42}
+.card td{padding:1.15mm 2.8mm;border-top:.5pt solid #dde3e8;vertical-align:top}
+.card tr:first-child td{border-top:0}
+.card td:first-child{width:29mm;font-weight:700;color:var(--ink)}
+.card td:first-child strong{font-weight:700}
+.card td:last-child{background:#fff}
+.card tr.r-red td{background:#fdf3f2}.card tr.r-red td:first-child{box-shadow:inset 2.4pt 0 0 var(--red)}
+.card tr.r-wrn td{background:#fef9ec}.card tr.r-wrn td:first-child{box-shadow:inset 2.4pt 0 0 var(--wrn)}
+.card tr.r-blu td{background:#f2f7fd}.card tr.r-blu td:first-child{box-shadow:inset 2.4pt 0 0 var(--blu)}
+.card tr.r-org td:first-child{box-shadow:inset 2.4pt 0 0 var(--org)}
+/* 역할 표 */
+.roles{break-inside:avoid;margin:0 0 5mm;font-size:8pt}
+.roles table.t{font-size:8pt;margin:0}.roles table.t td,.roles table.t th{padding:.9mm 2mm}
+.roles-h{font:700 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ac);letter-spacing:.08em;margin-bottom:1mm}
+.roles table{width:100%;border-collapse:collapse}
+.roles thead{display:none}
+.roles td{padding:1.1mm 2mm;border-bottom:.5pt solid var(--rule)}
+.roles td:first-child{width:46mm;color:var(--mut)}
+/* 기호 */
+.mk{font-size:.85em;margin-right:.6mm;position:relative;top:-.05em}
+.mk.red{color:var(--red)}.mk.org{color:var(--org)}.mk.blu{color:var(--blu)}.mk.grn{color:var(--grn)}.mk.wrn{color:var(--wrn)}
+.hosp{display:inline-block;font:600 7pt/1.5 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#8a5a00;border:.6pt solid #d9a640;background:#fff8e6;
+  border-radius:1mm;padding:0 1.2mm;white-space:nowrap;vertical-align:.08em}
+code{font:500 .92em "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#eef1f4;padding:0 .8mm;border-radius:.6mm}
+/* 권고 */
+.rec{display:flex;gap:2.4mm;align-items:flex-start;margin:4mm 0 1.2mm;break-after:avoid;break-inside:avoid}
+.rn{flex:0 0 5.6mm;height:5.6mm;border-radius:50%;background:var(--ac);color:#fff;font:800 7.6pt/5.6mm "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center;margin-top:.3mm}
+.rh{font:700 9.6pt/1.5 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:0}
+.recbody{margin-left:8mm}
+.recbody > :first-child{break-before:avoid}
+li.ev{list-style:none;margin-left:-5mm;margin-top:1mm;font-size:8.2pt;color:#454f5b;line-height:1.5;display:grid;grid-template-columns:auto 1fr;column-gap:4pt}
+li.ev b{color:var(--ac);font-weight:700}
+/* 표 */
+table.t{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.5;margin:1.5mm 0 4mm;
+  border-top:1.1pt solid var(--ink);border-bottom:1.1pt solid var(--ink)}
+table.t th{background:#eef2f5;text-align:left;font-weight:700;padding:1.4mm 2mm;border-bottom:.7pt solid var(--ink);vertical-align:bottom}
+table.t td{padding:1.3mm 2mm;border-bottom:.4pt solid #dfe4e8;vertical-align:top}
+table.t tr{break-inside:avoid}
+table.t.wide{font-size:7.6pt}
+table.t.wide td,table.t.wide th{padding:1.2mm 1.4mm}
+table.t thead{display:table-header-group}
+table.t.keep{break-inside:avoid}
+table.t.fixed{table-layout:fixed}
+td.blk{color:var(--red);font-weight:700}td.nblk{color:#64748b}
+/* 그림 */
+figure{margin:5mm auto 5mm;text-align:center;break-inside:avoid}
+figure img{width:50%;display:block;margin:0 auto 2mm}
+figcaption{font-size:7.9pt;color:var(--mut);text-align:left;width:64%;margin:0 auto}
+figcaption b{color:var(--ink)}
+.flow{break-inside:avoid;margin:3mm 0 4mm;text-align:center}
+.flow svg{max-width:100%!important;height:auto;max-height:200mm}
+pre.mermaid{font-size:0}
+/* 안내 */
+aside.note{border-left:1.6pt solid var(--ac);background:var(--bg);padding:2mm 3.5mm;margin:2mm 0 4mm;font-size:8.4pt;color:#33383f}
+aside.note p{margin:0}
+hr{display:none}
+/* 부록 정보 */
+.app{margin-top:10mm;border-top:2.2pt solid var(--ac);padding-top:2mm;font-size:7.6pt;line-height:1.5;color:#33383f}
+.app .app-h{font:700 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.08em;color:var(--ac);margin-bottom:1mm}
+.app h2{font-size:9pt;margin:4mm 0 1.5mm;border:0;padding:0}
+.app table.t{font-size:7.4pt}
+.app ul{padding-left:4mm}
+.app,.app p,.app li,.app aside.note{font-size:7.6pt}
+/* 참고문헌 */
+h3 + ol{font-size:7.2pt;line-height:1.42;padding-left:5mm;column-count:2;column-gap:6mm}
+h3 ~ ul{font-size:7.6pt}
+h3 + ol li{margin:.6mm 0;break-inside:avoid}
+/* ---- 화면(PC·폰)용 ---- */
+nav.top{display:none}
+@media screen{
+  html{background:#e9edf1}
+  body{zoom:1.32;width:min(590px,calc(100vw / 1.32 - 2px));max-width:none;margin:0 auto;background:#fff;padding:6mm 9mm 18mm;box-shadow:0 0 0 1px #d7dde3}
+  nav.top{display:flex;justify-content:space-between;align-items:center;gap:3mm;position:sticky;top:0;z-index:5;
+    background:rgba(255,255,255,.96);border-bottom:.6pt solid var(--rule);margin:-6mm -9mm 4mm;padding:2mm 9mm;font:600 7.6pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+  nav.top a{color:var(--ac);text-decoration:none}
+  nav.top .pn a{margin-left:3mm}
+  nav.bot{display:flex;margin:8mm 0 0;border-top:.6pt solid var(--rule);padding-top:3mm;position:static}
+  .flow{overflow-x:auto}
+  .flow svg{max-height:none}
+  .card{break-inside:auto}
+}
+@media screen and (max-width:700px){
+  body{zoom:1.12;width:calc(100vw / 1.12);max-width:none;margin:0;padding:4mm 4mm 14mm;box-shadow:none}
+  .opener h1{font-size:15pt}
+  nav.top{margin:-4mm -4mm 3mm;padding:2mm 4mm}
+  .card td{display:block;width:auto!important}
+  .card td:first-child{padding-bottom:0;background:transparent}
+  .card td:last-child{background:transparent;border-top:0}
+  .card tr{display:block;border-top:.5pt solid #dde3e8}
+  .card tr.r-red{background:#fdf3f2}.card tr.r-wrn{background:#fef9ec}.card tr.r-blu{background:#f2f7fd}
+  .card tr.r-red td,.card tr.r-wrn td,.card tr.r-blu td{background:transparent}
+  .card tr.r-red{box-shadow:inset 2.4pt 0 0 var(--red)}.card tr.r-wrn{box-shadow:inset 2.4pt 0 0 var(--wrn)}
+  .card tr.r-blu{box-shadow:inset 2.4pt 0 0 var(--blu)}.card tr.r-org{box-shadow:inset 2.4pt 0 0 var(--org)}
+  .card tr td:first-child{box-shadow:none!important}
+  table.t.wide,table.t.fixed{display:block;overflow-x:auto;table-layout:auto}
+  table.t.wide td,table.t.wide th{min-width:6.5em}
+  h3 + ol{column-count:1}
+  .recbody{margin-left:4mm}
+  figure img,figcaption{width:100%}
+}
+@media print{nav.top{display:none!important}}
+svg foreignObject{overflow:visible}
+html.rendering body{zoom:1!important}
+.evi{display:block;font-size:.86em;color:#454f5b;margin-top:.4mm}.evi b{color:var(--ac)}
+main ol > li{margin:1.6mm 0}
+details.steps{margin:-1mm 0 5mm;border:.6pt solid var(--rule);border-radius:1.6mm;padding:1.6mm 3mm;font-size:8.4pt;line-height:1.5;background:#fbfcfd}
+details.steps summary{cursor:pointer;font-weight:700;color:var(--ac)}
+details.steps ul{list-style:none;margin:.6mm 0 .6mm 2.2mm;padding-left:3mm;border-left:.8pt solid #d5dbe1}
+details.steps li{margin:1mm 0}
+details.steps .el{display:inline-block;font-size:.88em;font-weight:700;color:#334;background:#eef1f4;border-radius:1mm;padding:0 1.2mm}
+details.steps .el.dot{background:#fff3e6;color:#8a4b00}
+details.steps .q b{color:var(--ink)}
+details.steps .ref{color:var(--mut)}details.steps .ref i{font-style:normal;font-size:.85em}
+details.steps .root{margin:1.5mm 0}
+details.steps .seq{margin:.8mm 0}
+@media screen and (max-width:700px){details.steps ul{margin-left:.8mm;padding-left:2.2mm}}
+@media print{details.steps{display:none}}
+.flowzoom{position:fixed;inset:0;z-index:50;background:#fff;overflow:auto;display:none;zoom:1}
+.flowzoom.on{display:block}
+.flowzoom .x{position:fixed;top:10px;right:10px;z-index:51;font:700 15px sans-serif;background:#0e5e6f;color:#fff;border:0;border-radius:18px;padding:8px 14px}
+.flowzoom svg{display:block;margin:50px 10px 20px}
+@media screen and (max-width:700px){
+  .flow svg{width:100%!important;max-width:100%!important;height:auto}
+  .flow{cursor:zoom-in;position:relative}
+  .flow::after{content:"누르면 크게 보기";position:absolute;right:1mm;bottom:1mm;font-size:7pt;color:#fff;background:rgba(14,94,111,.85);padding:.4mm 1.6mm;border-radius:1mm}
+}
+</style>
+
+
+<style id="encss">
+h2[data-en]::after{content:attr(data-en);display:block;font:600 .46em/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:#8a96a3;margin-top:.25em}
+.h1en{font:500 .92rem/1.35 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.02em;color:#5b6470;margin:.3em 0 0}
+.part .pen{font-weight:600;letter-spacing:.08em;color:#8a96a3}
+@media print{h2[data-en]::after{color:#888}}
+</style>
+<style id="noxs">
+/* 폰에서 옆으로 밀리는 빈 공간 막기(대표 요청 2026-12-21) */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+.opener .part,.opener h1,.h1en{overflow-wrap:anywhere}
+.flow,table,pre{max-width:100%}
+</style>
+
+<style id="cardui">
+.flow g.node.hascard{cursor:pointer}
+.flow g.node.hascard:hover .label-container{filter:brightness(.93)}
+g.node.on .label-container{stroke:#d9480f!important;stroke-width:3.5px!important}
+.cardhint{font-size:.8em;color:#0e5e6f;margin:-1mm 0 1mm;text-align:right}
+details.allcards>summary{cursor:pointer;font-weight:700;color:#0e5e6f;margin:4mm 0 2mm}
+#cdrawer{position:fixed;z-index:60;background:#fff;box-shadow:0 0 24px rgba(0,0,0,.22);display:none;flex-direction:column;
+  font:400 15px/1.6 "Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;color:#1d1d1f}
+#cdrawer.on{display:flex}
+#cdrawer .hd{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #dde3e8;background:#f2f7f8}
+#cdrawer .hd b{font-size:17px;color:#0e5e6f;flex:1}
+#cdrawer .hd button{font:600 14px sans-serif;border:1px solid #b9c7cd;background:#fff;border-radius:16px;padding:4px 12px;cursor:pointer}
+#cdrawer .hd button.x{background:#0e5e6f;color:#fff;border-color:#0e5e6f}
+#cdrawer .bd{overflow-y:auto;padding:4px 16px 24px}
+#cdrawer .cd{border-left:4px solid transparent;padding:8px 10px;margin:6px 0;border-radius:4px;cursor:pointer}
+#cdrawer .cd .n{font-weight:800;color:#0e5e6f;font-size:18px;margin-right:6px}
+#cdrawer .cd.on{border-left-color:#d9480f;background:#fff4ec;cursor:default}
+#cdrawer .cd:not(.on){color:#7a8794;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#cdrawer .cd:not(.on):hover{color:#3d4650}
+@media screen and (min-width:901px){
+  #cdrawer{top:0;right:0;bottom:0;width:440px;border-left:1px solid #dde3e8}
+}
+@media screen and (min-width:1200px){
+  html.sd.cdopen body{margin-left:calc(300px / 1.32)!important;width:calc((100vw - 300px - 440px) / 1.32)!important}
+}
+@media screen and (max-width:900px){
+  #cdrawer{left:0;right:0;bottom:0;max-height:62vh;border-radius:14px 14px 0 0}
+  #cdrawer .cd:not(.on){display:none}
+  .flow::after{content:none!important;display:none!important}
+}
+@media print{#cdrawer,.cardhint{display:none!important}details.allcards>summary{display:none}}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e5e6f">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CMC SCC·EGS"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head><body data-ready="1"><div id="draftbar" style="background:#fff4d6;border-bottom:1px solid #e8c873;color:#6b4a00;font:600 13px/1.5 sans-serif;padding:6px 12px;text-align:center">초안 — 원내 검토 중인 문서입니다. 처방·용량은 실제 사용 전 약제부·담당 교수 확인이 필요합니다.</div>
+<nav class="top"><a href="index.html#D">D. 부록 · 목차</a><span class="pn"><a href="D2.html">← D2</a><a href="D4.html">D4 →</a></span></nav>
+<header class="opener">
+<div class="part">D. 부록 <span class="pen">· Appendices</span></div><div class="num">D3</div><h1>수술 예방 항생제 표</h1><div class="h1en">Surgical Antibiotic Prophylaxis</div></header>
+<main><style>sup.ct{font-size:.68em;line-height:0;vertical-align:super;margin-left:1px}sup.ct a{color:#7a8794;text-decoration:none;font-weight:600}sup.ct+sup.ct::before{content:",";color:#7a8794}.src{font-size:.82em;color:#7a8794;list-style:none}ul.refl{list-style:none;padding:0}ul.refl li{padding:4px 0 4px 2.4em;text-indent:-2.4em;border-bottom:1px solid #eef1f4}ul.refl b.rn2{display:inline-block;min-width:2.1em;text-indent:0;color:#0e5e6f}ul.refl li.nocite{color:#5b6470;padding-left:0;text-indent:0}ul.refl li.plain{padding-left:0;text-indent:0}.used{display:block;text-indent:0;font-size:.82em;color:#7a8794}.nc{font-size:.78em;color:#b8c0c8}.refx{border:1px solid #d9a640;background:#fff8e6;padding:6px 10px;border-radius:6px;font-size:.88em}</style><h2 class="sec" data-en="Clinical Pathway"><span class="no">1</span>진료 길잡이</h2>
+<p><strong>적용:</strong> 외과(EGS 포함) 성인의 응급·정규 수술 전, 예방 항생제를 줄지·무엇을·언제·얼마나 줄지 정할 때 · 다루지 않는 것은 2절 참고</p>
+
+<p><strong>차트 1. 대상 가르기와 약 고르기</strong></p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-1" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 836.150390625px;" viewBox="4 4 836.150390625 1439.199951171875" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-1{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-1 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-1 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-1 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-1 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-1 .edge-thickness-normal{stroke-width:1px;}#mmd-1 .edge-thickness-thick{stroke-width:3.5px;}#mmd-1 .edge-pattern-solid{stroke-dasharray:0;}#mmd-1 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-1 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-1 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-1 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-1 .marker.cross{stroke:#5b6470;}#mmd-1 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-1 p{margin:0;}#mmd-1 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-1 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-1 .cluster-label span{color:rgb(0, 0, 0);}#mmd-1 .cluster-label span p{background-color:transparent;}#mmd-1 .label text,#mmd-1 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-1 .node rect,#mmd-1 .node circle,#mmd-1 .node ellipse,#mmd-1 .node polygon,#mmd-1 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-1 .rough-node .label text,#mmd-1 .node .label text,#mmd-1 .image-shape .label,#mmd-1 .icon-shape .label{text-anchor:middle;}#mmd-1 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-1 .rough-node .label,#mmd-1 .node .label,#mmd-1 .image-shape .label,#mmd-1 .icon-shape .label{text-align:center;}#mmd-1 .node.clickable{cursor:pointer;}#mmd-1 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-1 .arrowheadPath{fill:#0b0b0b;}#mmd-1 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-1 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-1 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-1 .edgeLabel p{background-color:#ffffff;}#mmd-1 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-1 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-1 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-1 .cluster text{fill:rgb(0, 0, 0);}#mmd-1 .cluster span{color:rgb(0, 0, 0);}#mmd-1 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-1 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-1 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-1 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-1 rect.text{fill:none;stroke-width:0;}#mmd-1 .icon-shape,#mmd-1 .image-shape{background-color:#ffffff;text-align:center;}#mmd-1 .icon-shape p,#mmd-1 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-1 .icon-shape .label rect,#mmd-1 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-1 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-1 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-1 .node .neo-node{stroke:#94a3b8;}#mmd-1 [data-look="neo"].node rect,#mmd-1 [data-look="neo"].cluster rect,#mmd-1 [data-look="neo"].node polygon{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-1 [data-look="neo"].node path{stroke:url(#mmd-1-gradient);stroke-width:1px;}#mmd-1 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-1 [data-look="neo"].node circle{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-1 [data-look="neo"].icon-shape .icon{fill:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-1 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .warn rect{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn polygon{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn ellipse{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn circle{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn path{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .ok rect{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-1 .ok polygon{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-1 .ok ellipse{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-1 .ok circle{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-1 .ok path{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-1 .loop rect{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop polygon{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop ellipse{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop circle{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop path{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}</style><g><marker id="mmd-1_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-1_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-1_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M630.6312535603842,77.5999984741211L630.6312535603842,113.5999984741211" id="mmd-1-L_N1_N2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N1_N2_0" data-points="W3sieCI6NjMwLjYzMTI1MzU2MDM4NDIsInkiOjc3LjU5OTk5ODQ3NDEyMTF9LHsieCI6NjMwLjYzMTI1MzU2MDM4NDIsInkiOjExNy41OTk5OTg0NzQxMjExfV0=" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M596.4093780517576,171.6999969482422L596.1593780517577,171.4499969482422Q595.9093780517578,171.1999969482422 595.9093780517578,171.55355033883538L595.9093780517578,184.1289291363767Q595.9093780517578,191.1999969482422 588.8383102398923,191.1999969482422L429.8448435483564,191.1999969482422Q422.7737757364909,191.1999969482422 422.7737757364909,198.27106476010766L422.7737757364909,275.1999969482422" id="mmd-1-L_N2_N3_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N2_N3_0" data-points="W3sieCI6NTk2LjQwOTM3ODA1MTc1NzYsInkiOjE3MS42OTk5OTY5NDgyNDIyfSx7IngiOjU5NS45MDkzNzgwNTE3NTc4LCJ5IjoxNzEuMTk5OTk2OTQ4MjQyMn0seyJ4Ijo1OTUuOTA5Mzc4MDUxNzU3OCwieSI6MTkxLjE5OTk5Njk0ODI0MjJ9LHsieCI6NDIyLjc3Mzc3NTczNjQ5MDksInkiOjE5MS4xOTk5OTY5NDgyNDIyfSx7IngiOjQyMi43NzM3NzU3MzY0OTA5LCJ5IjoyNzkuMTk5OTk2OTQ4MjQyMn1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M665.8531290690104,171.6999969482422L665.6031290690105,171.4499969482422Q665.3531290690105,171.1999969482422 665.3531290690105,171.5535503388354L665.3531290690105,294.93332926432294" id="mmd-1-L_N2_N4_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N2_N4_0" data-points="W3sieCI6NjY1Ljg1MzEyOTA2OTAxMDQsInkiOjE3MS42OTk5OTY5NDgyNDIyfSx7IngiOjY2NS4zNTMxMjkwNjkwMTA1LCJ5IjoxNzEuMTk5OTk2OTQ4MjQyMn0seyJ4Ijo2NjUuMzUzMTI5MDY5MDEwNSwieSI6Mjk4LjkzMzMyOTI2NDMyMjk0fV0=" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M634.8058446248378,353.0333277384441L634.5558446248376,352.7833277384441Q634.3058446248373,352.53332773844403 634.3058446248373,352.88688112903753L634.3058446248373,375.3289260846189Q634.3058446248373,382.3999938964844 627.2347768129719,382.3999938964844L551.0871047991702,382.3999938964844Q544.0160369873047,382.3999938964844 544.0160369873047,389.47106170834985L544.0160369873047,466.3999938964844" id="mmd-1-L_N4_N5_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N4_N5_0" data-points="W3sieCI6NjM0LjgwNTg0NDYyNDgzNzgsInkiOjM1My4wMzMzMjc3Mzg0NDQxfSx7IngiOjYzNC4zMDU4NDQ2MjQ4MzczLCJ5IjozNTIuNTMzMzI3NzM4NDQ0MDN9LHsieCI6NjM0LjMwNTg0NDYyNDgzNzMsInkiOjM4Mi4zOTk5OTM4OTY0ODQ0fSx7IngiOjU0NC4wMTYwMzY5ODczMDQ3LCJ5IjozODIuMzk5OTkzODk2NDg0NH0seyJ4Ijo1NDQuMDE2MDM2OTg3MzA0NywieSI6NDcwLjM5OTk5Mzg5NjQ4NDR9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M515.2212448120109,524.4999923706056L514.9712448120113,524.2499923706055Q514.7212448120117,523.9999923706055 514.7212448120117,524.3535457611985L514.7212448120117,536.9289245587399Q514.7212448120117,543.9999923706055 507.65017700014624,543.9999923706055L111.42263031186548,543.9999923706055Q104.3515625,543.9999923706055 104.3515625,551.071060182471L104.3515625,577.9999923706055L104.3515625,658.799991607666L104.3515625,835.1999893188477L104.3515625,930.7999877929688L104.3515625,1026.3999862670898L104.3515625,1103.999984741211" id="mmd-1-L_N5_N5a_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N5_N5a_0" data-points="W3sieCI6NTE1LjIyMTI0NDgxMjAxMDksInkiOjUyNC40OTk5OTIzNzA2MDU2fSx7IngiOjUxNC43MjEyNDQ4MTIwMTE3LCJ5Ijo1MjMuOTk5OTkyMzcwNjA1NX0seyJ4Ijo1MTQuNzIxMjQ0ODEyMDExNywieSI6NTQzLjk5OTk5MjM3MDYwNTV9LHsieCI6MTA0LjM1MTU2MjUsInkiOjU0My45OTk5OTIzNzA2MDU1fSx7IngiOjEwNC4zNTE1NjI1LCJ5Ijo1NzcuOTk5OTkyMzcwNjA1NX0seyJ4IjoxMDQuMzUxNTYyNSwieSI6NjU4Ljc5OTk5MTYwNzY2Nn0seyJ4IjoxMDQuMzUxNTYyNSwieSI6ODM1LjE5OTk4OTMxODg0Nzd9LHsieCI6MTA0LjM1MTU2MjUsInkiOjkzMC43OTk5ODc3OTI5Njg4fSx7IngiOjEwNC4zNTE1NjI1LCJ5IjoxMDI2LjM5OTk4NjI2NzA4OTh9LHsieCI6MTA0LjM1MTU2MjUsInkiOjExMDcuOTk5OTg0NzQxMjExfV0=" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M573.8108291625971,524.4999923706056L573.5608291625973,524.2499923706055Q573.3108291625977,523.9999923706055 573.3108291625977,524.3535457611986L573.3108291625977,604.9289245587399Q573.3108291625977,611.9999923706055 580.3818969744632,611.9999923706055L623.7189280173989,611.9999923706055Q630.7899958292643,611.9999923706055 630.7899958292643,619.071060182471L630.7899958292643,627.9999923706055" id="mmd-1-L_N5_N6_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N5_N6_0" data-points="W3sieCI6NTczLjgxMDgyOTE2MjU5NzEsInkiOjUyNC40OTk5OTIzNzA2MDU2fSx7IngiOjU3My4zMTA4MjkxNjI1OTc3LCJ5Ijo1MjMuOTk5OTkyMzcwNjA1NX0seyJ4Ijo1NzMuMzEwODI5MTYyNTk3NywieSI6NjExLjk5OTk5MjM3MDYwNTV9LHsieCI6NjMwLjc4OTk5NTgyOTI2NDMsInkiOjYxMS45OTk5OTIzNzA2MDU1fSx7IngiOjYzMC43ODk5OTU4MjkyNjQzLCJ5Ijo2MzEuOTk5OTkyMzcwNjA1NX1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M696.9004135131836,353.0333277384441L696.6504135131836,352.7833277384441Q696.4004135131836,352.53332773844403 696.4004135131836,352.8868811290373L696.4004135131836,416.3999938964844L696.4004135131836,577.9999923706055L696.4004135131836,627.9999923706055" id="mmd-1-L_N4_N6_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N4_N6_0" data-points="W3sieCI6Njk2LjkwMDQxMzUxMzE4MzYsInkiOjM1My4wMzMzMjc3Mzg0NDQxfSx7IngiOjY5Ni40MDA0MTM1MTMxODM2LCJ5IjozNTIuNTMzMzI3NzM4NDQ0MDN9LHsieCI6Njk2LjQwMDQxMzUxMzE4MzYsInkiOjQxNi4zOTk5OTM4OTY0ODQ0fSx7IngiOjY5Ni40MDA0MTM1MTMxODM2LCJ5Ijo1NzcuOTk5OTkyMzcwNjA1NX0seyJ4Ijo2OTYuNDAwNDEzNTEzMTgzNiwieSI6NjMxLjk5OTk5MjM3MDYwNTV9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M631.2899958292638,686.0999908447266L631.0399958292641,685.8499908447266Q630.7899958292643,685.5999908447266 630.7899958292643,685.9535442353197L630.7899958292643,698.528923032861Q630.7899958292643,705.5999908447266 623.7189280173989,705.5999908447266L452.27616882504907,705.5999908447266Q445.2051010131836,705.5999908447266 445.2051010131836,712.6710586565921L445.2051010131836,821.0666554768881" id="mmd-1-L_N6_N7_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N6_N7_0" data-points="W3sieCI6NjMxLjI4OTk5NTgyOTI2MzgsInkiOjY4Ni4wOTk5OTA4NDQ3MjY2fSx7IngiOjYzMC43ODk5OTU4MjkyNjQzLCJ5Ijo2ODUuNTk5OTkwODQ0NzI2Nn0seyJ4Ijo2MzAuNzg5OTk1ODI5MjY0MywieSI6NzA1LjU5OTk5MDg0NDcyNjZ9LHsieCI6NDQ1LjIwNTEwMTAxMzE4MzYsInkiOjcwNS41OTk5OTA4NDQ3MjY2fSx7IngiOjQ0NS4yMDUxMDEwMTMxODM2LCJ5Ijo4MjUuMDY2NjU1NDc2ODg4MX1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M696.9004135131843,686.0999908447266L696.6504135131839,685.8499908447266Q696.4004135131836,685.5999908447266 696.4004135131836,685.9535442353201L696.4004135131836,789.5999908447266" id="mmd-1-L_N6_N10_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N6_N10_0" data-points="W3sieCI6Njk2LjkwMDQxMzUxMzE4NDMsInkiOjY4Ni4wOTk5OTA4NDQ3MjY2fSx7IngiOjY5Ni40MDA0MTM1MTMxODM2LCJ5Ijo2ODUuNTk5OTkwODQ0NzI2Nn0seyJ4Ijo2OTYuNDAwNDEzNTEzMTgzNiwieSI6NzkzLjU5OTk5MDg0NDcyNjZ9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M420.5566635131825,861.566655476888L420.306663513183,861.316655476888Q420.0566635131836,861.0666554768881 420.0566635131836,861.4202088674809L420.0566635131836,889.7289199811032Q420.0566635131836,896.7999877929688 412.9855957013181,896.7999877929688L222.74099731626,896.7999877929688Q215.66992950439453,896.7999877929688 215.66992950439453,903.8710556048343L215.66992950439453,989.5999870300293" id="mmd-1-L_N7_N8_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N7_N8_0" data-points="W3sieCI6NDIwLjU1NjY2MzUxMzE4MjUsInkiOjg2MS41NjY2NTU0NzY4ODh9LHsieCI6NDIwLjA1NjY2MzUxMzE4MzYsInkiOjg2MS4wNjY2NTU0NzY4ODgxfSx7IngiOjQyMC4wNTY2NjM1MTMxODM2LCJ5Ijo4OTYuNzk5OTg3NzkyOTY4OH0seyJ4IjoyMTUuNjY5OTI5NTA0Mzk0NTMsInkiOjg5Ni43OTk5ODc3OTI5Njg4fSx7IngiOjIxNS42Njk5Mjk1MDQzOTQ1MywieSI6OTkzLjU5OTk4NzAzMDAyOTN9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M470.8535385131838,861.566655476888L470.6035385131837,861.316655476888Q470.3535385131836,861.0666554768881 470.3535385131836,861.4202088674814L470.3535385131836,980.7999877929688" id="mmd-1-L_N7_N9_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N7_N9_0" data-points="W3sieCI6NDcwLjg1MzUzODUxMzE4MzgsInkiOjg2MS41NjY2NTU0NzY4ODh9LHsieCI6NDcwLjM1MzUzODUxMzE4MzYsInkiOjg2MS4wNjY2NTU0NzY4ODgxfSx7IngiOjQ3MC4zNTM1Mzg1MTMxODM2LCJ5Ijo5ODQuNzk5OTg3NzkyOTY4OH1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M215.66992950439453,1059.1999855041504L215.66992950439453,1080.9289169293454Q215.66992950439453,1087.999984741211 222.74099731626,1087.999984741211L415.11371993837867,1087.999984741211Q422.18478775024414,1087.999984741211 422.18478775024414,1095.0710525530765L422.18478775024414,1108.799984741211" id="mmd-1-L_N8_N11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N8_N11_0" data-points="W3sieCI6MjE1LjY2OTkyOTUwNDM5NDUzLCJ5IjoxMDU5LjE5OTk4NTUwNDE1MDR9LHsieCI6MjE1LjY2OTkyOTUwNDM5NDUzLCJ5IjoxMDg3Ljk5OTk4NDc0MTIxMX0seyJ4Ijo0MjIuMTg0Nzg3NzUwMjQ0MTQsInkiOjEwODcuOTk5OTg0NzQxMjExfSx7IngiOjQyMi4xODQ3ODc3NTAyNDQxNCwieSI6MTExMi43OTk5ODQ3NDEyMTF9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M470.3535385131836,1067.999984741211L470.3535385131836,1108.799984741211" id="mmd-1-L_N9_N11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N9_N11_0" data-points="W3sieCI6NDcwLjM1MzUzODUxMzE4MzYsInkiOjEwNjcuOTk5OTg0NzQxMjExfSx7IngiOjQ3MC4zNTM1Mzg1MTMxODM2LCJ5IjoxMTEyLjc5OTk4NDc0MTIxMX1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M696.4004135131836,876.7999877929688L696.4004135131836,930.7999877929688L696.4004135131836,1026.3999862670898L696.4004135131836,1080.9289169293454Q696.4004135131836,1087.999984741211 689.3293457013181,1087.999984741211L525.5933570879886,1087.999984741211Q518.522289276123,1087.999984741211 518.522289276123,1095.0710525530765L518.522289276123,1108.799984741211" id="mmd-1-L_N10_N11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N10_N11_0" data-points="W3sieCI6Njk2LjQwMDQxMzUxMzE4MzYsInkiOjg3Ni43OTk5ODc3OTI5Njg4fSx7IngiOjY5Ni40MDA0MTM1MTMxODM2LCJ5Ijo5MzAuNzk5OTg3NzkyOTY4OH0seyJ4Ijo2OTYuNDAwNDEzNTEzMTgzNiwieSI6MTAyNi4zOTk5ODYyNjcwODk4fSx7IngiOjY5Ni40MDA0MTM1MTMxODM2LCJ5IjoxMDg3Ljk5OTk4NDc0MTIxMX0seyJ4Ijo1MTguNTIyMjg5Mjc2MTIzLCJ5IjoxMDg3Ljk5OTk4NDc0MTIxMX0seyJ4Ijo1MTguNTIyMjg5Mjc2MTIzLCJ5IjoxMTEyLjc5OTk4NDc0MTIxMX1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M438.7410380045565,1166.8999832153318L438.4910380045569,1166.6499832153318Q438.24103800455725,1166.399983215332 438.24103800455725,1166.7535366059249L438.24103800455725,1186.5289154034665Q438.24103800455725,1193.599983215332 431.1699701926918,1193.599983215332L336.3589909889488,1193.599983215332Q329.2879231770833,1193.599983215332 329.2879231770833,1200.6710510271976L329.2879231770833,1277.599983215332" id="mmd-1-L_N11_N11a_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N11_N11a_0" data-points="W3sieCI6NDM4Ljc0MTAzODAwNDU1NjUsInkiOjExNjYuODk5OTgzMjE1MzMxOH0seyJ4Ijo0MzguMjQxMDM4MDA0NTU3MjUsInkiOjExNjYuMzk5OTgzMjE1MzMyfSx7IngiOjQzOC4yNDEwMzgwMDQ1NTcyNSwieSI6MTE5My41OTk5ODMyMTUzMzJ9LHsieCI6MzI5LjI4NzkyMzE3NzA4MzMsInkiOjExOTMuNTk5OTgzMjE1MzMyfSx7IngiOjMyOS4yODc5MjMxNzcwODMzLCJ5IjoxMjgxLjU5OTk4MzIxNTMzMn1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M502.9660390218069,1166.8999832153318L502.7160390218084,1166.6499832153318Q502.4660390218099,1166.399983215332 502.4660390218099,1166.7535366059242L502.4660390218099,1314.3999824523926L502.4660390218099,1360.1289138775876Q502.4660390218099,1367.1999816894531 495.3949712099444,1367.1999816894531L386.33476766131207,1367.1999816894531Q379.2636998494466,1367.1999816894531 379.2636998494466,1374.2710495013187L379.2636998494466,1383.1999816894531" id="mmd-1-L_N11_G2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N11_G2_0" data-points="W3sieCI6NTAyLjk2NjAzOTAyMTgwNjksInkiOjExNjYuODk5OTgzMjE1MzMxOH0seyJ4Ijo1MDIuNDY2MDM5MDIxODA5OSwieSI6MTE2Ni4zOTk5ODMyMTUzMzJ9LHsieCI6NTAyLjQ2NjAzOTAyMTgwOTksInkiOjEzMTQuMzk5OTgyNDUyMzkyNn0seyJ4Ijo1MDIuNDY2MDM5MDIxODA5OSwieSI6MTM2Ny4xOTk5ODE2ODk0NTMxfSx7IngiOjM3OS4yNjM2OTk4NDk0NDY2LCJ5IjoxMzY3LjE5OTk4MTY4OTQ1MzF9LHsieCI6Mzc5LjI2MzY5OTg0OTQ0NjYsInkiOjEzODcuMTk5OTgxNjg5NDUzMX1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M329.2879231770833,1347.1999816894531L329.2879231770833,1383.1999816894531" id="mmd-1-L_N11a_G2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N11a_G2_0" data-points="W3sieCI6MzI5LjI4NzkyMzE3NzA4MzMsInkiOjEzNDcuMTk5OTgxNjg5NDUzMX0seyJ4IjozMjkuMjg3OTIzMTc3MDgzMywieSI6MTM4Ny4xOTk5ODE2ODk0NTMxfV0=" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M104.3515625,1173.599983215332L104.3515625,1227.599983215332L104.3515625,1314.3999824523926L104.3515625,1360.1289138775876Q104.3515625,1367.1999816894531 111.42263031186548,1367.1999816894531L272.24107869285456,1367.1999816894531Q279.31214650472003,1367.1999816894531 279.31214650472003,1374.2710495013187L279.31214650472003,1383.1999816894531" id="mmd-1-L_N5a_G2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N5a_G2_0" data-points="W3sieCI6MTA0LjM1MTU2MjUsInkiOjExNzMuNTk5OTgzMjE1MzMyfSx7IngiOjEwNC4zNTE1NjI1LCJ5IjoxMjI3LjU5OTk4MzIxNTMzMn0seyJ4IjoxMDQuMzUxNTYyNSwieSI6MTMxNC4zOTk5ODI0NTIzOTI2fSx7IngiOjEwNC4zNTE1NjI1LCJ5IjoxMzY3LjE5OTk4MTY4OTQ1MzF9LHsieCI6Mjc5LjMxMjE0NjUwNDcyMDAzLCJ5IjoxMzY3LjE5OTk4MTY4OTQ1MzF9LHsieCI6Mjc5LjMxMjE0NjUwNDcyMDAzLCJ5IjoxMzg3LjE5OTk4MTY4OTQ1MzF9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(422.6409632364909, 225.1999969482422)"><g class="label" data-id="L_N2_N3_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(665.0731150309246, 225.1999969482422)"><g class="label" data-id="L_N2_N4_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(543.8832244873047, 416.3999938964844)"><g class="label" data-id="L_N4_N5_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(104.21875, 739.5999908447266)"><g class="label" data-id="L_N5_N5a_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(573.0308151245117, 577.9999923706055)"><g class="label" data-id="L_N5_N6_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(696.1203994750977, 497.1999931335449)"><g class="label" data-id="L_N4_N6_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(444.94571685791016, 739.5999908447266)"><g class="label" data-id="L_N6_N7_0" transform="translate(-0.1390533447265625, -9)"><g><rect class="background" style="" x="-99.1015625" y="-5" width="198.48123168945312" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">없음</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> penicillin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 즉시형</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 포함</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(695.9863510131836, 739.5999908447266)"><g class="label" data-id="L_N6_N10_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-99.5859375" y="-5" width="199.171875" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">cefazolin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 자체</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중증</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지연형</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(215.52149200439453, 930.7999877929688)"><g class="label" data-id="L_N7_N8_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-74.3515625" y="-5" width="148.703125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">상부·담도·탈장·청결</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(470.09120178222656, 930.7999877929688)"><g class="label" data-id="L_N7_N9_0" transform="translate(-0.13610076904296875, -9)"><g><rect class="background" style="" x="-72.1015625" y="-5" width="144.47532653808594" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">충수·소장</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 폐색·대장</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(329.1551106770833, 1227.599983215332)"><g class="label" data-id="L_N11_N11a_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(502.18602498372394, 1227.599983215332)"><g class="label" data-id="L_N11_G2_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default" id="mmd-1-flowchart-N1-0" data-look="classic" transform="translate(630.6312535603842, 44.79999923706055)"><rect class="basic label-container" style="" x="-111.8349838256836" y="-32.79999923706055" width="223.6699676513672" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">①</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 결정(응급·정규)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예방</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 대상인지</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 먼저</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 가른다</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-1-flowchart-N2-1" data-look="classic" transform="translate(630.6312535603842, 144.39999771118164)"><polygon points="13.399999618530273,0 194.93124961853027,0 208.33124923706055,-26.799999237060547 194.93124961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-104.16562461853027,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">②</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이미</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 감염된</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술인가?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">천공·고름·괴사·패혈증</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-1-flowchart-N3-3" data-look="classic" transform="translate(422.7737757364909, 320.7999954223633)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-109.4375" y="-41.599998474121094" width="218.875" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">③</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 예방</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 아님:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 치료</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 항생제</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">패혈증은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 1시간</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안(B3)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">약</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> B28</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기간</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> C3</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N4-5" data-look="classic" transform="translate(665.3531290690105, 325.7333285013835)"><polygon points="13.399999618530273,0 172.88370323181152,0 186.2837028503418,-26.799999237060547 172.88370323181152,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-93.1418514251709,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">④</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다른</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 부위</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 감염으로</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">치료</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 항생제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 투여</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중?</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N5-7" data-look="classic" transform="translate(544.0160369873047, 497.1999931335449)"><polygon points="13.399999618530273,0 162.36874961853027,0 175.76874923706055,-26.799999237060547 162.36874961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-87.88437461853027,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 그</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약이</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술의</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예방</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 범위를</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 덮나?</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N5a-9" data-look="classic" transform="translate(104.3515625, 1140.7999839782715)"><rect class="basic label-container" style="" x="-92.3515625" y="-32.79999923706055" width="184.703125" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑤-1</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 그</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약을</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 절개</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">60분</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 1회</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 더</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 준다</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-1-flowchart-N6-11" data-look="classic" transform="translate(663.5952046712239, 658.799991607666)"><polygon points="13.399999618530273,0 183.43124961853027,0 196.83124923706055,-26.799999237060547 183.43124961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-98.41562461853027,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑥</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> β-lactam</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 알레르기?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">반응</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 종류부터</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 확인</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N7-15" data-look="classic" transform="translate(445.2051010131836, 843.0666554768881)"><polygon points="9,0 141.890625,0 150.890625,-18 141.890625,-36 9,-36 0,-18" class="label-container" transform="translate(-75.4453125,18)"></polygon><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑦</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 어떤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술인가?</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N10-17" data-look="classic" transform="translate(696.4004135131836, 835.1999893188477)"><rect class="basic label-container" style="" x="-135.75" y="-41.599998474121094" width="271.5" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑩</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> cefazolin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 대신</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">청결:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> vancomycin·clindamycin</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">위장관·담도:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 그람음성</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 병용</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-1-flowchart-N8-19" data-look="classic" transform="translate(215.66992950439453, 1026.3999862670898)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-90.31836700439453" y="-32.79999923706055" width="180.63673400878906" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑧</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> cefazolin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> g</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IV</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">120</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> kg</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> g</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-1-flowchart-N9-21" data-look="classic" transform="translate(470.3535385131836, 1026.3999862670898)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-124.36524200439453" y="-41.599998474121094" width="248.73048400878906" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑨</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> cefazolin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> g</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IV</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">(120</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> kg</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> g)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">+</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> metronidazole</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 500</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mg</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IV</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N11-23" data-look="classic" transform="translate(470.3535385131836, 1139.5999839782714)"><polygon points="13.399999618530273,0 179.27499961853027,0 192.67499923706055,-26.799999237060547 179.27499961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-96.33749961853027,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑪</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> MRSA</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 보균</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">또는</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ESBL</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 보균(대장)?</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N11a-29" data-look="classic" transform="translate(329.2879231770833, 1314.3999824523926)"><rect class="basic label-container" style="" x="-153.17811584472656" y="-32.79999923706055" width="306.3562316894531" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑪-1</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> MRSA:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> vancomycin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없으면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 추가</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">ESBL:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 감염내과와</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 표적</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-1-flowchart-G2-31" data-look="classic" transform="translate(329.2879231770833, 1411.1999816894531)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-99.95155334472656" y="-24" width="199.90310668945312" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑫</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 투여</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시간</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-1-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-1-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-1-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">① 수술 결정(응급·정규) 예방 대상인지 먼저 가른다</span><div class="seq">↓ <span class="st q"><b>② 이미 감염된 수술인가? 천공·고름·괴사·패혈증</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st"><span class="mk red">●</span>③ 예방 아님: 치료 항생제 패혈증은 <span class="nb">1시간</span> 안(B3) 약 B28 · 기간 C3</span></li><li><span class="el">아니오</span>&nbsp;→ <span class="st q"><b>④ 다른 부위 감염으로 치료 항생제 투여 중?</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st q"><b>⑤ 그 약이 이 수술의 예방 범위를 덮나?</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st">⑤-1 그 약을 절개 전 60분 안 1회 더 준다</span><div class="seq">↓ <span class="st">→ 차트 2 ⑫ 투여 시간</span></div></li><li><span class="el">아니오</span>&nbsp;→ <span class="st q"><b>⑥ β-lactam 알레르기? 반응 종류부터 확인</b></span><ul><li><span class="el">없음 · penicillin 즉시형 포함</span>&nbsp;→ <span class="st q"><b>⑦ 어떤 수술인가?</b></span><ul><li><span class="el">상부·담도·탈장·청결</span>&nbsp;→ <span class="st"><span class="mk grn">●</span>⑧ cefazolin <span class="nb">2 g</span> IV 120 kg 이상 <span class="nb">3 g</span></span><div class="seq">↓ <span class="st q"><b>⑪ MRSA 보균 또는 ESBL 보균(대장)?</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st">⑪-1 MRSA: vancomycin 없으면 추가 ESBL: 감염내과와 표적 약</span><div class="seq">↓ <span class="ref">→ 차트 2 ⑫ 투여 시간 <i>(위 단계)</i></span></div></li><li><span class="el">아니오</span>&nbsp;→ <span class="ref">→ 차트 2 ⑫ 투여 시간 <i>(위 단계)</i></span></li></ul></div></li><li><span class="el">충수·소장 폐색·대장</span>&nbsp;→ <span class="st"><span class="mk grn">●</span>⑨ cefazolin <span class="nb">2 g</span> IV (120 kg 이상 <span class="nb">3 g</span>) + metronidazole <span class="nb">500 mg</span> IV</span><div class="seq">↓ <span class="ref"><b>⑪ MRSA 보균 또는 ESBL 보균(대장)?</b> <i>(위 단계)</i></span></div></li></ul></li><li><span class="el">cefazolin 자체 · 중증 지연형</span>&nbsp;→ <span class="st">⑩ cefazolin 대신 청결: vancomycin·clindamycin 위장관·담도: 그람음성 약 병용</span><div class="seq">↓ <span class="ref"><b>⑪ MRSA 보균 또는 ESBL 보균(대장)?</b> <i>(위 단계)</i></span></div></li></ul></li></ul></li><li><span class="el">아니오</span>&nbsp;→ <span class="ref"><b>⑥ β-lactam 알레르기? 반응 종류부터 확인</b> <i>(위 단계)</i></span></li></ul></li></ul></div></div></details>
+<p><strong>차트 2. 수술장: 투여 시각·재투여·종료</strong></p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-2" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 678.5195922851562px;" viewBox="4 4 678.5195922851562 1076" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-2{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-2 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-2 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-2 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-2 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-2 .edge-thickness-normal{stroke-width:1px;}#mmd-2 .edge-thickness-thick{stroke-width:3.5px;}#mmd-2 .edge-pattern-solid{stroke-dasharray:0;}#mmd-2 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-2 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-2 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-2 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-2 .marker.cross{stroke:#5b6470;}#mmd-2 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-2 p{margin:0;}#mmd-2 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-2 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-2 .cluster-label span{color:rgb(0, 0, 0);}#mmd-2 .cluster-label span p{background-color:transparent;}#mmd-2 .label text,#mmd-2 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-2 .node rect,#mmd-2 .node circle,#mmd-2 .node ellipse,#mmd-2 .node polygon,#mmd-2 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-2 .rough-node .label text,#mmd-2 .node .label text,#mmd-2 .image-shape .label,#mmd-2 .icon-shape .label{text-anchor:middle;}#mmd-2 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-2 .rough-node .label,#mmd-2 .node .label,#mmd-2 .image-shape .label,#mmd-2 .icon-shape .label{text-align:center;}#mmd-2 .node.clickable{cursor:pointer;}#mmd-2 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-2 .arrowheadPath{fill:#0b0b0b;}#mmd-2 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-2 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-2 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-2 .edgeLabel p{background-color:#ffffff;}#mmd-2 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-2 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-2 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-2 .cluster text{fill:rgb(0, 0, 0);}#mmd-2 .cluster span{color:rgb(0, 0, 0);}#mmd-2 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-2 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-2 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-2 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-2 rect.text{fill:none;stroke-width:0;}#mmd-2 .icon-shape,#mmd-2 .image-shape{background-color:#ffffff;text-align:center;}#mmd-2 .icon-shape p,#mmd-2 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-2 .icon-shape .label rect,#mmd-2 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-2 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-2 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-2 .node .neo-node{stroke:#94a3b8;}#mmd-2 [data-look="neo"].node rect,#mmd-2 [data-look="neo"].cluster rect,#mmd-2 [data-look="neo"].node polygon{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-2 [data-look="neo"].node path{stroke:url(#mmd-2-gradient);stroke-width:1px;}#mmd-2 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-2 [data-look="neo"].node circle{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-2 [data-look="neo"].icon-shape .icon{fill:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-2 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .warn rect{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn polygon{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn ellipse{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn circle{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn path{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .ok rect{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok polygon{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok ellipse{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok circle{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok path{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .loop rect{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop polygon{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop ellipse{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop circle{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop path{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}</style><g><marker id="mmd-2_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-2_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-2_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M535.8180656433105,95.19999694824219L535.8180656433105,131.1999969482422" id="mmd-2-L_N12_N13_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N12_N13_0" data-points="W3sieCI6NTM1LjgxODA2NTY0MzMxMDUsInkiOjk1LjE5OTk5Njk0ODI0MjE5fSx7IngiOjUzNS44MTgwNjU2NDMzMTA1LCJ5IjoxMzUuMTk5OTk2OTQ4MjQyMn1d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M505.5159823099769,171.6999969482422L505.26598230997706,171.4499969482422Q505.0159823099772,171.1999969482422 505.0159823099772,171.55355033883535L505.0159823099772,184.1289291363767Q505.0159823099772,191.1999969482422 497.9449144981117,191.1999969482422L441.8568509437828,191.1999969482422Q434.7857831319173,191.1999969482422 434.7857831319173,198.27106476010766L434.7857831319173,275.1999969482422" id="mmd-2-L_N13_N14_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N13_N14_0" data-points="W3sieCI6NTA1LjUxNTk4MjMwOTk3NjksInkiOjE3MS42OTk5OTY5NDgyNDIyfSx7IngiOjUwNS4wMTU5ODIzMDk5NzcyLCJ5IjoxNzEuMTk5OTk2OTQ4MjQyMn0seyJ4Ijo1MDUuMDE1OTgyMzA5OTc3MiwieSI6MTkxLjE5OTk5Njk0ODI0MjJ9LHsieCI6NDM0Ljc4NTc4MzEzMTkxNzMsInkiOjE5MS4xOTk5OTY5NDgyNDIyfSx7IngiOjQzNC43ODU3ODMxMzE5MTczLCJ5IjoyNzkuMTk5OTk2OTQ4MjQyMn1d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M567.1201489766439,171.6999969482422L566.8701489766438,171.4499969482422Q566.6201489766438,171.1999969482422 566.6201489766438,171.5535503388355L566.6201489766438,320.7999954223633L566.6201489766438,398.3999938964844" id="mmd-2-L_N13_N15_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N13_N15_0" data-points="W3sieCI6NTY3LjEyMDE0ODk3NjY0MzksInkiOjE3MS42OTk5OTY5NDgyNDIyfSx7IngiOjU2Ni42MjAxNDg5NzY2NDM4LCJ5IjoxNzEuMTk5OTk2OTQ4MjQyMn0seyJ4Ijo1NjYuNjIwMTQ4OTc2NjQzOCwieSI6MzIwLjc5OTk5NTQyMjM2MzN9LHsieCI6NTY2LjYyMDE0ODk3NjY0MzgsInkiOjQwMi4zOTk5OTM4OTY0ODQ0fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M434.7857831319173,362.3999938964844L434.7857831319173,375.3289260846189Q434.7857831319173,382.3999938964844 441.8568509437828,382.3999938964844L482.77229181744764,382.3999938964844Q489.8433596293131,382.3999938964844 489.8433596293131,389.47106170834985L489.8433596293131,398.3999938964844" id="mmd-2-L_N14_N15_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N14_N15_0" data-points="W3sieCI6NDM0Ljc4NTc4MzEzMTkxNzMsInkiOjM2Mi4zOTk5OTM4OTY0ODQ0fSx7IngiOjQzNC43ODU3ODMxMzE5MTczLCJ5IjozODIuMzk5OTkzODk2NDg0NH0seyJ4Ijo0ODkuODQzMzU5NjI5MzEzMSwieSI6MzgyLjM5OTk5Mzg5NjQ4NDR9LHsieCI6NDg5Ljg0MzM1OTYyOTMxMzEsInkiOjQwMi4zOTk5OTM4OTY0ODQ0fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M471.1491622924808,456.49999237060547L470.89916229248064,456.24999237060547Q470.64916229248047,455.99999237060547 470.64916229248047,456.35354576119886L470.64916229248047,468.92892455874Q470.64916229248047,475.99999237060547 463.578094480615,475.99999237060547L129.29074096860376,475.99999237060547Q122.21967315673828,475.99999237060547 122.21967315673828,483.07106018247094L122.21967315673828,579.9999923706055" id="mmd-2-L_N15_N16_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N15_N16_0" data-points="W3sieCI6NDcxLjE0OTE2MjI5MjQ4MDgsInkiOjQ1Ni40OTk5OTIzNzA2MDU0N30seyJ4Ijo0NzAuNjQ5MTYyMjkyNDgwNDcsInkiOjQ1NS45OTk5OTIzNzA2MDU0N30seyJ4Ijo0NzAuNjQ5MTYyMjkyNDgwNDcsInkiOjQ3NS45OTk5OTIzNzA2MDU0N30seyJ4IjoxMjIuMjE5NjczMTU2NzM4MjgsInkiOjQ3NS45OTk5OTIzNzA2MDU0N30seyJ4IjoxMjIuMjE5NjczMTU2NzM4MjgsInkiOjU4My45OTk5OTIzNzA2MDU1fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M528.7317543029782,456.4999923706054L528.4817543029783,456.24999237060547Q528.2317543029785,455.99999237060547 528.2317543029785,456.3535457611986L528.2317543029785,488.92892455874Q528.2317543029785,495.99999237060547 521.160686491113,495.99999237060547L426.19791412534204,495.99999237060547Q419.12684631347656,495.99999237060547 419.12684631347656,503.07106018247094L419.12684631347656,591.7333246866862" id="mmd-2-L_N15_N17_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N15_N17_0" data-points="W3sieCI6NTI4LjczMTc1NDMwMjk3ODIsInkiOjQ1Ni40OTk5OTIzNzA2MDU0fSx7IngiOjUyOC4yMzE3NTQzMDI5Nzg1LCJ5Ijo0NTUuOTk5OTkyMzcwNjA1NDd9LHsieCI6NTI4LjIzMTc1NDMwMjk3ODUsInkiOjQ5NS45OTk5OTIzNzA2MDU0N30seyJ4Ijo0MTkuMTI2ODQ2MzEzNDc2NTYsInkiOjQ5NS45OTk5OTIzNzA2MDU0N30seyJ4Ijo0MTkuMTI2ODQ2MzEzNDc2NTYsInkiOjU5NS43MzMzMjQ2ODY2ODYyfV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M586.3143463134769,456.49999237060547L586.0643463134768,456.24999237060547Q585.8143463134766,455.99999237060547 585.8143463134766,456.35354576119886L585.8143463134766,625.5999908447266L585.8143463134766,680.1289215069821Q585.8143463134766,687.1999893188477 578.743278501611,687.1999893188477L510.2578099586754,687.1999893188477Q503.18674214680993,687.1999893188477 503.18674214680993,694.2710571307132L503.18674214680993,727.9999893188476" id="mmd-2-L_N15_N18_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N15_N18_0" data-points="W3sieCI6NTg2LjMxNDM0NjMxMzQ3NjksInkiOjQ1Ni40OTk5OTIzNzA2MDU0N30seyJ4Ijo1ODUuODE0MzQ2MzEzNDc2NiwieSI6NDU1Ljk5OTk5MjM3MDYwNTQ3fSx7IngiOjU4NS44MTQzNDYzMTM0NzY2LCJ5Ijo2MjUuNTk5OTkwODQ0NzI2Nn0seyJ4Ijo1ODUuODE0MzQ2MzEzNDc2NiwieSI6Njg3LjE5OTk4OTMxODg0Nzd9LHsieCI6NTAzLjE4Njc0MjE0NjgwOTkzLCJ5Ijo2ODcuMTk5OTg5MzE4ODQ3N30seyJ4Ijo1MDMuMTg2NzQyMTQ2ODA5OTMsInkiOjczMS45OTk5ODkzMTg4NDc2fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M158.9595642089844,667.1999893188477L158.95956420898438,680.1289215069822Q158.95956420898438,687.1999893188477 166.03063202084985,687.1999893188477L425.78754933494446,687.1999893188477Q432.85861714680993,687.1999893188477 432.85861714680993,694.2710571307132L432.85861714680993,727.9999893188476" id="mmd-2-L_N16_N18_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N16_N18_0" data-points="W3sieCI6MTU4Ljk1OTU2NDIwODk4NDQsInkiOjY2Ny4xOTk5ODkzMTg4NDc3fSx7IngiOjE1OC45NTk1NjQyMDg5ODQzOCwieSI6Njg3LjE5OTk4OTMxODg0Nzd9LHsieCI6NDMyLjg1ODYxNzE0NjgwOTkzLCJ5Ijo2ODcuMTk5OTg5MzE4ODQ3N30seyJ4Ijo0MzIuODU4NjE3MTQ2ODA5OTMsInkiOjczMS45OTk5ODkzMTg4NDc2fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M468.0226796468098,661.3333231608073L468.02267964680993,727.9999893188476" id="mmd-2-L_N17_N18_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N17_N18_0" data-points="W3sieCI6NDY4LjAyMjY3OTY0NjgwOTgsInkiOjY2MS4zMzMzMjMxNjA4MDczfSx7IngiOjQ2OC4wMjI2Nzk2NDY4MDk5MywieSI6NzMxLjk5OTk4OTMxODg0NzZ9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M85.47978210449216,667.1999893188477L85.47978210449219,723.1999893188477" id="mmd-2-L_N16_R15_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N16_R15_0" data-points="W3sieCI6ODUuNDc5NzgyMTA0NDkyMTYsInkiOjY2Ny4xOTk5ODkzMTg4NDc3fSx7IngiOjg1LjQ3OTc4MjEwNDQ5MjE5LCJ5Ijo3MjcuMTk5OTg5MzE4ODQ3N31d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M370.2310129801433,661.3333231608073L370.23101298014325,700.1289215069821Q370.23101298014325,707.1999893188477 363.1599451682778,707.1999893188477L165.54564158302435,707.1999893188477Q158.47457377115887,707.1999893188477 158.47457377115887,714.2710571307132L158.47457377115887,723.1999893188477" id="mmd-2-L_N17_R15_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N17_R15_0" data-points="W3sieCI6MzcwLjIzMTAxMjk4MDE0MzMsInkiOjY2MS4zMzMzMjMxNjA4MDczfSx7IngiOjM3MC4yMzEwMTI5ODAxNDMyNSwieSI6NzA3LjE5OTk4OTMxODg0Nzd9LHsieCI6MTU4LjQ3NDU3Mzc3MTE1ODg3LCJ5Ijo3MDcuMTk5OTg5MzE4ODQ3N30seyJ4IjoxNTguNDc0NTczNzcxMTU4ODcsInkiOjcyNy4xOTk5ODkzMTg4NDc3fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M445.0799713134762,768.4999893188477L444.8299713134764,768.2499893188476Q444.57997131347656,767.9999893188476 444.57997131347656,768.3535427094408L444.57997131347656,788.1289215069821Q444.57997131347656,795.1999893188477 437.5089035016111,795.1999893188477L242.3902079282392,795.1999893188477Q235.31914011637372,795.1999893188477 235.31914011637372,802.2710571307132L235.31914011637372,887.9999885559082" id="mmd-2-L_N18_N19_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N18_N19_0" data-points="W3sieCI6NDQ1LjA3OTk3MTMxMzQ3NjIsInkiOjc2OC40OTk5ODkzMTg4NDc3fSx7IngiOjQ0NC41Nzk5NzEzMTM0NzY1NiwieSI6NzY3Ljk5OTk4OTMxODg0NzZ9LHsieCI6NDQ0LjU3OTk3MTMxMzQ3NjU2LCJ5Ijo3OTUuMTk5OTg5MzE4ODQ3N30seyJ4IjoyMzUuMzE5MTQwMTE2MzczNzIsInkiOjc5NS4xOTk5ODkzMTg4NDc3fSx7IngiOjIzNS4zMTkxNDAxMTYzNzM3MiwieSI6ODkxLjk5OTk4ODU1NTkwODJ9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M491.965387980144,768.4999893188477L491.71538798014365,768.2499893188476Q491.46538798014325,767.9999893188476 491.46538798014325,768.3535427094412L491.46538798014325,879.1999893188477" id="mmd-2-L_N18_N20_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N18_N20_0" data-points="W3sieCI6NDkxLjk2NTM4Nzk4MDE0NCwieSI6NzY4LjQ5OTk4OTMxODg0Nzd9LHsieCI6NDkxLjQ2NTM4Nzk4MDE0MzI1LCJ5Ijo3NjcuOTk5OTg5MzE4ODQ3Nn0seyJ4Ijo0OTEuNDY1Mzg3OTgwMTQzMjUsInkiOjg4My4xOTk5ODkzMTg4NDc3fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M235.31914011637372,957.5999870300293L235.31914011637372,1002.3999862670898" id="mmd-2-L_N19_N21_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N19_N21_0" data-points="W3sieCI6MjM1LjMxOTE0MDExNjM3MzcyLCJ5Ijo5NTcuNTk5OTg3MDMwMDI5M30seyJ4IjoyMzUuMzE5MTQwMTE2MzczNzIsInkiOjEwMDYuMzk5OTg2MjY3MDg5OH1d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(434.4810956319173, 225.1999969482422)"><g class="label" data-id="L_N13_N14_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-54.6953125" y="-5" width="109.390625" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 미투여</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(566.4873364766438, 225.1999969482422)"><g class="label" data-id="L_N13_N15_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(122.04622650146484, 529.9999923706055)"><g class="label" data-id="L_N15_N16_0" transform="translate(-0.1390533447265625, -9)"><g><rect class="background" style="" x="-33.6875" y="-5" width="67.65310668945312" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">간격</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지남</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(418.73577880859375, 529.9999923706055)"><g class="label" data-id="L_N15_N17_0" transform="translate(-0.1558074951171875, -9)"><g><rect class="background" style="" x="-52.953125" y="-5" width="106.21786499023438" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">출혈</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 1,500</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mL</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(585.5343322753906, 529.9999923706055)"><g class="label" data-id="L_N15_N18_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(235.21600596110028, 829.1999893188477)"><g class="label" data-id="L_N18_N19_0" transform="translate(-0.1390533447265625, -9)"><g><rect class="background" style="" x="-81.2578125" y="-5" width="162.79373168945312" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">오염</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없음</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 조절된</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 개방</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(491.27788798014325, 829.1999893188477)"><g class="label" data-id="L_N18_N20_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-91.3125" y="-5" width="182.625" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">고름·천공·괴사·교액</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 절제</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default" id="mmd-2-flowchart-N12-0" data-look="classic" transform="translate(535.8180656433105, 53.599998474121094)"><rect class="basic label-container" style="" x="-138.70155334472656" y="-41.599998474121094" width="277.4031066894531" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑫</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 절개</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 60분</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 투여</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">vancomycin·FQ는</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 120분</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시작</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">타임아웃에서</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 확인</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-2-flowchart-N13-1" data-look="classic" transform="translate(535.8180656433105, 153.1999969482422)"><polygon points="9,0 175.8125,0 184.8125,-18 175.8125,-36 9,-36 0,-18" class="label-container" transform="translate(-92.40625,18)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑬</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 절개</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전에</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 들어갔나?</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N14-3" data-look="classic" transform="translate(434.7857831319173, 320.7999954223633)"><rect class="basic label-container" style="" x="-111.83436584472656" y="-41.599998474121094" width="223.66873168945312" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑭</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 절개</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전에</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 바로</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 투여</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">너무</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 일찍</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 들어갔으면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 카드</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">마취기록에</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 남김</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-2-flowchart-N15-5" data-look="classic" transform="translate(528.2317543029785, 429.1999931335449)"><polygon points="13.399999618530273,0 216.93036460876465,0 230.33036422729492,-26.799999237060547 216.93036460876465,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-115.16518211364746,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑮</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 재투여?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">간격</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지남</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 출혈</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> &gt;1,500</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mL</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N16-9" data-look="classic" transform="translate(122.21967315673828, 625.5999908447266)"><rect class="basic label-container" style="" x="-110.21967315673828" y="-41.599998474121094" width="220.43934631347656" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑯</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약제별</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 간격대로</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">cefazolin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 4시간</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">cefoxitin·pip-tazo</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2시간</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N17-11" data-look="classic" transform="translate(419.12684631347656, 628.5333239237467)"><rect class="basic label-container" style="" x="-146.6875" y="-32.79999923706055" width="293.375" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑰</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 간격</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 있는</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 앞당겨</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 1회</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">aminoglycoside·vancomycin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 제외</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N18-13" data-look="classic" transform="translate(468.02267964680993, 749.9999893188476)"><polygon points="9,0 131.65625,0 140.65625,-18 131.65625,-36 9,-36 0,-18" class="label-container" transform="translate(-70.328125,18)"></polygon><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑱</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 소견?</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-2-flowchart-R15-19" data-look="classic" transform="translate(121.97717793782556, 751.1999893188477)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-109.4921875" y="-24" width="218.984375" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">↩</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑮</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다음</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 간격</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 확인</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-2-flowchart-N19-23" data-look="classic" transform="translate(235.31914011637372, 924.7999877929688)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-106.70874786376953" y="-32.79999923706055" width="213.41749572753906" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑲</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 봉합으로</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 끝</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">배액관</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 있어도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 추가</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 함</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-2-flowchart-N20-25" data-look="classic" transform="translate(491.46538798014325, 924.7999877929688)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-109.4375" y="-41.599998474121094" width="218.875" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑳</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 치료로</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 바꿈:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 배양</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 채취</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">약</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> B28</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기간</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> C3</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">집도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 교수에게</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 알림</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-2-flowchart-N21-27" data-look="classic" transform="translate(235.31914011637372, 1039.1999855041504)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-126.40625" y="-32.79999923706055" width="252.8125" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">㉑</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 예방</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 처방</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 삭제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 확인</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">창상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 감염</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 의심은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> C11b</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-2-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-2-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-2-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">⑫ 절개 전 60분 안 투여 vancomycin·FQ는 120분 안 시작 타임아웃에서 시각 확인</span><div class="seq">↓ <span class="st q"><b>⑬ 절개 전에 들어갔나?</b></span><ul><li><span class="el">아니오 · 미투여</span>&nbsp;→ <span class="st">⑭ 절개 전에 바로 투여 너무 일찍 들어갔으면 카드 마취기록에 시각 남김</span><div class="seq">↓ <span class="st q"><b>⑮ 수술 중 재투여? 간격 지남 · 출혈 &gt;<span class="nb">1,500 mL</span></b></span><ul><li><span class="el">간격 지남</span>&nbsp;→ <span class="st">⑯ 약제별 간격대로 cefazolin <span class="nb">4시간</span> cefoxitin·pip-tazo <span class="nb">2시간</span></span><ul><li>→ <span class="st q"><b>⑱ 수술 중 소견?</b></span><ul><li><span class="el">오염 없음 · 조절된 개방</span>&nbsp;→ <span class="st"><span class="mk grn">●</span>⑲ 봉합으로 끝 배액관 있어도 추가 안 함</span><div class="seq">↓ <span class="st"><span class="mk grn">●</span>㉑ 수술 뒤 예방 처방 삭제 확인 창상 감염 의심은 C11b</span></div></li><li><span class="el">고름·천공·괴사·교액 절제</span>&nbsp;→ <span class="st"><span class="mk red">●</span>⑳ 치료로 바꿈: 배양 채취 약 B28 · 기간 C3 집도 교수에게 알림</span></li></ul></li><li>→ <span class="st">↩ ⑮ 다음 간격 다시 확인</span></li></ul></li><li><span class="el">출혈 &gt;<span class="nb">1,500 mL</span></span>&nbsp;→ <span class="st">⑰ 간격 있는 약 앞당겨 1회 aminoglycoside·vancomycin 제외</span><ul><li>→ <span class="ref"><b>⑱ 수술 중 소견?</b> <i>(위 단계)</i></span></li><li>→ <span class="ref">↩ ⑮ 다음 간격 다시 확인 <i>(위 단계)</i></span></li></ul></li><li><span class="el">아니오</span>&nbsp;→ <span class="ref"><b>⑱ 수술 중 소견?</b> <i>(위 단계)</i></span></li></ul></div></li><li><span class="el">예</span>&nbsp;→ <span class="ref"><b>⑮ 수술 중 재투여? 간격 지남 · 출혈 &gt;<span class="nb">1,500 mL</span></b> <i>(위 단계)</i></span></li></ul></div></div></details>
+<p><strong><span class="mk wrn">▲</span> 놓치면 안 되는 것:</strong></p>
+<ul>
+<li><strong>천공·고름·괴사가 있는 수술은 예방이 아니라 치료다.</strong> 예방 용량 1회로 끝내면 치료가 모자란다(③·⑳ → B28·C3).</li>
+<li><strong>절개 뒤에 들어간 예방 항생제는 효과가 없다.</strong> 타임아웃에서 투여 시각을 확인하고, 안 들어갔으면 절개 전에 준다(⑬·⑭).</li>
+<li><strong>긴 수술에서 재투여를 빠뜨리기 쉽다.</strong> cefazolin은 첫 투여 시각부터 <span class="nb">4시간</span>, cefoxitin·ampicillin-sulbactam·piperacillin-tazobactam은 <span class="nb">2시간</span>이다(⑯).</li>
+<li><strong>"penicillin 알레르기"라는 기록만으로 cefazolin을 빼지 않는다.</strong> 반응 종류를 묻고, cefazolin 자체 반응·중증 지연형 반응일 때만 대체 약을 쓴다(⑥·⑩).</li>
+<li><strong>배액관·카테터를 이유로 수술 뒤 예방 항생제를 이어 가지 않는다</strong>(⑲).</li>
+<li><strong>주입 중 두드러기·저혈압·기관지 경련이면 바로 주입을 멈추고 마취통증의학과를 부른다</strong>(②, B4).</li>
+</ul>
+<details class="allcards"><summary>차트 숫자 카드 전체 표 (펼치기)</summary>
+<table class="t">
+<thead>
+<tr>
+<th>상자</th>
+<th>기준·용량·시간</th>
+</tr>
+</thead>
+<tbody>
+<tr class="cardrow" data-syms="①"><td>①</td>
+<td>대상: 청결오염(위장관·담도를 조절된 상태로 엶) 수술 대부분, 오염 가능 수술, 그리고 인공물(mesh 등)을 넣거나 감염되면 피해가 큰 청결 수술. 저위험 정규 복강경 담낭절제는 예방이 필요 없을 수 있으나, 응급 수술·급성 담낭염·당뇨·70세 넘음·담관 스텐트·담낭 파열·개복 전환은 고위험이라 준다(EGS 담낭절제는 대개 고위험). 응급 개복·응급 복강경은 모두 이 차트로 들어온다. 적응증이 없는 저위험 청결·저위험 정규 복강경 담낭절제는 투여하지 않고 끝낸다 <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.154–155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.187">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2 주 l, PDF p.8">+1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="②"><td>②</td>
+<td>이미 감염된 수술(CDC 4급 불결·감염 창: 천공, 고름, 괴사 조직, 교액 장 절제, 실활 조직이 남은 오래된 외상 창) 또는 패혈증·패혈성 쇼크. 투여 중 두드러기·저혈압·기관지 경련이면 주입을 멈추고 B4(아나필락시스) <sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.183, p.187">2</a></sup> · B4</td>
+</tr>
+<tr class="cardrow" data-syms="③"><td>③</td>
+<td>불결 창에 주는 항생제는 감염 치료다. 첫 약·용량은 B28, 기간은 C3. 패혈증·패혈성 쇼크면 <span class="nb">1시간</span> 안 시작(B3). 배양은 받되 배양 때문에 첫 투여를 늦추지 않는다. 천공 위·십이지장 궤양은 C14, 교액 탈장은 C32, 담낭염은 C17 <sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.187">2</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.17 p.313">2</a></sup> · B3·B28·C3</td>
+</tr>
+<tr class="cardrow" data-syms="④"><td>④</td>
+<td>다른 부위(폐렴·요로 등) 감염으로 치료 항생제를 받는 중인 환자. 수술 부위 자체가 감염이면 ②로 돌아가 치료로 본다. 정규 수술이면 그 감염을 먼저 치료하고 수술 연기를 검토한다(응급 수술은 그대로 진행) <sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.12">+1</a></sup><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.156">1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑤"><td>⑤</td>
+<td>"덮는다" = 그 수술에서 흔한 균(피부 포도알균·연쇄알균, 위장관 수술이면 장내 그람음성균, 하부 위장관이면 혐기균)에 효과가 있다. 판단이 어려우면 약제부·감염내과 <sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.12">+1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑤"><td>⑤-1</td>
+<td>쓰고 있는 약이 덮으면 그 약을 절개 전 60분 안에 한 번 더 준다(다음 정규 투여 시각과 겹치면 앞당겨 준다 <span class="hosp">원내 확인</span>). vancomycin·aminoglycoside는 직전 투여 시각과 신기능을 수술장 약국과 확인한 뒤 준다 <span class="hosp">원내 확인</span>. 덮지 않으면 ⑥으로 가서 이 수술의 예방 약을 따로 준다 <sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.12">+1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑥"><td>⑥</td>
+<td>반응 종류부터 묻는다: 두드러기·혈관부종·기관지 경련·아나필락시스(즉시형, 제1형) / 혈청병·SJS·TEN·DRESS·간질성 신염·용혈·혈구감소·약열(제2–4형, 중증 지연형) / 구역·설사 같은 부작용(알레르기 아님). 자가 보고 β-lactam 알레르기의 <span class="nb">약 5%</span>만 피부시험 양성이고, 진짜 penicillin 알레르기에서 cephalosporin 반응은 <span class="nb">약 2%</span>다. penicillin 즉시형 알레르기여도 cefazolin은 쓴다(곁사슬이 다름) <strong>[대표 결정]</strong>(8절 D3-4). cefazolin 자체 반응, 어떤 cephalosporin인지 모르는 반응, β-lactam 중증 지연형이면 ⑩ <sup class="ct"><a href="#ref-3" title="교과서: EGSPA 2019 ch.4 p.63">3</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I 주 f">4</a></sup><sup class="ct"><a href="#ref-9" title="지침: Khan 2022">9</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑦"><td>⑦</td>
+<td>상부·담도·탈장·청결: 위·십이지장(천공 아님), 담도·간담췌, 탈장(mesh 포함, 장 절제 없음), 비장·유방·기타 청결 수술, 비폐색 소장. 하부 위장관: 충수절제(단순), 폐색 소장, 대장·직장 <sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2, PDF p.5–6">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑧"><td>⑧</td>
+<td>cefazolin <span class="nb">2 g</span> IV, 체중 120 kg 이상이면 <span class="nb">3 g</span>. 신기능이 나빠도 첫 예방 용량은 줄이지 않는다. 담도 수술에서 수술 전 담즙 배양 양성이면 그 균에 맞춘 약(예: piperacillin-tazobactam <span class="nb">3.375 g</span> IV) <sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 1, PDF p.3–4">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I·II">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑨"><td>⑨</td>
+<td>cefazolin <span class="nb">2 g</span> IV(120 kg 이상 <span class="nb">3 g</span>) + metronidazole <span class="nb">500 mg</span> IV. 대안: cefoxitin <span class="nb">2 g</span> IV 단독(metronidazole 진짜 알레르기 때) 또는 cefotetan <span class="nb">2 g</span> IV 단독 — 원내 보유 <span class="hosp">원내 확인</span>. 정규 대장 수술의 경구 항생제·장 준비는 대장항문외과 기준 <sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2, PDF p.5–6">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I 주 e">4</a></sup><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.154–155">1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑩"><td>⑩</td>
+<td>청결(탈장·유방·비장 등): vancomycin IV(&lt;80 kg <span class="nb">1 g</span>, 80 kg 이상 100 kg 미만 <span class="nb">1.25 g</span>, 100–120 kg <span class="nb">1.5 g</span>, &gt;120 kg <span class="nb">2 g</span>) 또는 clindamycin <span class="nb">900 mg</span> IV. CMC 감수성이 같다면 vancomycin을 먼저(스탠포드 근거: MSSA clindamycin 감수성 <span class="nb">77%</span>) <span class="hosp">원내 확인</span>. 위·십이지장: levofloxacin <span class="nb">500 mg</span> IV 단독 또는 + metronidazole <span class="nb">500 mg</span> IV <strong>[대표 결정]</strong>(8절 D3-6). 담도: metronidazole <span class="nb">500 mg</span> IV + levofloxacin <span class="nb">500 mg</span> IV. 비폐색 소장: clindamycin <span class="nb">900 mg</span> IV + (gentamicin <span class="nb">5 mg</span>/kg IV 1회 또는 aztreonam <span class="nb">2 g</span> IV 또는 플루오로퀴놀론). 하부 위장관: metronidazole <span class="nb">500 mg</span> IV + (gentamicin <span class="nb">5 mg</span>/kg IV 1회 또는 levofloxacin <span class="nb">500 mg</span> IV). 플루오로퀴놀론은 CMC 대장균 내성률을 보고 고른다 <span class="hosp">원내 확인</span> <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I·주 a·표 II">4</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 1·표 2, PDF p.3, p.5–6">+1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑪"><td>⑪</td>
+<td>MRSA 보균(선별 양성·과거 MRSA 감염) 또는 정규 대장 수술 전 ESBL 장내세균 보균이 알려진 경우. 새 선별검사를 하지 않더라도 기존 양성 기록, 과거 MRSA·다제내성균 감염은 수술 전 미생물 기록에서 확인한다 <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.156">1</a></sup><sup class="ct"><a href="#ref-8" title="지침: ESCMID/EUCIC 2023">8</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑪"><td>⑪-1</td>
+<td>MRSA: 지금 요법에 vancomycin이 없으면 더한다(cefazolin을 쓰는 환자는 cefazolin을 빼지 않고, ⑩에서 vancomycin을 고른 환자는 더하지 않는다). ESBL 보균 대장 수술: 표적 예방을 고려할 수 있다(조건부, 낮은 근거) — 약은 감염내과와 정함. 일상적 vancomycin 예방은 하지 않는다 <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155–156">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.189">2</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup><sup class="ct"><a href="#ref-8" title="지침: ESCMID/EUCIC 2023">8</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑫"><td>⑫</td>
+<td>절개 전 60분 안에 투여하고 절개 때 주입이 끝나 있게 한다 <strong>[대표 결정]</strong>(8절 D3-1). vancomycin·플루오로퀴놀론은 주입에 <span class="nb">1–2시간</span> 걸리므로 절개 전 120분 안에 시작해 절개 전에 끝낸다. 투여는 수술장(마취 유도 전후) 또는 수술 전 대기실에서 한다 — 병동에서 "수술 부르면 투여"는 시간을 맞추지 못한다 <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.188–190">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.3">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑬"><td>⑬</td>
+<td>타임아웃 항목: 약 이름, 투여 시각, 체중 용량, 재투여 예정 시각(원내 절차 <span class="hosp">원내 확인</span>) 측정 근거: <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.161 표 11.2 SCIP-Inf 1·2·8">1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑭"><td>⑭</td>
+<td>투여가 안 됐으면 절개 전에 바로 준다. 60분(vancomycin·FQ는 120분)보다 일찍 들어갔으면 자동으로 다시 주지 않는다: 재투여 간격(⑯)을 그 투여 시각부터 재고, β-lactam을 절개 전 1회 더 줄지는 마취의·수술장 약국과 정한다 <span class="hosp">원내 확인</span>. vancomycin·aminoglycoside는 반복하지 않는다. 이미 절개했으면 알아챈 즉시 주고 기록한다 <span class="hosp">원내 확인</span> <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.3, p.15">+1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑮"><td>⑮</td>
+<td>재투여 간격은 수술 시작이 아니라 <strong>첫 투여 시각부터</strong> 잰다. 출혈 &gt;<span class="nb">1,500 mL</span>이면 간격 전이라도 재투여한다 <sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.15">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑯"><td>⑯</td>
+<td>cefazolin <span class="nb">4시간</span>, cefuroxime <span class="nb">4시간</span>, aztreonam <span class="nb">4시간</span>, cefoxitin <span class="nb">2시간</span> <strong>[대표 결정]</strong>(8절 D3-3), ampicillin-sulbactam <span class="nb">2시간</span>, piperacillin-tazobactam <span class="nb">2시간</span>, cefotetan <span class="nb">6시간</span>, clindamycin <span class="nb">6시간</span> <span class="hosp">원내 확인</span>. 재투여 없음: vancomycin, metronidazole, gentamicin, 플루오로퀴놀론, ertapenem, ceftriaxone(보통 길이 수술). 간격은 정상 신기능 기준이다. 신기능 저하·투석·CRRT는 재투여가 필요 없을 수 있어 수술장 약국에 확인한다. <span class="nb">8시간</span> 넘는 수술은 누적량을 마취과·수술장 약사가 확인 <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 1, PDF p.3–4; 표 2 주 a, PDF p.8; PDF p.15">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 II">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑰"><td>⑰</td>
+<td>출혈 &gt;<span class="nb">1,500 mL</span>: 재투여 간격이 있는 약(⑯의 β-lactam·clindamycin)은 앞당겨 한 번 더 주고, 그 시각부터 다음 간격을 다시 잰다(⑮). aminoglycoside·vancomycin은 출혈로 추가하지 않는다. 재투여 없음 약(metronidazole·ertapenem·ceftriaxone·FQ)은 수술장 약국에 확인 <sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.15">+1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑱"><td>⑱</td>
+<td>수술 기록에 창 등급(CDC 1–4)을 적는다. 예상 밖 소견: 고름, 천공·장 내용물 유출, 괴사, 교액 장 절제. 감염이 자리 잡지 않은 큰 유출·급성 비화농 염증(3 오염)은 집도의가 예방 종료(⑲) 또는 짧은 치료(C3) 중 하나를 정해 수술 기록에 남긴다. 응급 탈장은 Q8(⑲·⑳) <sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.183, p.187">2</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑲"><td>⑲</td>
+<td>청결·청결오염 수술은 봉합 뒤 예방 항생제를 더 주지 않는다. 배액관·중심정맥관·도뇨관이 있어도 같다 <strong>[대표 결정]</strong>(8절 D3-2). 응급 탈장: 장 절제·오염이 없으면 봉합으로 끝(대표 결정 Q8). 외상 환자도 손상이 심하다는 이유로 늘리지 않는다 <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.188–189">2</a></sup><sup class="ct"><a href="#ref-5" title="지침: CDC 2017 PDF p.3">5</a></sup><sup class="ct"><a href="#ref-6" title="지침: WHO 2016">6</a></sup><sup class="ct"><a href="#ref-+2" title="지침: SHEA/IDSA/APIC 2022">+2</a></sup><sup class="ct"><a href="#ref-7" title="지침: de Jonge 2020">7</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑳"><td>⑳</td>
+<td>감염 소견이 있으면 예방에서 치료로 바꾼다. 고름·복수 배양을 받되 치료를 늦추지 않는다. 수술 중 배양 결과를 예방 연장의 근거로 쓰지 않는다. 응급 탈장 장 절제·고름·장 내용물 오염은 감염 치료(대표 결정 Q8). 약 B28, 기간 C3 <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.157">1</a></sup> · 대표 결정 Q8</td>
+</tr>
+<tr class="cardrow" data-syms="㉑"><td>㉑</td>
+<td>수술 당일 처방 목록에서 예방 목적 처방이 남아 있으면 지운다(<span class="nb">24시간</span> 안 점검). 수술 뒤 <span class="nb">30일</span> 안 창상 감염 의심은 C11b <sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.150–151, p.161">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.178–179, p.191">2</a></sup></td>
+</tr>
+</tbody>
+</table></details>
+<p><strong>부를 사람:</strong></p>
+<table class="t">
+<thead>
+<tr>
+<th>상황</th>
+<th>누구</th>
+<th>언제</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>예방 약 처방</td>
+<td>외과 담당 전공의(처방)</td>
+<td>수술 결정 즉시</td>
+</tr>
+<tr>
+<td>수술장 투여·재투여 시각</td>
+<td>마취통증의학과(투여·기록)</td>
+<td>마취 유도 전후, 간격마다</td>
+</tr>
+<tr>
+<td>원내 기준과 다른 약이 필요함, MRSA·ESBL 보균, β-lactam 중증 반응 병력</td>
+<td>감염내과, 약제부(수술장 약국)</td>
+<td>수술 전</td>
+</tr>
+<tr>
+<td>신기능 저하에서 gentamicin·재투여 간격</td>
+<td>약제부(수술장 약국)</td>
+<td>투여 전</td>
+</tr>
+<tr>
+<td>예상 밖 감염 소견(⑳), 원내 기준과 다른 선택의 최종 결정</td>
+<td>집도 교수</td>
+<td>수술 중</td>
+</tr>
+<tr>
+<td>투여 중 아나필락시스</td>
+<td>마취통증의학과 즉시(B4)</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>응급 수술 야간·휴일</td>
+<td>당직 집도의 + 당직 마취의 <span class="hosp">원내 확인</span></td>
+<td>같은 기준</td>
+</tr>
+<tr>
+<td>미응답</td>
+<td>마취 담당 교수 <span class="hosp">원내 확인</span></td>
+<td>응답 기준 시간 <span class="hosp">원내 확인</span></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Scope & Definitions"><span class="no">2</span>범위와 정의</h2>
+<ul>
+<li><strong>대상:</strong> 18세 이상 외과(EGS 포함) 정규·응급 수술의 예방 항생제. 장소: 응급실·병동(처방), 수술장·회복실(투여). 사용자: 외과, 마취통증의학과, 수술장 간호사, 약제부.</li>
+<li><strong>다루지 않는 것 → 갈 곳:</strong><ul>
+<li>이미 감염된 수술의 치료 항생제(약·첫 용량) → B28, 항생제 기간 → C3</li>
+<li>치료 항생제의 신기능·비만·CRRT 용량 → D2</li>
+<li>수술 뒤 창상 감염의 진단·처치 → C11b</li>
+<li>MRSA 탈집락(mupirocin)·격리·다제내성균 관리 → B33</li>
+<li>수술 전후 혈당 목표 → B21</li>
+<li>개방 골절·다발 외상의 항생제 → A8(정형외과 협진)</li>
+</ul>
+</li>
+<li><strong>이 장 대상이 아님:</strong> 소아, 장기 이식(이식 프로토콜), 심장·인공관절 정형 수술(해당 과 지침), 산과·비뇨의학과 수술(해당 과 기준). IR 시술 예방은 IR 기준 <span class="hosp">원내 확인</span>.</li>
+<li><strong>수술 창 등급(CDC):</strong><ul>
+<li>1 청결: 염증 없음, 호흡기·소화기·생식기·비뇨기를 열지 않음.</li>
+<li>2 청결오염: 위장관·담도 등을 조절된 상태로 엶, 큰 오염 없음.</li>
+<li>3 오염: 위장관 내용물이 크게 샘, 고름 없는 급성 염증, 새 외상 창.</li>
+<li>4 불결·감염: 천공, 고름, 괴사 조직, 오래된 외상 창 — 예방이 아니라 치료.</li>
+</ul>
+</li>
+<li><strong>예방 항생제의 원칙:</strong> 수술 동안 절개 부위의 조직 농도를 유지해 절개창 감염을 줄이는 것이다. 열려 있는 동안의 절개창만 보호한다. 수술 뒤 폐렴·요로감염·카테터 감염은 막지 못한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.151, p.154">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.183, p.187">2</a></sup><sup class="ct"><a href="#ref-5" title="지침: CDC 2017">5</a></sup></span></li>
+</ul>
+<h2 class="sec" data-en="Key Recommendations"><span class="no">3</span>핵심 권고</h2>
+<aside class="note">
+<p>읽는 법: 굵은 글씨가 권고, 그 아래가 조건과 숫자, 마지막 줄이 근거다.</p>
+</aside>
+<h4>대상 가르기</h4>
+<div class="recb"><div class="rec"><span class="rn">1</span><p class="rh">예방 항생제는 청결오염 수술 대부분과 오염 가능 수술, 인공물을 넣는 청결 수술에 쓴다. 이미 감염된(불결) 수술의 항생제는 예방이 아니라 치료다.</p></div><div class="recbody">
+<ul>
+<li>천공 복막염·농양·괴사성 연조직 감염·교액 장 절제는 치료 항생제(B28)와 기간(C3)을 따른다.</li>
+<li>천공 위·십이지장 궤양 봉합도 치료다(C14).</li>
+<li>저위험 정규 복강경 담낭절제는 예방이 필요 없을 수 있으나, 응급 수술·급성 담낭염·70세 넘음·당뇨·담관 스텐트는 고위험이라 준다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.187">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.154">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2 주 l, PDF p.8">+1</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">2</span><p class="rh">다른 부위 감염으로 치료 항생제를 받고 있는 환자도 수술 중 조직 농도를 맞추기 위해 예방 항생제를 받는다.</p></div><div class="recbody">
+<ul>
+<li>쓰고 있는 약이 이 수술의 예방에 맞으면 절개 전 60분 안에 한 번 더 주는 것으로 충분하다.</li>
+<li>맞지 않으면 이 수술의 예방 약을 따로 준다.</li>
+<li>수술 부위 자체가 감염된 수술은 권고 1의 치료로 본다.</li>
+<li>정규 수술이면 그 감염을 먼저 치료하고 수술 연기를 검토한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.12">+1</a></sup><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.156">1</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">3</span><p class="rh">수술 중 예상 밖 감염 소견(고름·천공·괴사)이 나오면 예방에서 치료로 바꾸고 배양을 받는다.</p></div><div class="recbody">
+<ul>
+<li>배양 때문에 치료를 늦추지 않는다. 수술 중 배양 결과를 예방 연장의 근거로 쓰지 않는다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.157">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.17 p.313">2</a></sup></span></li>
+</ul>
+</div></div><h4>약 고르기</h4>
+<div class="recb"><div class="rec"><span class="rn">4</span><p class="rh">대부분의 청결·청결오염 수술은 cefazolin을 쓴다.</p></div><div class="recbody">
+<ul>
+<li>위·십이지장, 담도·간담췌, 탈장, 비장·유방, 비폐색 소장이 해당한다.</li>
+<li>넓은 범위의 항생제가 오래된 좁은 범위 약보다 예방 효과가 낫다는 근거는 적다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.188–189">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I">4</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">5</span><p class="rh">충수절제·폐색 소장·대장 등 하부 위장관 수술은 cefazolin + metronidazole을 쓴다.</p></div><div class="recbody">
+<ul>
+<li>대안은 cefoxitin 단독(metronidazole 진짜 알레르기 때) 또는 cefotetan 단독이다(원내 보유 <span class="hosp">원내 확인</span>).</li>
+<li>정규 대장 수술의 경구 항생제 + 기계적 장 준비는 대장항문외과 기준을 따른다. 경구 항생제를 써도 절개 전 정맥 예방은 그대로 준다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.154–155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.187">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2, PDF p.5–6; 주 m, PDF p.8">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I 주 e">4</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">6</span><p class="rh">플루오로퀴놀론과 카바페넴은 일상 예방에 쓰지 않는다.</p></div><div class="recbody">
+<ul>
+<li>플루오로퀴놀론은 β-lactam 금기 환자의 대체 약으로만 쓰고, CMC 대장균 내성률을 본다.</li>
+<li>ertapenem은 대장 수술의 선택지이지만 일상 사용은 원내 판단으로 둔다 <span class="hosp">원내 확인</span>.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.154">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2 주 h">+1</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">7</span><p class="rh">β-lactam 알레르기는 반응 종류를 확인한 뒤 처리한다. penicillin 즉시형(IgE) 알레르기에서도 cefazolin은 쓴다.</p></div><div class="recbody">
+<ul>
+<li>cefazolin 자체 반응, 어떤 cephalosporin인지 모르는 반응, β-lactam 중증 지연형 반응(SJS·TEN·DRESS 등)일 때만 대체 약을 쓴다. <strong>[대표 결정]</strong>(8절 D3-4)</li>
+<li>대체: 청결은 vancomycin 또는 clindamycin, 위·십이지장은 levofloxacin(± metronidazole) <strong>[대표 결정]</strong>(8절 D3-6), 담도는 metronidazole + levofloxacin, 비폐색 소장은 clindamycin + (gentamicin 또는 aztreonam 또는 플루오로퀴놀론), 하부 위장관은 metronidazole + (gentamicin 또는 플루오로퀴놀론).</li>
+<li>자가 보고 β-lactam 알레르기의 <span class="nb">약 5%</span>만 피부시험 양성이고, 진짜 penicillin 알레르기에서 cephalosporin 반응은 <span class="nb">약 2%</span>다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-3" title="교과서: EGSPA 2019 ch.4 p.63">3</a></sup><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I">4</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 2, PDF p.5–6">+1</a></sup><sup class="ct"><a href="#ref-9" title="지침: Khan 2022">9</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">8</span><p class="rh">vancomycin은 일상 예방에 쓰지 않는다. MRSA 보균이 알려진 환자에게는 지금 요법에 vancomycin을 더한다.</p></div><div class="recbody">
+<ul>
+<li>cefazolin은 빼지 않는다. 대체 약으로 이미 vancomycin을 쓰면 더하지 않는다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155–156">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.189">2</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">9</span><p class="rh">수술 전 ESBL 장내세균 보균이 알려진 환자의 대장 수술은 표적 예방 항생제를 고려할 수 있다(조건부, 낮은 근거).</p></div><div class="recbody">
+<ul>
+<li>원내 선별 체계가 없으면 적용하지 않는다. 약은 감염내과와 정한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-8" title="지침: ESCMID/EUCIC 2023">8</a></sup><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.156">1</a></sup></span></li>
+</ul>
+</div></div><h4>용량·시간</h4>
+<div class="recb"><div class="rec"><span class="rn">10</span><p class="rh">용량은 체중으로 정한다: cefazolin <span class="nb">2 g</span>, 120 kg 이상 <span class="nb">3 g</span>.</p></div><div class="recbody">
+<ul>
+<li>vancomycin은 체중 구간 용량(&lt;80 kg <span class="nb">1 g</span>, 80 kg 이상 100 kg 미만 <span class="nb">1.25 g</span>, 100–120 kg <span class="nb">1.5 g</span>, &gt;120 kg <span class="nb">2 g</span>) <strong>[대표 결정]</strong>(8절 D3-5).</li>
+<li>gentamicin은 <span class="nb">5 mg</span>/kg 1회, 실제 체중이 이상체중보다 <span class="nb">20%</span> 넘게 많으면 보정 체중 = 이상체중 + 0.4 × (실제 체중 − 이상체중).</li>
+<li>신기능이 나빠도 첫 예방 용량은 줄이지 않는다. 예외로 gentamicin은 CrCl &lt;<span class="nb">20 mL</span>/min이면 <span class="nb">2 mg</span>/kg 1회 또는 약제부와 정한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.188">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 1, PDF p.3–4">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 II">4</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">11</span><p class="rh">절개 전 60분 안에 투여한다. vancomycin·플루오로퀴놀론은 절개 전 120분 안에 시작한다.</p></div><div class="recbody">
+<ul>
+<li>절개 때 주입이 끝나 있어야 한다. <strong>[대표 결정]</strong>(8절 D3-1)</li>
+<li>투여는 수술장 또는 수술 전 대기실에서 한다. 병동에서 "수술 부르면 투여"는 시간을 맞추지 못한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.188–190">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.3">+1</a></sup><sup class="ct"><a href="#ref-+2" title="지침: SHEA/IDSA/APIC 2022">+2</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">12</span><p class="rh">수술 중 재투여는 약제별 간격(6절)을 따르고, 간격은 첫 투여 시각부터 잰다.</p></div><div class="recbody">
+<ul>
+<li><span class="nb">4시간</span> 간격은 cefazolin·cefuroxime·aztreonam이다. cefoxitin·ampicillin-sulbactam·piperacillin-tazobactam은 <span class="nb">2시간</span>이다.</li>
+<li>출혈 &gt;<span class="nb">1,500 mL</span>이면 재투여 간격이 있는 약을 앞당겨 추가하되 aminoglycoside·vancomycin은 출혈로 추가하지 않는다.</li>
+<li>간격은 정상 신기능 기준이다. 신기능 저하·투석·CRRT는 수술장 약국에 확인한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 1, PDF p.3–4; 표 2 주 a, PDF p.8; PDF p.15">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 II">4</a></sup></span></li>
+</ul>
+</div></div><h4>종료</h4>
+<div class="recb"><div class="rec"><span class="rn">13</span><p class="rh">청결·청결오염 수술은 봉합 뒤 예방 항생제를 더 주지 않는다(배액관이 있어도).</p></div><div class="recbody">
+<ul>
+<li>최선의 예방 원칙을 지킨 시험에서 수술 뒤 연장은 SSI를 줄이지 않았다(RR 1.04, <span class="nb">95%</span> CI 0.85–1.27).</li>
+<li>오래 쓰면 C. difficile 감염, 수술 부위와 무관한 병원감염, 다제내성균이 늘어난다.</li>
+<li>외상 환자도 손상이 심하다는 이유로 늘리지 않는다.</li>
+<li><strong>[대표 결정]</strong>(8절 D3-2)</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.188–189">2</a></sup><sup class="ct"><a href="#ref-5" title="지침: CDC 2017 PDF p.3 Category IA">5</a></sup><sup class="ct"><a href="#ref-6" title="지침: WHO 2016">6</a></sup><sup class="ct"><a href="#ref-+2" title="지침: SHEA/IDSA/APIC 2022">+2</a></sup><sup class="ct"><a href="#ref-7" title="지침: de Jonge 2020 PDF p.1, p.5">7</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025">4</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">14</span><p class="rh">응급 탈장은 장 절제·오염이 없으면 봉합으로 끝내고, 장 절제·고름·장 내용물 오염이 있으면 감염 치료로 본다.</p></div><div class="recbody">
+<ul>
+<li>치료 기간은 C3, 탈장 수술 결정은 C32.</li>
+<li class="ev"><b>근거</b><span>대표 결정 Q8 / <sup class="ct"><a href="#ref-5" title="지침: CDC 2017">5</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013">+1</a></sup></span></li>
+</ul>
+</div></div><h4>함께 지킬 것</h4>
+<div class="recb"><div class="rec"><span class="rn">15</span><p class="rh">예방 항생제와 함께 항생제 아닌 SSI 예방을 지킨다.</p></div><div class="recbody">
+<ul>
+<li>털은 면도칼로 밀지 않는다. 필요하면 clipper로 자른다(면도 RR 2.02 vs clipping).</li>
+<li>피부 소독은 chlorhexidine–alcohol을 쓴다(표재 SSI <span class="nb">4.2%</span> vs povidone–iodine <span class="nb">8.6%</span>). 알코올 제제는 인화성이 있어 완전히 마른 뒤 덮고 전기소작을 쓴다.</li>
+<li>수술 중 정상 체온을 유지하고, 혈당 목표는 B21을 따른다.</li>
+<li>항생제를 배액관·카테터를 "덮으려고", 세척액에 섞어서, 술기를 대신하려고 쓰지 않는다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.153–155">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.183, p.185">2</a></sup><sup class="ct"><a href="#ref-5" title="지침: CDC 2017 PDF p.1">5</a></sup><sup class="ct"><a href="#ref-+2" title="지침: SHEA/IDSA/APIC 2022">+2</a></sup></span></li>
+</ul>
+</div></div><h2 class="sec" data-en="Assessment & Diagnosis"><span class="no">4</span>평가와 진단</h2>
+<h3>4-1. 수술 전에 확인할 것</h3>
+<table class="t">
+<thead>
+<tr>
+<th>항목</th>
+<th>무엇을</th>
+<th>어디로</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수술 종류·예상 창 등급</td>
+<td>청결·청결오염·오염·불결</td>
+<td>청결오염·오염, 인공물·고위험 청결이면 예방(⑦), 불결이면 치료(③), 저위험 청결은 투여 안 함(①)</td>
+</tr>
+<tr>
+<td>이미 쓰는 항생제</td>
+<td>약·마지막 투여 시각</td>
+<td>④·⑤</td>
+</tr>
+<tr>
+<td>β-lactam 알레르기</td>
+<td>반응 종류·시기·이후 cephalosporin 사용 여부</td>
+<td>⑥</td>
+</tr>
+<tr>
+<td>체중</td>
+<td>실제 체중, 이상체중(gentamicin)</td>
+<td>⑧·6절</td>
+</tr>
+<tr>
+<td>신기능</td>
+<td>CrCl(gentamicin, 재투여 간격)</td>
+<td>6절, 약제부</td>
+</tr>
+<tr>
+<td>보균·미생물 기록</td>
+<td>MRSA 선별, ESBL, 과거 다제내성균 감염, 담즙 배양</td>
+<td>⑪, ⑧</td>
+</tr>
+<tr>
+<td>수술 예상 시간·출혈</td>
+<td>재투여 시각 미리 잡기</td>
+<td>⑯·⑰</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>입원 <span class="nb">72시간</span> 안에도 병원 내 다제내성균 집락이 흔히 생긴다. 입원 중인 환자는 수술 전 미생물 기록을 보고 약을 고른다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.156">1</a></sup><sup class="ct"><a href="#ref-3" title="교과서: EGSPA 2019 ch.4 p.63">3</a></sup></span></li>
+</ul>
+<h3>4-2. 알레르기 병력 묻는 법</h3>
+<ul>
+<li>언제, 어떤 약, 무슨 반응(두드러기·숨참·혈압 저하 / 피부 벗겨짐·고열·장기 침범 / 위장 증상), 그 뒤 같은 계열을 써 봤는지 묻는다.</li>
+<li>위장 증상만 있으면 알레르기로 보지 않는다. 가벼운 발진은 저위험 병력으로 보고, 기록은 지우지 않은 채 평가한다.</li>
+<li>IgE 반응은 시간이 지나면 줄어 10년 뒤 <span class="nb">20%</span> 미만에서만 남는다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-3" title="교과서: EGSPA 2019 ch.4 p.63">3</a></sup><sup class="ct"><a href="#ref-9" title="지침: Khan 2022">9</a></sup></span></li>
+</ul>
+<h2 class="sec" data-en="Management"><span class="no">5</span>치료: 투여 운영</h2>
+<h3>5-1. 투여 시각</h3>
+<ul>
+<li>처방은 수술 결정 때 내고, 투여는 수술장(마취 유도 전후) 또는 수술 전 대기실에서 한다.</li>
+<li>절개 전 60분 안(vancomycin·FQ는 120분 안 시작), 절개 때 주입이 끝나게 한다.</li>
+<li>타임아웃에서 투여 시각을 확인한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.189–190">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: CPACS 2013 ch.11 p.155">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.3">+1</a></sup></span></li>
+</ul>
+<h3>5-2. 수술 중 재투여</h3>
+<ul>
+<li>간격은 첫 투여 시각부터 잰다. 마취 기록에 다음 재투여 시각을 미리 적는다 <span class="hosp">원내 확인</span>(알림 방식).</li>
+<li><span class="nb">8시간</span> 넘는 수술: <span class="nb">2시간</span> 간격 약(cefoxitin·ampicillin-sulbactam·piperacillin-tazobactam)과 <span class="nb">4시간</span> 간격 약은 누적량이 커진다(예: ampicillin-sulbactam <span class="nb">3 g</span>을 0·2·4·6·<span class="nb">8시간</span> = <span class="nb">15 g</span>). <span class="nb">8시간</span>째 투여 전에 마취통증의학과·수술장 약사가 누적량을 확인한다. 누적 상한 값은 정하지 않았다 <span class="hosp">원내 확인</span>(약제부 허가사항 대조).</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 PDF p.15">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 II">4</a></sup></span></li>
+</ul>
+<h3>5-3. 종료</h3>
+<ul>
+<li>봉합으로 끝낸다. 수술 뒤 처방 세트에 예방 항생제가 자동으로 들어가지 않게 한다 <span class="hosp">원내 확인</span>.</li>
+<li>심장·인공관절 정형 수술처럼 수술 뒤 투여를 허용하는 수술은 <span class="nb">24시간</span> 안(이 장 대상 아님).</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-5" title="지침: CDC 2017">5</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 III">4</a></sup></span></li>
+</ul>
+<h3>5-4. 특수 상황</h3>
+<ul>
+<li><strong>응급 수술:</strong> 같은 원칙. 이미 감염된 수술이면 치료 항생제가 이미 들어가 있어야 하고(B28), 예방 약을 따로 더하지 않는다. 마지막 투여가 오래됐으면 절개 전 재투여는 B28 간격으로 정한다.</li>
+<li><strong>외상 개복:</strong> 예방 원칙은 같다. 장 손상으로 큰 오염이 있으면 집도의가 예방 종료 또는 짧은 치료(C3)를 정해 기록한다. 손상이 심하다는 이유로 늘리지 않는다.</li>
+<li><strong>비만:</strong> cefazolin 120 kg 이상 <span class="nb">3 g</span>, gentamicin 보정 체중. 그 밖의 약 용량은 D2.</li>
+<li><strong>신기능 저하:</strong> 첫 용량은 그대로. 재투여 간격·gentamicin은 약제부.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: ACSH1 2017 ch.10 p.189">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 1 주 g">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 II">4</a></sup></span></li>
+</ul>
+<h2 class="sec" data-en="Order Sets"><span class="no">6</span>처방 표 (초안 — 약제부·담당 교수 확인)</h2>
+<h3>6-1. 수술별 선택</h3>
+<table class="t">
+<thead>
+<tr>
+<th>수술</th>
+<th>1차</th>
+<th>β-lactam 금기(⑩)</th>
+<th>확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>위·십이지장(정규 궤양 절제·위절제·비만·Whipple). <strong>천공은 치료</strong> → C14</td>
+<td>Cefazolin</td>
+<td>Levofloxacin 또는 metronidazole + levofloxacin [대표 결정 D3-6]</td>
+<td>HIRA 평가 기준</td>
+</tr>
+<tr>
+<td>담도·간담췌, 응급·고위험 복강경 담낭절제</td>
+<td>Cefazolin(수술 전 담즙 배양 양성이면 표적, 예: piperacillin-tazobactam)</td>
+<td>Metronidazole + levofloxacin</td>
+<td>급성 담낭염 치료 중이면 C17</td>
+</tr>
+<tr>
+<td>비폐색 소장</td>
+<td>Cefazolin</td>
+<td>Clindamycin + (gentamicin 또는 aztreonam 또는 FQ)</td>
+<td>같음</td>
+</tr>
+<tr>
+<td>폐색 소장(교액·절제 없음)</td>
+<td>Cefazolin + metronidazole(대안 cefoxitin, cefotetan)</td>
+<td>Metronidazole + (gentamicin 또는 FQ)</td>
+<td>교액·괴사는 치료(C22)</td>
+</tr>
+<tr>
+<td>충수절제(단순 충수염)</td>
+<td>Cefazolin + metronidazole(대안 cefoxitin, cefotetan)</td>
+<td>Metronidazole + (gentamicin 또는 FQ)</td>
+<td>복잡성은 치료(C26)</td>
+</tr>
+<tr>
+<td>대장·직장</td>
+<td>Cefazolin + metronidazole(대안 cefoxitin 단독 — metronidazole 알레르기 때, cefotetan, ertapenem 원내 판단)</td>
+<td>Metronidazole + (gentamicin 또는 levofloxacin)</td>
+<td>경구 장 준비 항생제는 대장항문외과(그래도 정맥 예방은 줌)</td>
+</tr>
+<tr>
+<td>탈장(mesh 포함, 장 절제 없음)·비장·유방·기타 청결</td>
+<td>Cefazolin</td>
+<td>Vancomycin(또는 clindamycin)</td>
+<td>장 절제·오염은 치료(Q8, C32)</td>
+</tr>
+</tbody>
+</table>
+<h3>6-2. 용량·재투여</h3>
+<p>재투여 간격은 정상 신기능 기준이다. 신기능 저하·투석·CRRT는 수술장 약국에 확인한다.</p>
+<table class="t wide">
+<thead>
+<tr>
+<th>약물</th>
+<th>적응증</th>
+<th>용량</th>
+<th>경로·속도·재투여</th>
+<th>감시</th>
+<th>확인 필요</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cefazolin</td>
+<td>대부분</td>
+<td><span class="nb">2 g</span>(<strong>120 kg 이상</strong> <span class="nb">3 g</span>)</td>
+<td>IV, 절개 전 60분 안, <strong><span class="nb">4시간</span>마다</strong></td>
+<td>—</td>
+<td>약제부·담당 교수 확인</td>
+</tr>
+<tr>
+<td>Metronidazole</td>
+<td>하부 위장관 병용</td>
+<td><span class="nb">500 mg</span></td>
+<td>IV, 재투여 없음</td>
+<td>—</td>
+<td>같음</td>
+</tr>
+<tr>
+<td>Cefoxitin</td>
+<td>대장 대안</td>
+<td><span class="nb">2 g</span></td>
+<td>IV, <span class="nb">2시간</span>마다 [대표 결정 D3-3]</td>
+<td>—</td>
+<td>원내 보유</td>
+</tr>
+<tr>
+<td>Cefotetan</td>
+<td>대장 대안</td>
+<td><span class="nb">2 g</span></td>
+<td>IV, <span class="nb">6시간</span>마다</td>
+<td>—</td>
+<td>원내 보유</td>
+</tr>
+<tr>
+<td>Cefuroxime</td>
+<td>원내 사용 시</td>
+<td><span class="nb">1.5 g</span></td>
+<td>IV, <span class="nb">4시간</span>마다</td>
+<td>—</td>
+<td>원내 기준</td>
+</tr>
+<tr>
+<td>Ampicillin-sulbactam</td>
+<td>담도 등</td>
+<td><span class="nb">3 g</span></td>
+<td>IV, <span class="nb">2시간</span>마다</td>
+<td>—</td>
+<td>대장균 감수성</td>
+</tr>
+<tr>
+<td>Piperacillin-tazobactam</td>
+<td>담즙 배양 양성 표적</td>
+<td><span class="nb">3.375 g</span></td>
+<td>IV, <span class="nb">2시간</span>마다</td>
+<td>—</td>
+<td>같음</td>
+</tr>
+<tr>
+<td>Ertapenem</td>
+<td>대장 대안(원내 판단)</td>
+<td><span class="nb">1 g</span></td>
+<td>IV, 재투여 없음</td>
+<td>—</td>
+<td>같음</td>
+</tr>
+<tr>
+<td>Vancomycin</td>
+<td>β-lactam 금기, MRSA 보균</td>
+<td>&lt;80 kg <span class="nb">1 g</span> / 80 kg 이상 100 kg 미만 <span class="nb">1.25 g</span> / 100–120 kg <span class="nb">1.5 g</span> / &gt;120 kg <span class="nb">2 g</span> [대표 결정 D3-5]</td>
+<td>IV, 절개 전 120분 안 시작(주입 <span class="nb">1–2시간</span>), 재투여 없음</td>
+<td>주입 반응</td>
+<td>주입 속도 <span class="hosp">원내 확인</span>(약제부)</td>
+</tr>
+<tr>
+<td>Clindamycin</td>
+<td>β-lactam 금기</td>
+<td><span class="nb">900 mg</span></td>
+<td>IV, <span class="nb">6시간</span>마다</td>
+<td>—</td>
+<td>원내 MSSA 감수성, 재투여 간격 <span class="hosp">원내 확인</span>(8절)</td>
+</tr>
+<tr>
+<td>Gentamicin</td>
+<td>금기 시 그람음성</td>
+<td><span class="nb">5 mg</span>/kg 1회(CrCl &lt;<span class="nb">20 mL</span>/min: <span class="nb">2 mg</span>/kg 1회 또는 약제부). 실제 체중이 이상체중보다 <span class="nb">20%</span> 넘게 많으면 보정 체중 = 이상체중 + 0.4 × (실제 − 이상). 예: 실제 120·이상 70 kg → 90 kg → <span class="nb">450 mg</span></td>
+<td>IV 1회, 재투여 없음</td>
+<td>SCr</td>
+<td>1회 최대량 <span class="hosp">원내 확인</span>(약제부)</td>
+</tr>
+<tr>
+<td>Levofloxacin / ciprofloxacin</td>
+<td>금기 시</td>
+<td><span class="nb">500 mg</span> / <span class="nb">400 mg</span></td>
+<td>IV, 절개 전 120분 안 시작(주입 <span class="nb">1–2시간</span>), 재투여 없음</td>
+<td>QTc</td>
+<td>원내 대장균 FQ 내성</td>
+</tr>
+<tr>
+<td>Aztreonam</td>
+<td>금기 시</td>
+<td><span class="nb">2 g</span></td>
+<td>IV, <span class="nb">4시간</span>마다</td>
+<td>—</td>
+<td>같음</td>
+</tr>
+<tr>
+<td>응급 탈장</td>
+<td>장 절제·오염 없음</td>
+<td>위 표대로, <strong>봉합으로 끝</strong></td>
+<td>—</td>
+<td>—</td>
+<td>대표 결정 Q8</td>
+</tr>
+<tr>
+<td>응급 탈장</td>
+<td>장 절제, 고름·장 내용물 오염</td>
+<td>예방 아님 → 치료(B28), 기간 C3</td>
+<td>—</td>
+<td>—</td>
+<td>대표 결정 Q8</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>수술 뒤 투여를 허용하는 수술(이 장 대상 아님)은 <span class="nb">24시간</span> 안이다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-+1" title="지침: ASHP 2013 표 1, PDF p.3–4; 표 2, PDF p.5–6">+1</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC Surgical Prophylaxis 2025 표 I–III">4</a></sup><sup class="ct"><a href="#ref-4" title="스탠포드: SHC IR Prophylaxis 2016(같은 용량)">4</a></sup></span></li>
+</ul>
+<h2 class="sec" data-en="Monitoring, Reassessment & Escalation"><span class="no">7</span>감시·재평가·연락 기준</h2>
+<table class="t wide">
+<thead>
+<tr>
+<th>항목</th>
+<th>빈도</th>
+<th>기준값</th>
+<th>할 일</th>
+<th>연락 대상</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>절개 전 투여 시각</td>
+<td>수술마다(타임아웃)</td>
+<td>60분 넘음(vancomycin·FQ 120분) 또는 미투여</td>
+<td>절개 전 투여</td>
+<td>마취통증의학과</td>
+</tr>
+<tr>
+<td>재투여 시각</td>
+<td>수술 중</td>
+<td>약제별 간격 지남(6-2)</td>
+<td>재투여</td>
+<td>마취통증의학과</td>
+</tr>
+<tr>
+<td>출혈량</td>
+<td>수술 중</td>
+<td>&gt;<span class="nb">1,500 mL</span></td>
+<td>β-lactam·clindamycin 앞당겨 재투여(aminoglycoside·vancomycin 제외)</td>
+<td>마취통증의학과</td>
+</tr>
+<tr>
+<td>누적량</td>
+<td><span class="nb">8시간</span> 넘는 수술</td>
+<td><span class="nb">2시간</span>·<span class="nb">4시간</span> 간격 약 반복</td>
+<td>누적량 확인</td>
+<td>마취통증의학과, 약제부</td>
+</tr>
+<tr>
+<td>투여 중 반응</td>
+<td>투여 중·직후</td>
+<td>두드러기·저혈압·기관지 경련</td>
+<td>주입 중단, B4</td>
+<td>마취통증의학과</td>
+</tr>
+<tr>
+<td>수술 중 감염 소견</td>
+<td>수술 중</td>
+<td>고름·천공·괴사·교액 절제</td>
+<td>배양, 치료로 바꿈</td>
+<td>집도 교수</td>
+</tr>
+<tr>
+<td>수술 뒤 처방</td>
+<td>수술 당일(<span class="nb">24시간</span> 안)</td>
+<td>예방 목적 처방이 남아 있음</td>
+<td>중단</td>
+<td>집도의, 약제부</td>
+</tr>
+<tr>
+<td>SSI</td>
+<td>수술 뒤 <span class="nb">30일</span></td>
+<td>발생</td>
+<td>감염관리실 감시 보고, 처치는 C11b</td>
+<td>감염관리실</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Evidence Comparison"><span class="no">8</span>근거 비교: 교과서 vs 스탠포드 vs 최신 지침</h2>
+<table class="t wide">
+<thead>
+<tr>
+<th>항목</th>
+<th>교과서(판·쪽)</th>
+<th>스탠포드(문서·연도)</th>
+<th>최신 지침(연도)</th>
+<th>이 장의 선택</th>
+<th>표시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D3-1 절개 전 투여 시각</td>
+<td>CPACS 2013 p.155: 절개 전 30–60분 · ACSH1 2017 p.188: 절개 전 30분 안(vancomycin·FQ 60분 안)</td>
+<td>SHC 2025: &lt;60분, vancomycin·FQ 60–120분 · SHC SICU 2019: 최적 15–45분</td>
+<td>ASHP 2013: 60분 안, vancomycin·FQ 120분 안 시작 · SHEA 2022: <span class="nb">1시간</span> 안 시작 · WHO 2016: 120분 안(강, 중등도)</td>
+<td>60분 안 투여·절개 때 주입 끝, vancomycin·FQ 120분 안 시작</td>
+<td><strong>[대표 결정]</strong></td>
+</tr>
+<tr>
+<td>D3-2 수술 뒤 기간</td>
+<td>CPACS 2013 p.154–155: 단회가 이상적, <span class="nb">24시간</span> 넘지 않음 · ACSH1 2017 p.188: <span class="nb">24시간</span> 안 중단</td>
+<td>SHC 2025: 청결·청결오염은 봉합 뒤 0회(배액관 있어도), 예외 수술만 &lt;<span class="nb">24시간</span> · SHC SICU 2019: &lt;<span class="nb">24시간</span></td>
+<td>CDC 2017: 봉합 뒤 추가 없음(IA) · WHO 2016: 연장 안 함 · de Jonge 2020 · WSES 2017(응급 탈장 CDC II–III <span class="nb">48시간</span>, 대장 폐색 <span class="nb">24시간</span> — C28·C32 인용)</td>
+<td>봉합으로 끝. C28의 "<span class="nb">24시간</span>(3회) 안 종료"는 이 장과 맞출지 정함</td>
+<td><strong>[대표 결정]</strong>(응급 탈장은 Q8로 정함)</td>
+</tr>
+<tr>
+<td>D3-3 cefoxitin 재투여</td>
+<td>CPACS 2013 p.155: <span class="nb">3시간</span></td>
+<td>SHC 2025 표 II: <span class="nb">2시간</span></td>
+<td>ASHP 2013 표 1: <span class="nb">2시간</span></td>
+<td><span class="nb">2시간</span></td>
+<td><strong>[대표 결정]</strong></td>
+</tr>
+<tr>
+<td>D3-4 penicillin 알레르기와 cefazolin</td>
+<td>CPACS 2013 p.155: penicillin 알레르기면 clindamycin · ACSH1 2017 p.189: cephalosporin 알레르기면 FQ · EGSPA 2019 p.63: 진짜 penicillin 알레르기의 <span class="nb">약 2%</span>가 cephalosporin에 반응</td>
+<td>SHC 2025: penicillin 즉시형에도 cefazolin 사용(곁사슬), cefazolin 자체·중증 지연형만 제외</td>
+<td>Khan 2022<sup class="ct"><a href="#ref-9">9</a></sup></td>
+<td>cefazolin 사용, cefazolin 자체·중증 지연형만 대체</td>
+<td><strong>[대표 결정]</strong></td>
+</tr>
+<tr>
+<td>D3-6 β-lactam 금기 위·십이지장 대체 약</td>
+<td>CPACS 2013 p.155: penicillin 알레르기면 clindamycin · ACSH1 2017 p.189: cephalosporin 알레르기면 FQ</td>
+<td>SHC 2025 표 I: levofloxacin 단독(HPB는 metronidazole + levofloxacin)</td>
+<td>ASHP 2013 표 2: (clindamycin 또는 vancomycin) + (aminoglycoside 또는 aztreonam 또는 FQ)</td>
+<td>levofloxacin ± metronidazole(스탠포드)</td>
+<td><strong>[대표 결정]</strong></td>
+</tr>
+<tr>
+<td>D3-5 vancomycin 용량</td>
+<td>숫자 없음(CPACS p.155: MRSA SSI &gt;<span class="nb">20%</span> 기관 또는 보균자만)</td>
+<td>SHC 2025: 체중 구간 <span class="nb">1–2 g</span></td>
+<td>ASHP 2013 표 1: <span class="nb">15 mg</span>/kg</td>
+<td>SHC 체중 구간</td>
+<td><strong>[대표 결정]</strong></td>
+</tr>
+<tr>
+<td>clindamycin 재투여</td>
+<td>숫자 없음</td>
+<td>SHC 2025 표 II <span class="nb">6시간</span>, 본문 <span class="nb">8시간</span></td>
+<td>ASHP 2013: <span class="nb">6시간</span></td>
+<td><span class="nb">6시간</span></td>
+<td><span class="hosp">원내 확인</span></td>
+</tr>
+<tr>
+<td>cefazolin <span class="nb">3 g</span> 경계</td>
+<td>숫자 없음(ACSH1 p.188: 체중으로 조정)</td>
+<td>SHC 2025: &gt;120 kg</td>
+<td>ASHP 2013: ≥120 kg</td>
+<td>120 kg 이상(C26·C32 표현 맞춤 필요)</td>
+<td>비교만</td>
+</tr>
+<tr>
+<td>천공 위·십이지장 수술</td>
+<td>ACSH1 2017 p.187: 불결 창은 치료</td>
+<td>SHC 2025 표 I: 위·십이지장 cefazolin 행에 천공 봉합 포함</td>
+<td>기간은 C3(대표 결정 Q9)</td>
+<td>치료(C14·C3)</td>
+<td>정함</td>
+</tr>
+<tr>
+<td>FQ·카바페넴</td>
+<td>CPACS 2013 p.154: 예방에 쓰지 않음(대장 penicillin 알레르기 FQ·ertapenem 예외)</td>
+<td>SHC 2025: 금기 대체로 levofloxacin, ertapenem 없음</td>
+<td>ASHP 2013: 대장에 ertapenem 선택지</td>
+<td>일상 사용 안 함, ertapenem은 원내 판단</td>
+<td>비교만</td>
+</tr>
+<tr>
+<td>복강경 담낭절제</td>
+<td>CPACS 2013 p.154: 저위험 정규는 불필요, 고위험(70세 넘음·당뇨·담관 시술) 필요</td>
+<td>SHC 2025: 담도 cefazolin</td>
+<td>ASHP 2013: 고위험에 응급·급성 담낭염 포함</td>
+<td>EGS 담낭절제는 cefazolin</td>
+<td>비교만</td>
+</tr>
+<tr>
+<td>경구 항생제(정규 대장)</td>
+<td>CPACS 2013 p.154–155·ACSH1 2017 p.187: 경구 + 정맥이 이득</td>
+<td>언급 없음</td>
+<td>ASHP 2013 주 m: 기계적 장 준비 + 경구 항생제</td>
+<td>대장항문외과 기준</td>
+<td>비교만</td>
+</tr>
+<tr>
+<td>MRSA 보균</td>
+<td>CPACS 2013 p.155–156: MRSA에 듣는 약</td>
+<td>SHC 2025: vancomycin 또는 clindamycin 추가</td>
+<td>ASHP 2013</td>
+<td>vancomycin 추가</td>
+<td>같은 방향</td>
+</tr>
+<tr>
+<td>수술 중 배양을 계획한 수술</td>
+<td>CPACS 2013 p.157: 배양은 받되 예방 연장 근거로 쓰지 않음</td>
+<td>SHC 2025 표 I 주 c: 수술 중 배양을 받을 계획이면 예방 항생제 보류</td>
+<td>—</td>
+<td>이미 감염된 수술은 치료(B28), 예방 대상 수술은 배양 계획만으로 보류하지 않음</td>
+<td>비교만</td>
+</tr>
+<tr>
+<td>외상</td>
+<td>ACSH1 2017 p.189: 중증 손상도 연장 근거 아님</td>
+<td>SHC Open Fracture 2021: 상처 닫은 뒤 <span class="nb">24시간</span>(정형)</td>
+<td>—</td>
+<td>이 장은 개복 원칙만, 개방 골절은 A8</td>
+<td>비교만</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Institutional Verification"><span class="no">9</span><span class="hosp">원내 확인</span> 항목</h2>
+<table class="t">
+<thead>
+<tr>
+<th>확인 항목</th>
+<th>담당 부서</th>
+<th>배포 차단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원내 수술 예방 항생제 기준(수술별 약, HIRA 적정성 평가 지표와 일치 여부)</td>
+<td>외과, 약제부, 보험심사, QI실</td>
+<td class="blk">차단</td>
+</tr>
+<tr>
+<td>cefoxitin·cefotetan·cefuroxime·ertapenem 원내 보유</td>
+<td>약제부</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>수술장 투여 주체(마취과 vs 병동), 재투여 알림(마취 기록)</td>
+<td>마취통증의학과, 수술장 간호</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>수술 뒤 처방 세트에서 예방 항생제 자동 처방 제거</td>
+<td>약제부, 의료정보팀</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>MRSA·ESBL 수술 전 선별 정책</td>
+<td>감염관리실</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>원내 MSSA clindamycin 감수성, 대장균 FQ 감수성(대체 약 선택)</td>
+<td>진단검사의학과, 감염내과</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>β-lactam 알레르기 평가 절차(반응 분류 기록, 피부시험·용량 증량 시험)</td>
+<td>알레르기내과, 약제부</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>약제부 허가사항 대조: 장시간 수술 누적량, gentamicin 1회 최대량, clindamycin 재투여 간격(6 vs <span class="nb">8시간</span>), vancomycin·FQ 주입 속도, 신기능 저하 시 재투여</td>
+<td>약제부</td>
+<td>비차단(기본값 있음)</td>
+</tr>
+<tr>
+<td>치료 중인 약을 절개 전 1회 더 줄 때 다음 정규 투여와의 간격, 너무 일찍 들어간 예방 약의 처리(⑭)</td>
+<td>약제부, 마취통증의학과</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>경구 장 준비 항생제(정규 대장 수술)</td>
+<td>대장항문외과</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>IR 시술 예방 항생제 기준</td>
+<td>영상의학과(IR)</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>야간·휴일 대체, 미응답 시 다음 연락과 시간</td>
+<td>외과, 마취통증의학과</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>C28(대장 폐색 <span class="nb">24시간</span>)·C26·C32(120 kg 표현)와 문구 일치</td>
+<td>외과(ACS)</td>
+<td>차단(D3-2 결정 전)</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="References"><span class="no">10</span>참고문헌</h2>
+<h3>(가) 교과서 — 책, 판, 연도, 장, PDF 쪽</h3>
+<ul class="refl">
+<li id="ref-1"><b class="rn2">1</b>CPACS: Common Problems in Acute Care Surgery, 1판, 2013. ch.11 Surgical Site Infections, PDF p.150–165(예방 p.153–156, SCIP 표 p.161).<span class="used">본문에서 쓴 곳: ch.11 p.150–151, 153–157, 161</span></li>
+<li id="ref-2"><b class="rn2">2</b>ACSH1: Acute Care Surgery Handbook vol.1, 1판, 2017. ch.10 Surgical Site Infections and Their Management, PDF p.175–193(예방 p.187–191). ch.17 Antibiotic Management in Acute Care Surgery, PDF p.312–322(치료 항생제 — 이 장에서는 쓰지 않음).<span class="used">본문에서 쓴 곳: ch.10 p.178–179, 183, 185, 187–191 · ch.17 p.313</span></li>
+<li id="ref-3"><b class="rn2">3</b>EGSPA: Emergency General Surgery: A Practical Approach, 1판, 2019. ch.4 Antibiotics in Emergency General Surgery, PDF p.53–68(β-lactam 알레르기 p.63).<span class="used">본문에서 쓴 곳: ch.4 p.63</span></li>
+
+</ul>
+<h3>(나) 스탠포드 원내 문서 — 문서명, 검토일</h3>
+<ul class="refl">
+<li id="ref-4"><b class="rn2">4</b>SHC Surgical Antimicrobial Prophylaxis Guidelines, 2025-01-23 개정(2024 SSI Taskforce).<span class="used">본문에서 쓴 곳: 표 I 주 f · 표 I · 표 I·II · 표 I 주 e · 표 I·주 a·표 II · 표 II</span></li>
+
+
+
+
+</ul>
+<h3>(다) 학회 지침·논문 — 검증된 서지(PMID 유지)</h3>
+<ul class="refl">
+
+<li id="ref-5"><b class="rn2">5</b>Berríos-Torres SI, et al. CDC Guideline for the Prevention of Surgical Site Infection, 2017. JAMA Surg 2017;152:784-791. PMID 28467526.<span class="used">본문에서 쓴 곳: p.1, 3</span></li>
+<li id="ref-6"><b class="rn2">6</b>Allegranzi B, et al. New WHO recommendations on preoperative measures for SSI prevention. Lancet Infect Dis 2016;16:e276-e287. PMID 27816413.</li>
+
+
+<li id="ref-7"><b class="rn2">7</b>de Jonge SW, et al. Effect of postoperative continuation of antibiotic prophylaxis on the incidence of SSI: systematic review and meta-analysis. Lancet Infect Dis 2020;20:1182-1192. PMID 32470329.<span class="used">본문에서 쓴 곳: p.1, 5</span></li>
+<li id="ref-8"><b class="rn2">8</b>Righi E, et al. ESCMID/EUCIC guidelines on perioperative antibiotic prophylaxis in patients colonized by MDR Gram-negative bacteria before surgery. Clin Microbiol Infect 2023;29:463-479. PMID 36566836.</li>
+<li id="ref-9"><b class="rn2">9</b>Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-1393. PMID 36122788.</li>
+
+</ul>
+<h3>(라) 국내 법령·고시·급여 기준</h3>
+<table class="t keep wide">
+<thead>
+<tr>
+<th>문서</th>
+<th>발행기관</th>
+<th>번호·시행일</th>
+<th>확인일</th>
+<th>상태</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수술의 예방적 항생제 사용 적정성 평가 세부시행계획(대상 수술, 첫 투여 시점, 권장 항생제, 투여 기간 등)</td>
+<td>건강보험심사평가원</td>
+<td>확인 필요(최신 차수)</td>
+<td>—</td>
+<td>확인 필요</td>
+</tr>
+<tr>
+<td>의료관련감염 표준예방지침(수술부위감염 예방)</td>
+<td>질병관리청</td>
+<td>확인 필요</td>
+<td>—</td>
+<td>확인 필요</td>
+</tr>
+</tbody>
+</table><h3>(마) 더 읽을거리 — 본문 번호는 없지만 배경으로 참고한 자료</h3><ul class="refl further"><li class="nocite">SCCQA: Surgical Critical Care and Emergency Surgery: Clinical Questions and Answers, 3판, 2022. ch.10 Pharmacology and Antibiotics, PDF p.115–128(예방 내용 없음, 확인만).</li><li class="nocite">Surgical Prophylaxis Guideline SICU(SHC Surgical Antimicrobial Prophylaxis Guidelines), 2019-10-31 개정.</li><li class="nocite">Stanford IR Prophylactic Antibiotic Recommendations, 2016-10-12(추출 표의 행 정렬이 깨져 행별 약은 쓰지 않음, 용량만 확인).</li><li class="nocite">Standardized Antibiotic Prophylaxis Protocol for Acute Open Fractures, 2021-01-14.</li><li class="nocite">SHC Antimicrobial Dosing Reference Guide(2025-01), SHC Antimicrobial Dosing Guide for Obesity(2025-05-15).</li><li class="nocite">Bratzler DW, et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery. Am J Health Syst Pharm 2013;70:195-283. PMID 23327981.</li><li class="nocite">Allegranzi B, et al. New WHO recommendations on intraoperative and postoperative measures for SSI prevention. Lancet Infect Dis 2016;16:e288-e303. PMID 27816414.</li><li class="nocite">Calderwood MS, et al. Strategies to prevent surgical site infections in acute-care hospitals: 2022 Update. Infect Control Hosp Epidemiol 2023;44:695-720. PMID 37137483.</li><li class="nocite">Kim ES, et al. Impact of a national hospital evaluation program using clinical performance indicators on the use of surgical antibiotic prophylaxis in Korea. Int J Infect Dis 2012;16:e187-e192. PMID 22245171.</li></ul><div class="refx"><b>참고문헌 보완 필요</b> — 본문에는 있는데 위 목록에서 짝을 못 찾은 출처<ul class="refl"><li id="ref-+1"><b class="rn2">+1</b>지침: ASHP 2013<span class="used">본문에서 쓴 곳: p.3–6, 8, 12, 15 · 표 2 · 표 2 주 h · 표 1 주 g</span></li><li id="ref-+2"><b class="rn2">+2</b>지침: SHEA/IDSA/APIC 2022</li></ul></div></main>
+<section class="app"><div class="app-h">장 정보</div><h2 data-en="Document Information">문서 정보</h2>
+<ul>
+<li>근거 기준일: 2026-12-21. 교과서 발췌: CPACS 2013 ch.11, ACSH1 2017 ch.10·ch.17, EGSPA 2019 ch.4, SCCQA 2022 ch.10. 스탠포드: SHC Surgical Antimicrobial Prophylaxis Guidelines(2025-01-23 개정), Surgical Prophylaxis Guideline SICU(2019-10-31 개정), SHC IR Prophylactic Antibiotic Recommendations(2016), SHC Open Fracture ABX Prophylaxis(2021), SHC ABX Dosing Guide·Obesity Dosing Guide(2025). 주요 지침: ASHP/IDSA/SIS/SHEA 2013, CDC 2017, WHO 2016, SHEA/IDSA/APIC 2022, de Jonge 2020, ESCMID/EUCIC 2023, Khan 2022<sup class="ct"><a href="#ref-9">9</a></sup>.</li>
+<li>교과서 4권 모두 수술별 약·용량·재투여 표를 따로 두지 않는다. 원칙(대상·시간·기간·약 고르기)은 교과서, 수술별 약과 용량 표는 ASHP 2013과 스탠포드 표에서 가져왔다.</li>
+<li>국내는 건강보험심사평가원 "수술의 예방적 항생제 사용 적정성 평가"를 받으므로 원내 기준과 맞춘다(세부 기준 확인 필요).</li>
+</ul>
+<aside class="note">
+<p>초안 v0.4 · 근거 순위 교과서 → 스탠포드 → 지침 · 처방·용량은 초안(약제부·담당 교수 확인) · 개별 환자는 담당 의사 판단이 우선한다.</p>
+</aside>
+<h2 data-en="Quality Metrics">측정 지표</h2>
+<table class="t keep">
+<thead>
+<tr>
+<th>지표</th>
+<th>정의</th>
+<th>담당</th>
+<th>검토 주기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>절개 전 60분 안 투여율</td>
+<td>절개 전 60분 안 투여(vancomycin·FQ는 120분 안 시작) 수술 / 예방 대상 수술</td>
+<td>마취통증의학과, QI실</td>
+<td>월 1회</td>
+</tr>
+<tr>
+<td>수술 후 <span class="nb">24시간</span> 안 중단율</td>
+<td>봉합 뒤 <span class="nb">24시간</span> 안 예방 항생제 종료 / 예방 대상 수술</td>
+<td>약제부, QI실</td>
+<td>월 1회</td>
+</tr>
+<tr>
+<td>봉합 뒤 예방 항생제 추가 투여율</td>
+<td>청결·청결오염 수술 중 봉합 뒤 예방 목적 투여가 1회라도 있는 비율</td>
+<td>약제부, QI실</td>
+<td>월 1회</td>
+</tr>
+<tr>
+<td>장시간 수술 재투여율</td>
+<td>첫 투여 뒤 약제별 간격을 넘긴 수술 중 간격 안 재투여한 비율</td>
+<td>마취통증의학과, QI실</td>
+<td>분기</td>
+</tr>
+</tbody>
+</table>
+<h2 data-en="Revision History">개정 기록</h2>
+<ul>
+<li>2026-12-21 신규 집필 v0.4 초안(근거·프로토콜 연구원 역할, Claude): 원본 B21. 변경표 notes/원점검토/D3_변경표.md</li>
+<li>2026-12-22 인용 검증·Codex 반론 반영(인용 검증·검토 연구원 역할, Claude): 검증기록 notes/원점검토/D3_검증기록.md</li>
+<li>2026-12-22 차트 규칙 v2로 차트 재구성(내용 변경 없음)</li>
+</ul></section>
+<nav class="top bot"><a href="index.html#D">D. 부록 · 목차</a><span class="pn"><a href="D2.html">← D2</a><a href="D4.html">D4 →</a></span></nav>
+
+
+<div class="flowzoom" id="fz"><button class="x" onclick="document.getElementById('fz').classList.remove('on');document.body.style.overflow=''">닫기 ✕</button></div>
+<script>/* 폰: 흐름도는 화면 폭에 맞춰 한눈에, 누르면 전체 화면(두 손가락 확대) */
+(function(){var fz=document.getElementById('fz');
+document.querySelectorAll('.flow').forEach(function(f){f.addEventListener('click',function(e){
+ if(innerWidth>700)return;if(window.__cardNodeAt&&window.__cardNodeAt(e,f))return;var v=f.querySelector('svg');if(!v)return;var c=v.cloneNode(true);var b=v.viewBox&&v.viewBox.baseVal;
+ c.removeAttribute('style');c.style.width=(b?b.width*0.85:900)+'px';c.style.maxWidth='none';c.style.height='auto';
+ var old=fz.querySelector('svg');if(old)old.remove();fz.appendChild(c);fz.classList.add('on');document.body.style.overflow='hidden';
+ fz.scrollTop=0;fz.scrollLeft=0;var n=c.querySelector('g.node');if(n){var r=n.getBoundingClientRect(),cr=c.getBoundingClientRect();fz.scrollLeft=Math.max(0,r.left-cr.left+r.width/2-innerWidth/2);}});});})();
+</script><div id="chap-toc" hidden><div class="pt">A. 운영 체계</div><a href="A1.html"><b>A1</b> ACS 구조·역할·closed ICU·당직 범위</a><a href="A2.html"><b>A2</b> 회진·인계·회진 양식·ICU 기본 처방 세트</a><a href="A3.html"><b>A3</b> 연락 기준·연락 체계·조기 경고</a><a href="A4.html"><b>A4</b> 중환자실 입실·퇴실·병동 전동</a><a href="A5.html"><b>A5</b> 치료 목표 대화·연명의료·수술 전후 완화의료</a><a href="A6.html"><b>A6</b> 사망 확인·뇌사 판정·장기기증 연계</a><a href="A7.html"><b>A7</b> 억제대(신체보호대)·중환자실 밖 이동(검사·시술·수술실·실외 동행)</a><a href="A8.html"><b>A8</b> 외상 초기 대응·협진·전원</a><div class="pt">B. SCC 중환자</div><a href="B1.html"><b>B1</b> 심정지 · 수술 후 가역 원인(재개복·재개흉 판단) · ROSC 후 관리</a><a href="B2.html"><b>B2</b> 수술 후 급성 악화·쇼크 감별 (저혈량·심인성·폐쇄성·분포성)</a><a href="B3.html"><b>B3</b> 패혈증·패혈성 쇼크 첫 6시간 (선별 → 1시간 묶음 → 수액·승압제·스테로이드)</a><a href="B4.html"><b>B4</b> 아나필락시스</a><a href="B5.html"><b>B5</b> 대량 출혈·대량수혈 프로토콜(MTP)</a><a href="B5b.html"><b>B5b</b> 수혈 역치·혈액 보존·급성 수혈 반응(TRALI·TACO·용혈)</a><a href="B6.html"><b>B6</b> 응급 기도·어려운 기도·외과적 기도</a><a href="B6b.html"><b>B6b</b> 기관절개관 응급(막힘·빠짐·출혈)</a><a href="B7.html"><b>B7</b> 급성 호흡부전·산소치료·HFNC·NIV·첫 인공호흡기 설정</a><a href="B8.html"><b>B8</b> ARDS 관리</a><a href="B9.html"><b>B9</b> 인공호흡 중 급변: 갑작스러운 저산소·고기도압(DOPE)</a><a href="B10.html"><b>B10</b> 인공호흡기 이탈·SBT·발관·발관 실패</a><a href="B11.html"><b>B11</b> 기흉·혈흉·농흉, 흉관 관리</a><a href="B12.html"><b>B12</b> 급성 폐색전증</a><a href="B13.html"><b>B13</b> ECMO 의뢰·이송</a><a href="B14.html"><b>B14</b> 수술 후 부정맥(심방세동 중심)</a><a href="B15.html"><b>B15</b> 수술 후 심근손상(MINS)·급성관동맥증후군·심인성 쇼크 연결</a><a href="B15b.html"><b>B15b</b> 고혈압 응급</a><a href="B16.html"><b>B16</b> 급성 의식저하·수술 후 뇌졸중(혈전제거술 호출 기준)·경련 첫 대응</a><a href="B17.html"><b>B17</b> 진정·통증·섬망(PADIS)·조기 재활·알코올 금단</a><a href="B18.html"><b>B18</b> 중증 외상성 뇌손상·ICP</a><a href="B19.html"><b>B19</b> AKI·RRT</a><a href="B20.html"><b>B20</b> 위험한 전해질 이상(고칼륨·저나트륨·칼슘·마그네슘·인)</a><a href="B20b.html"><b>B20b</b> 산염기 장애</a><a href="B21.html"><b>B21</b> 혈당 관리(TPN 고혈당 포함)·DKA/HHS</a><a href="B22.html"><b>B22</b> 부신 위기·스테로이드 보충 (갑상선 응급은 호출 카드)</a><a href="B23.html"><b>B23</b> 영양(경장·정맥)</a><a href="B24.html"><b>B24</b> 간경변·간부전 환자의 SICU 관리와 응급수술</a><a href="B25.html"><b>B25</b> 정맥혈전색전증(VTE) 예방</a><a href="B26.html"><b>B26</b> 출혈·응급수술 시 항응고제·항혈소판제 역전</a><a href="B26b.html"><b>B26b</b> 계획 수술 전 항혈전제 중단·수술 후 재개</a><a href="B27.html"><b>B27</b> 혈소판감소(HIT 포함)·응고장애(DIC)</a><a href="B28.html"><b>B28</b> 경험적 항생제·항생제 관리</a><a href="B29.html"><b>B29</b> ICU 신규 발열: 감별·배양 기준·카테터 감염·침습성 칸디다·UTI/CAUTI</a><a href="B30.html"><b>B30</b> 병원획득 폐렴(HAP)·인공호흡기 관련 폐렴(VAP)</a><a href="B31.html"><b>B31</b> 균혈증·황색포도알균 균혈증(SAB)</a><a href="B32.html"><b>B32</b> C. difficile 감염: 내과 치료 → 전격성 → 수술 결정</a><a href="B33.html"><b>B33</b> 감염 예방·격리·다제내성균</a><a href="B34.html"><b>B34</b> 흉부 외상·다발 늑골골절</a><a href="B35.html"><b>B35</b> 고형장기 손상 비수술 관찰과 실패 전환</a><a href="B36.html"><b>B36</b> 척수 손상 초기 관리·협진</a><div class="pt">C. EGS 응급수술</div><a href="C1.html"><b>C1</b> 급성 복증 평가·영상·진단적 복강경</a><a href="C2.html"><b>C2</b> 응급수술 공통 경로 (결정 → 준비 → 수술실 → 수술 후 병상)</a><a href="C3.html"><b>C3</b> 복강내 감염: 원천 조절·경피 배액·항생제 기간</a><a href="C4.html"><b>C4</b> 복부구획증후군(ACS)·복강내고혈압(IAH)</a><a href="C5.html"><b>C5</b> 손상통제수술·개방복부 (비외상 응급외과)</a><a href="C6.html"><b>C6</b> 장피누공·장대기누공</a><a href="C7.html"><b>C7</b> 수술 후 출혈·재수술 판단(가성동맥류 포함)</a><a href="C8.html"><b>C8</b> 문합부 누출·수술 후 복강내 농양</a><a href="C9.html"><b>C9</b> 담즙 누출·담관 손상</a><a href="C10.html"><b>C10</b> 췌장루·췌장 수술 후 합병증</a><a href="C11.html"><b>C11</b> 복강경·내시경 시술 후 의인성 손상, 근막 열개</a><a href="C11b.html"><b>C11b</b> 수술 부위 감염(SSI) 진단과 처치</a><a href="C12.html"><b>C12</b> 식도 천공 (흉부외과와 경계 명시)</a><a href="C13.html"><b>C13</b> 감돈 식도열공탈장·위염전</a><a href="C14.html"><b>C14</b> 천공성 소화성궤양</a><a href="C15.html"><b>C15</b> 상부 위장관 출혈: 외과 구제</a><a href="C16.html"><b>C16</b> 하부·소장 위장관 출혈: 외과 구제</a><a href="C17.html"><b>C17</b> 급성 담낭염 (PTGBD·안전한 절제·ICG)</a><a href="C18.html"><b>C18</b> 급성 담관염·총담관결석(ERCP·PTBD)</a><a href="C19.html"><b>C19</b> 급성 췌장염 초기 관리</a><a href="C20.html"><b>C20</b> 괴사성 췌장염·중재 결정</a><a href="C21.html"><b>C21</b> 간농양 (화농성·아메바성, 포충낭 감별) [권장]</a><a href="C22.html"><b>C22</b> 유착성 소장폐색·소장 염전·장중첩증·담석 장폐색</a><a href="C23.html"><b>C23</b> 소장 천공 (이물 천공 포함)</a><a href="C24.html"><b>C24</b> 염증성 장질환 외과 응급</a><a href="C25.html"><b>C25</b> 급성 장간막 허혈 (동맥 색전·혈전, NOMI, 장간막정맥 혈전)</a><a href="C26.html"><b>C26</b> 급성 충수염</a><a href="C27.html"><b>C27</b> 급성 게실염</a><a href="C28.html"><b>C28</b> 기계적 대장 폐색·결장 염전</a><a href="C29.html"><b>C29</b> 급성 가성 대장폐색(Ogilvie 증후군, ACPO)</a><a href="C30.html"><b>C30</b> 허혈성 대장염</a><a href="C31.html"><b>C31</b> 항문직장 응급: 항문주위 농양·치핵 응급·항문 출혈·직장 이물</a><a href="C32.html"><b>C32</b> 감돈·교액 탈장 (+ 복직근초 혈종)</a><a href="C33.html"><b>C33</b> 괴사성 연조직 감염 (NSTI: 괴사성 근막염·근괴사·Fournier 괴저·가스 괴저)</a><a href="C34.html"><b>C34</b> 일반 피부·연조직 감염(봉와직염·단독·피부 농양·화농성 근염) + 유방 감염·유방 농양</a><a href="C35.html"><b>C35</b> 고령·노쇠 환자 응급수술 — 평가, 위험 설명, 수술·비수술·완화 결정, 수술 후 고령 관리</a><a href="C36.html"><b>C36</b> 혈액질환·면역저하·이식 환자 응급수술 (+ 호중구감소성 장염)</a><a href="C37.html"><b>C37</b> 비만대사수술 후 응급 합병증</a><a href="C38.html"><b>C38</b> 임신부의 비산과 응급수술</a><a href="C39.html"><b>C39</b> 복막투석 환자의 복막염 vs 장천공</a><div class="pt">D. 부록</div><a href="D1.html"><b>D1</b> 시술: 중심정맥·동맥관·흉관·복수천자·경피적 기관절개·POCUS·혈역학 감시</a><a href="D2.html"><b>D2</b> 항생제 용량표: 신기능·CRRT·비만·TDM·연장 주입</a><a href="D3.html"><b>D3</b> 수술 예방 항생제 표</a><a href="D4.html"><b>D4</b> ICU 매일 예방 묶음: SUP·VTE 점검·기구 제거·CAUTI·CLABSI 예방</a><a href="D5.html"><b>D5</b> 위험 약 안전: 말초 승압제 혈관외유출 · 국소마취제 독성(LAST) · 경막외 혈종</a><a href="D6.html"><b>D6</b> 퇴원 진통제 처방</a><a href="D7.html"><b>D7</b> 다수 사상자(MCI)·재난 대응</a><a href="D8.html"><b>D8</b> 응급 개복술 질 지표</a><a href="D9.html"><b>D9</b> AAST 중증도 등급표 (EGS 질환 · 외상 장기 손상)</a><a href="D10.html"><b>D10</b> 타과 질환 호출 카드 (갑상선 응급·경련 중첩증·rAAA·급성 사지허혈·사지 구획증후군 등)</a></div><style>
+/* PC 넓은 화면: 왼쪽에 목차를 고정, 오른쪽은 본문 */
+.side{display:none}
+@media screen and (min-width:1200px){
+  html.sd{background:#fff}
+  html.sd body{margin:0 0 0 calc((300px + max(0px, (100vw - 300px - 1000px) / 2)) / 1.32);width:min(calc(1000px / 1.32), calc((100vw - 300px) / 1.32));max-width:none;box-sizing:border-box;padding:6mm 10mm 18mm;box-shadow:none}
+  html.sd .side{display:block;position:fixed;top:0;left:0;bottom:0;width:300px;zoom:calc(1 / 1.32);overflow-y:auto;
+    background:#f7f9fa;border-right:1px solid #dde3e8;padding:18px 14px 30px 18px;box-sizing:border-box;
+    font:400 13.5px/1.45 "Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;color:#3d4650}
+  html.sd .side .sc{font:800 22px/1.1 "Noto Sans KR",sans-serif;color:var(--ac)}
+  html.sd .side .st{font-weight:700;color:#1d1d1f;margin:4px 0 12px;font-size:14px}
+  html.sd .side a{color:inherit;text-decoration:none;display:block;border-radius:5px;padding:3px 8px}
+  html.sd .side a:hover{background:#e9eef2}
+  html.sd .side ol{list-style:none;margin:0;padding:0}
+  html.sd .side li.h2>a{font-weight:700;color:#1d1d1f;margin-top:4px}
+  html.sd .side li.h2>a b{display:inline-block;min-width:1.6em;color:var(--ac)}
+  html.sd .side li.h3>a{padding-left:30px;font-size:12.5px;color:#5b6470}
+  html.sd .side a.on{background:#e1edf0;color:var(--ac)!important}
+  html.sd .side .nv{margin-top:16px;padding-top:10px;border-top:1px solid #dde3e8;display:flex;flex-wrap:wrap;gap:4px}
+  html.sd .side .nv a{font-weight:600;color:var(--ac)}
+  html.sd .side details{margin-top:10px;border-top:1px solid #dde3e8;padding-top:8px}
+  html.sd .side summary{cursor:pointer;font-weight:700;color:var(--ac);padding:3px 8px}
+  html.sd .side details a{font-size:12.5px;padding:2px 8px}
+  html.sd .side details a.cur{background:#e1edf0;font-weight:700}
+  html.sd .side details .pt{font-weight:700;color:#1d1d1f;margin:8px 8px 2px;font-size:12.5px}
+  html.sd nav.top{display:none}
+  html.sd .flow svg{width:auto!important;max-width:100%!important;height:auto!important;display:block;margin:0 auto}
+  html.sd h2,html.sd h3{scroll-margin-top:12px}
+}
+</style>
+<script>/* PC(폭 1200px 이상): 왼쪽 목차 */
+(function(){
+var b=document.body,H=document.documentElement;
+var hs=[].slice.call(document.querySelectorAll('main h2, main h3, section.app h2'));if(!hs.length)return;
+var code=(document.querySelector('.opener .num')||{}).textContent||'',title=(document.querySelector('.opener h1')||{}).textContent||'';
+var nav=document.querySelector('nav.top');
+var s='<div class="sc">'+code+'</div><div class="st">'+title+'</div><ol>';
+hs.forEach(function(h,i){if(!h.id)h.id='s'+i;var no=h.querySelector('.no'),t=h.textContent;
+ if(h.tagName=='H2'){var n=no?no.textContent:'';t=no?t.replace(n,''):t;s+='<li class="h2"><a href="#'+h.id+'"><b>'+n+'</b>'+t+'</a></li>'}
+ else s+='<li class="h3"><a href="#'+h.id+'">'+t+'</a></li>'});
+s+='</ol>';
+if(nav)s+='<div class="nv">'+nav.innerHTML.replace(/<span class="pn">|<\/span>/g,'')+'</div>';
+var all=document.getElementById('chap-toc');if(all){s+='<details><summary>다른 장 보기</summary>'+all.innerHTML.replace('href="'+code+'.html"','class="cur" href="'+code+'.html"')+'</details>';all.remove()}
+var d=document.createElement('aside');d.className='side';d.innerHTML=s;b.insertBefore(d,b.firstChild);H.classList.add('sd');
+var links={};d.querySelectorAll('ol a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+function spy(){var cur=null;for(var i=0;i<hs.length;i++){if(hs[i].getBoundingClientRect().top<120)cur=hs[i];else break}
+ d.querySelectorAll('a.on').forEach(function(a){a.classList.remove('on')});var a=cur&&links[cur.id];
+ if(a){a.classList.add('on');var r=a.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight-40)a.scrollIntoView({block:'center'})}}
+var tk;addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(function(){tk=0;spy()})},{passive:true});spy();
+})();
+</script>
+<div id="cdrawer"><div class="hd"><b id="cdt"></b><button id="cdp">◀ 이전</button><button id="cdn">다음 ▶</button><button class="x" id="cdx">닫기 ✕</button></div><div class="bd" id="cdb"></div></div>
+<script>
+(function(){
+var RE=/[\u2460-\u2473\u3251-\u325F\u32B1-\u32BF]/;
+var G={},C={};/* G[번호]=[행], C['차트:번호']=[행] */
+document.querySelectorAll('tr.cardrow').forEach(function(r){(r.dataset.syms||'').split(',').forEach(function(s){if(!s)return;
+  var k=r.dataset.chart?r.dataset.chart+':'+s:s,M=r.dataset.chart?C:G;(M[k]=M[k]||[]).push(r);});});
+var flows=[].slice.call(document.querySelectorAll('.flow'));
+var dr=document.getElementById('cdrawer'),bd=document.getElementById('cdb'),tt=document.getElementById('cdt');
+function fixZoom(){var z=parseFloat(getComputedStyle(document.body).zoom)||1;dr.style.zoom=(1/z);}
+function chartNo(svg){var real=svg&&svg.id?document.querySelector('.flow svg#'+svg.id):svg;var f=real&&real.closest('.flow');return f?flows.indexOf(f)+1:0;}
+function rowsFor(svg,s){var n=chartNo(svg);return C[n+':'+s]||G[s]||null;}
+function symOf(g){var l=g.querySelector('.nodeLabel, foreignObject, text');var s=(l?l.textContent:g.textContent).trim();
+  var m=s.match(RE);return (m&&s.indexOf(m[0])<3)?m[0]:null;}
+function nodesOf(svg){var out=[];svg.querySelectorAll('g.node').forEach(function(g){var s=symOf(g);if(s&&rowsFor(svg,s)&&out.indexOf(s)<0)out.push(s);});return out;}
+var cur=null,list=[],curSvg=null;
+function mark(svg,s){document.querySelectorAll('g.node.on').forEach(function(g){g.classList.remove('on');});if(!s)return;
+  var ids=svg&&svg.id;document.querySelectorAll('svg').forEach(function(v){if(v===svg||(ids&&v.id===ids))v.querySelectorAll('g.node').forEach(function(g){if(symOf(g)===s)g.classList.add('on');});});}
+function render(){bd.innerHTML='';var seen=[];list.forEach(function(s){rowsFor(curSvg,s).forEach(function(r){if(seen.indexOf(r)>=0)return;seen.push(r);
+  var d=document.createElement('div');d.className='cd'+(s===cur?' on':'');d.innerHTML='<span class="n">'+r.cells[0].innerHTML+'</span>'+r.cells[1].innerHTML;
+  d.onclick=function(){if(s!==cur)open(curSvg,s);};bd.appendChild(d);});});
+  var on=bd.querySelector('.cd.on');if(on)on.scrollIntoView({block:'nearest'});
+  var k=list.indexOf(cur);document.getElementById('cdp').disabled=k<=0;document.getElementById('cdn').disabled=k>=list.length-1;}
+function open(svg,s){fixZoom();curSvg=svg;list=nodesOf(svg);cur=s;tt.textContent='카드 '+s;dr.classList.add('on');document.documentElement.classList.add('cdopen');render();mark(svg,s);}
+function step(d){var k=list.indexOf(cur)+d;if(k>=0&&k<list.length)open(curSvg,list[k]);}
+function close(){dr.classList.remove('on');document.documentElement.classList.remove('cdopen');mark(null,null);}
+document.getElementById('cdp').onclick=function(){step(-1)};document.getElementById('cdn').onclick=function(){step(1)};document.getElementById('cdx').onclick=close;
+document.addEventListener('keydown',function(e){if(!dr.classList.contains('on'))return;if(e.key==='Escape')close();
+  if(e.key==='ArrowRight'||e.key==='ArrowDown'){step(1);e.preventDefault();}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){step(-1);e.preventDefault();}});
+function findNode(e,root){var g=e.target&&e.target.closest?e.target.closest('g.node'):null;if(g)return g;
+  var x=e.clientX,y=e.clientY,hit=null;root.querySelectorAll('g.node').forEach(function(n){var r=n.getBoundingClientRect();
+  if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)hit=n;});return hit;}
+/* 상자를 누르면 크게 보기는 열지 않는다. '→ 차트 N' 상자는 그 차트로 이동, 카드가 있으면 카드 */
+window.__cardNodeAt=function(e,root){return findNode(e,root);};
+function jumpOf(g){var s=(g.textContent||'').replace(/\s+/g,' ').trim();var m=s.match(/^[^가-힣A-Za-z0-9]{0,4}→\s*차트\s*(\d+)/);return m?+m[1]:0;}
+function goChart(n){var f=flows[n-1];if(!f)return;var fz=document.getElementById('fz');if(fz)fz.classList.remove('on');close();
+  var tg=f,p=f.previousElementSibling,k=0;while(p&&k<3){if((p.textContent||'').indexOf('차트 '+n)>=0){tg=p;break;}p=p.previousElementSibling;k++;}
+  var y=tg.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:'smooth'});}
+function hook(root){root.addEventListener('click',function(e){var g=findNode(e,root);if(!g)return;
+  e.stopPropagation();e.stopImmediatePropagation();e.preventDefault();
+  var j=jumpOf(g);if(j){goChart(j);return;}
+  var svg=g.ownerSVGElement||g.closest('svg'),s=symOf(g);if(s&&rowsFor(svg,s))open(svg,s);},true);}
+var any=false;
+flows.forEach(function(f){var sv=f.querySelector('svg');if(!sv)return;var n=0;sv.querySelectorAll('g.node').forEach(function(g){var s=symOf(g);if(s&&rowsFor(sv,s)){g.classList.add('hascard');n++;}});
+  [].forEach.call(sv.querySelectorAll('g.node'),function(g){if(jumpOf(g)){g.classList.add('hascard');g.style.cursor='pointer';}});
+  any=true;hook(f);if(!n)return;var h=document.createElement('div');h.className='cardhint';h.textContent=innerWidth>700?'상자를 누르면 그 상자의 카드가 열립니다':'상자 = 카드 · 빈 곳 = 크게 보기';f.parentNode.insertBefore(h,f);});
+var fz=document.getElementById('fz');if(fz&&any)hook(fz);
+addEventListener('beforeprint',function(){document.querySelectorAll('details.allcards').forEach(function(d){d.open=true;});});
+})();
+</script><div id="pwa-up" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:80;background:#0e5e6f;color:#fff;
+font:600 14px/1.4 sans-serif;padding:10px 16px;border-radius:22px;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer;zoom:1">새 판이 있습니다 · 눌러서 다시 열기</div>
+<script>
+(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:'&&location.hostname!=='127.0.0.1'&&location.hostname!=='localhost')return;
+var up=document.getElementById('pwa-up');
+navigator.serviceWorker.register('sw.js').then(function(reg){
+ function show(){var z=parseFloat(getComputedStyle(document.body).zoom)||1;up.style.zoom=1/z;up.style.display='block';}
+ if(reg.waiting&&navigator.serviceWorker.controller)show();
+ reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;w.addEventListener('statechange',function(){
+  if(w.state==='installed'&&navigator.serviceWorker.controller)show();});});
+ up.onclick=function(){if(reg.waiting)reg.waiting.postMessage('skip');else location.reload();};
+});
+var done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(done)return;done=true;location.reload();});
+})();
+</script></body></html>

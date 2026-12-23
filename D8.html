@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="ko" class=""><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D8 응급 개복술 질 지표</title>
+<style>
+@font-face{font-family:"Noto Sans KR";src:url("file:///C:/Windows/Fonts/NotoSansKR-VF.ttf");font-weight:100 900}
+@font-face{font-family:"Noto Serif KR";src:url("file:///C:/Windows/Fonts/NotoSerifKR-VF.ttf");font-weight:200 900}
+:root{--ac:#6b4f2a;--ink:#1d1d1f;--mut:#5b6470;--rule:#c9cfd6;--bg:#f5f7f9;
+  --red:#c0392b;--org:#d35400;--blu:#1f5fbf;--grn:#2e8b57;--wrn:#b7791f}
+@page{size:182mm 257mm;margin:20mm 16mm 22mm 21mm;
+  @bottom-right{content:counter(page);font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}}
+@page :left{margin:20mm 21mm 22mm 16mm;
+  @top-left{content:"D. 부록";font:500 7.5pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}
+  @bottom-left{content:counter(page);font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}
+  @bottom-right{content:none}}
+@page :right{@top-right{content:"D8  응급 개복술 질 지표";font:500 7.5pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}}
+@page :first{@top-right{content:none}@top-left{content:none}
+  @right-top{content:"D8";background:#6b4f2a;color:#fff;font:800 10pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center;vertical-align:middle;width:11mm;height:24mm;margin:22mm 0 0 5mm;border-radius:2mm 0 0 2mm}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font:400 9.2pt/1.62 "Noto Sans KR",sans-serif;color:var(--ink);
+  font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:break-word;orphans:2;widows:2}
+/* 장 첫 쪽 */
+.opener{position:relative;padding:0 0 3mm;margin-bottom:3.5mm;border-bottom:2.2pt solid var(--ac)}
+.opener .part{font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.08em;color:var(--ac)}
+.opener .num{font:800 28pt/1 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ac);margin:1.5mm 0 1mm}
+.opener h1{font:700 17pt/1.3 "Noto Serif KR",serif;margin:0;letter-spacing:-.01em}
+.tab{position:absolute;top:0;right:-16mm;width:9mm;height:26mm;background:var(--ac);color:#fff;
+  font:800 9pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;writing-mode:vertical-rl;text-align:center;line-height:9mm;border-radius:2mm 0 0 2mm}
+/* 절 제목 */
+h2{font:700 13pt/1.35 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:9mm 0 3mm;break-after:avoid;color:var(--ink)}
+h2.sec{display:flex;align-items:baseline;gap:2.5mm;border-bottom:.6pt solid var(--rule);padding-bottom:1.6mm}
+h2.sec .no{color:var(--ac);font-weight:800;font-size:15pt}
+h3{font:700 10.6pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:6mm 0 2mm;color:var(--ac);break-after:avoid}
+h4{font:700 9.4pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:4.5mm 0 1.5mm;color:var(--mut);letter-spacing:.04em;break-after:avoid}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2.4mm;padding-left:5mm}
+li{margin:.4mm 0}
+li::marker{color:var(--ac)}
+strong{font-weight:700}
+em{font-style:normal;color:#4a5568}
+.nb{white-space:nowrap}
+h2 + *,h3 + *,h4 + *{break-before:avoid}
+li:has(> ol),li:has(> ul){break-inside:avoid}
+h2 .hosp{border:0;background:none;font:inherit;color:var(--wrn);padding:0;vertical-align:baseline}
+/* 실행 카드 */
+.card{border:1pt solid var(--ac);border-radius:2.2mm;overflow:hidden;background:var(--bg);break-inside:avoid;margin:0 0 4mm}
+.card-h{display:flex;justify-content:space-between;background:var(--ac);color:#fff;padding:1.4mm 3.2mm;font:700 10pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.06em}
+.card-h .cc{font-weight:800;opacity:.85}
+.card table{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.42}
+.card td{padding:1.15mm 2.8mm;border-top:.5pt solid #dde3e8;vertical-align:top}
+.card tr:first-child td{border-top:0}
+.card td:first-child{width:29mm;font-weight:700;color:var(--ink)}
+.card td:first-child strong{font-weight:700}
+.card td:last-child{background:#fff}
+.card tr.r-red td{background:#fdf3f2}.card tr.r-red td:first-child{box-shadow:inset 2.4pt 0 0 var(--red)}
+.card tr.r-wrn td{background:#fef9ec}.card tr.r-wrn td:first-child{box-shadow:inset 2.4pt 0 0 var(--wrn)}
+.card tr.r-blu td{background:#f2f7fd}.card tr.r-blu td:first-child{box-shadow:inset 2.4pt 0 0 var(--blu)}
+.card tr.r-org td:first-child{box-shadow:inset 2.4pt 0 0 var(--org)}
+/* 역할 표 */
+.roles{break-inside:avoid;margin:0 0 5mm;font-size:8pt}
+.roles table.t{font-size:8pt;margin:0}.roles table.t td,.roles table.t th{padding:.9mm 2mm}
+.roles-h{font:700 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ac);letter-spacing:.08em;margin-bottom:1mm}
+.roles table{width:100%;border-collapse:collapse}
+.roles thead{display:none}
+.roles td{padding:1.1mm 2mm;border-bottom:.5pt solid var(--rule)}
+.roles td:first-child{width:46mm;color:var(--mut)}
+/* 기호 */
+.mk{font-size:.85em;margin-right:.6mm;position:relative;top:-.05em}
+.mk.red{color:var(--red)}.mk.org{color:var(--org)}.mk.blu{color:var(--blu)}.mk.grn{color:var(--grn)}.mk.wrn{color:var(--wrn)}
+.hosp{display:inline-block;font:600 7pt/1.5 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#8a5a00;border:.6pt solid #d9a640;background:#fff8e6;
+  border-radius:1mm;padding:0 1.2mm;white-space:nowrap;vertical-align:.08em}
+code{font:500 .92em "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#eef1f4;padding:0 .8mm;border-radius:.6mm}
+/* 권고 */
+.rec{display:flex;gap:2.4mm;align-items:flex-start;margin:4mm 0 1.2mm;break-after:avoid;break-inside:avoid}
+.rn{flex:0 0 5.6mm;height:5.6mm;border-radius:50%;background:var(--ac);color:#fff;font:800 7.6pt/5.6mm "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center;margin-top:.3mm}
+.rh{font:700 9.6pt/1.5 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:0}
+.recbody{margin-left:8mm}
+.recbody > :first-child{break-before:avoid}
+li.ev{list-style:none;margin-left:-5mm;margin-top:1mm;font-size:8.2pt;color:#454f5b;line-height:1.5;display:grid;grid-template-columns:auto 1fr;column-gap:4pt}
+li.ev b{color:var(--ac);font-weight:700}
+/* 표 */
+table.t{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.5;margin:1.5mm 0 4mm;
+  border-top:1.1pt solid var(--ink);border-bottom:1.1pt solid var(--ink)}
+table.t th{background:#eef2f5;text-align:left;font-weight:700;padding:1.4mm 2mm;border-bottom:.7pt solid var(--ink);vertical-align:bottom}
+table.t td{padding:1.3mm 2mm;border-bottom:.4pt solid #dfe4e8;vertical-align:top}
+table.t tr{break-inside:avoid}
+table.t.wide{font-size:7.6pt}
+table.t.wide td,table.t.wide th{padding:1.2mm 1.4mm}
+table.t thead{display:table-header-group}
+table.t.keep{break-inside:avoid}
+table.t.fixed{table-layout:fixed}
+td.blk{color:var(--red);font-weight:700}td.nblk{color:#64748b}
+/* 그림 */
+figure{margin:5mm auto 5mm;text-align:center;break-inside:avoid}
+figure img{width:50%;display:block;margin:0 auto 2mm}
+figcaption{font-size:7.9pt;color:var(--mut);text-align:left;width:64%;margin:0 auto}
+figcaption b{color:var(--ink)}
+.flow{break-inside:avoid;margin:3mm 0 4mm;text-align:center}
+.flow svg{max-width:100%!important;height:auto;max-height:200mm}
+pre.mermaid{font-size:0}
+/* 안내 */
+aside.note{border-left:1.6pt solid var(--ac);background:var(--bg);padding:2mm 3.5mm;margin:2mm 0 4mm;font-size:8.4pt;color:#33383f}
+aside.note p{margin:0}
+hr{display:none}
+/* 부록 정보 */
+.app{margin-top:10mm;border-top:2.2pt solid var(--ac);padding-top:2mm;font-size:7.6pt;line-height:1.5;color:#33383f}
+.app .app-h{font:700 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.08em;color:var(--ac);margin-bottom:1mm}
+.app h2{font-size:9pt;margin:4mm 0 1.5mm;border:0;padding:0}
+.app table.t{font-size:7.4pt}
+.app ul{padding-left:4mm}
+.app,.app p,.app li,.app aside.note{font-size:7.6pt}
+/* 참고문헌 */
+h3 + ol{font-size:7.2pt;line-height:1.42;padding-left:5mm;column-count:2;column-gap:6mm}
+h3 ~ ul{font-size:7.6pt}
+h3 + ol li{margin:.6mm 0;break-inside:avoid}
+/* ---- 화면(PC·폰)용 ---- */
+nav.top{display:none}
+@media screen{
+  html{background:#e9edf1}
+  body{zoom:1.32;width:min(590px,calc(100vw / 1.32 - 2px));max-width:none;margin:0 auto;background:#fff;padding:6mm 9mm 18mm;box-shadow:0 0 0 1px #d7dde3}
+  nav.top{display:flex;justify-content:space-between;align-items:center;gap:3mm;position:sticky;top:0;z-index:5;
+    background:rgba(255,255,255,.96);border-bottom:.6pt solid var(--rule);margin:-6mm -9mm 4mm;padding:2mm 9mm;font:600 7.6pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+  nav.top a{color:var(--ac);text-decoration:none}
+  nav.top .pn a{margin-left:3mm}
+  nav.bot{display:flex;margin:8mm 0 0;border-top:.6pt solid var(--rule);padding-top:3mm;position:static}
+  .flow{overflow-x:auto}
+  .flow svg{max-height:none}
+  .card{break-inside:auto}
+}
+@media screen and (max-width:700px){
+  body{zoom:1.12;width:calc(100vw / 1.12);max-width:none;margin:0;padding:4mm 4mm 14mm;box-shadow:none}
+  .opener h1{font-size:15pt}
+  nav.top{margin:-4mm -4mm 3mm;padding:2mm 4mm}
+  .card td{display:block;width:auto!important}
+  .card td:first-child{padding-bottom:0;background:transparent}
+  .card td:last-child{background:transparent;border-top:0}
+  .card tr{display:block;border-top:.5pt solid #dde3e8}
+  .card tr.r-red{background:#fdf3f2}.card tr.r-wrn{background:#fef9ec}.card tr.r-blu{background:#f2f7fd}
+  .card tr.r-red td,.card tr.r-wrn td,.card tr.r-blu td{background:transparent}
+  .card tr.r-red{box-shadow:inset 2.4pt 0 0 var(--red)}.card tr.r-wrn{box-shadow:inset 2.4pt 0 0 var(--wrn)}
+  .card tr.r-blu{box-shadow:inset 2.4pt 0 0 var(--blu)}.card tr.r-org{box-shadow:inset 2.4pt 0 0 var(--org)}
+  .card tr td:first-child{box-shadow:none!important}
+  table.t.wide,table.t.fixed{display:block;overflow-x:auto;table-layout:auto}
+  table.t.wide td,table.t.wide th{min-width:6.5em}
+  h3 + ol{column-count:1}
+  .recbody{margin-left:4mm}
+  figure img,figcaption{width:100%}
+}
+@media print{nav.top{display:none!important}}
+svg foreignObject{overflow:visible}
+html.rendering body{zoom:1!important}
+.evi{display:block;font-size:.86em;color:#454f5b;margin-top:.4mm}.evi b{color:var(--ac)}
+main ol > li{margin:1.6mm 0}
+details.steps{margin:-1mm 0 5mm;border:.6pt solid var(--rule);border-radius:1.6mm;padding:1.6mm 3mm;font-size:8.4pt;line-height:1.5;background:#fbfcfd}
+details.steps summary{cursor:pointer;font-weight:700;color:var(--ac)}
+details.steps ul{list-style:none;margin:.6mm 0 .6mm 2.2mm;padding-left:3mm;border-left:.8pt solid #d5dbe1}
+details.steps li{margin:1mm 0}
+details.steps .el{display:inline-block;font-size:.88em;font-weight:700;color:#334;background:#eef1f4;border-radius:1mm;padding:0 1.2mm}
+details.steps .el.dot{background:#fff3e6;color:#8a4b00}
+details.steps .q b{color:var(--ink)}
+details.steps .ref{color:var(--mut)}details.steps .ref i{font-style:normal;font-size:.85em}
+details.steps .root{margin:1.5mm 0}
+details.steps .seq{margin:.8mm 0}
+@media screen and (max-width:700px){details.steps ul{margin-left:.8mm;padding-left:2.2mm}}
+@media print{details.steps{display:none}}
+.flowzoom{position:fixed;inset:0;z-index:50;background:#fff;overflow:auto;display:none;zoom:1}
+.flowzoom.on{display:block}
+.flowzoom .x{position:fixed;top:10px;right:10px;z-index:51;font:700 15px sans-serif;background:#0e5e6f;color:#fff;border:0;border-radius:18px;padding:8px 14px}
+.flowzoom svg{display:block;margin:50px 10px 20px}
+@media screen and (max-width:700px){
+  .flow svg{width:100%!important;max-width:100%!important;height:auto}
+  .flow{cursor:zoom-in;position:relative}
+  .flow::after{content:"누르면 크게 보기";position:absolute;right:1mm;bottom:1mm;font-size:7pt;color:#fff;background:rgba(14,94,111,.85);padding:.4mm 1.6mm;border-radius:1mm}
+}
+</style>
+
+
+<style id="encss">
+h2[data-en]::after{content:attr(data-en);display:block;font:600 .46em/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:#8a96a3;margin-top:.25em}
+.h1en{font:500 .92rem/1.35 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.02em;color:#5b6470;margin:.3em 0 0}
+.part .pen{font-weight:600;letter-spacing:.08em;color:#8a96a3}
+@media print{h2[data-en]::after{color:#888}}
+</style>
+<style id="noxs">
+/* 폰에서 옆으로 밀리는 빈 공간 막기(대표 요청 2026-12-21) */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+.opener .part,.opener h1,.h1en{overflow-wrap:anywhere}
+.flow,table,pre{max-width:100%}
+</style>
+
+<style id="cardui">
+.flow g.node.hascard{cursor:pointer}
+.flow g.node.hascard:hover .label-container{filter:brightness(.93)}
+g.node.on .label-container{stroke:#d9480f!important;stroke-width:3.5px!important}
+.cardhint{font-size:.8em;color:#0e5e6f;margin:-1mm 0 1mm;text-align:right}
+details.allcards>summary{cursor:pointer;font-weight:700;color:#0e5e6f;margin:4mm 0 2mm}
+#cdrawer{position:fixed;z-index:60;background:#fff;box-shadow:0 0 24px rgba(0,0,0,.22);display:none;flex-direction:column;
+  font:400 15px/1.6 "Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;color:#1d1d1f}
+#cdrawer.on{display:flex}
+#cdrawer .hd{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #dde3e8;background:#f2f7f8}
+#cdrawer .hd b{font-size:17px;color:#0e5e6f;flex:1}
+#cdrawer .hd button{font:600 14px sans-serif;border:1px solid #b9c7cd;background:#fff;border-radius:16px;padding:4px 12px;cursor:pointer}
+#cdrawer .hd button.x{background:#0e5e6f;color:#fff;border-color:#0e5e6f}
+#cdrawer .bd{overflow-y:auto;padding:4px 16px 24px}
+#cdrawer .cd{border-left:4px solid transparent;padding:8px 10px;margin:6px 0;border-radius:4px;cursor:pointer}
+#cdrawer .cd .n{font-weight:800;color:#0e5e6f;font-size:18px;margin-right:6px}
+#cdrawer .cd.on{border-left-color:#d9480f;background:#fff4ec;cursor:default}
+#cdrawer .cd:not(.on){color:#7a8794;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#cdrawer .cd:not(.on):hover{color:#3d4650}
+@media screen and (min-width:901px){
+  #cdrawer{top:0;right:0;bottom:0;width:440px;border-left:1px solid #dde3e8}
+}
+@media screen and (min-width:1200px){
+  html.sd.cdopen body{margin-left:calc(300px / 1.32)!important;width:calc((100vw - 300px - 440px) / 1.32)!important}
+}
+@media screen and (max-width:900px){
+  #cdrawer{left:0;right:0;bottom:0;max-height:62vh;border-radius:14px 14px 0 0}
+  #cdrawer .cd:not(.on){display:none}
+  .flow::after{content:none!important;display:none!important}
+}
+@media print{#cdrawer,.cardhint{display:none!important}details.allcards>summary{display:none}}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e5e6f">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CMC SCC·EGS"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head><body data-ready="1"><div id="draftbar" style="background:#fff4d6;border-bottom:1px solid #e8c873;color:#6b4a00;font:600 13px/1.5 sans-serif;padding:6px 12px;text-align:center">초안 — 원내 검토 중인 문서입니다. 처방·용량은 실제 사용 전 약제부·담당 교수 확인이 필요합니다.</div>
+<nav class="top"><a href="index.html#D">D. 부록 · 목차</a><span class="pn"><a href="D7.html">← D7</a><a href="D9.html">D9 →</a></span></nav>
+<header class="opener">
+<div class="part">D. 부록 <span class="pen">· Appendices</span></div><div class="num">D8</div><h1>응급 개복술 질 지표</h1><div class="h1en">Emergency Laparotomy Quality Metrics</div></header>
+<main><style>sup.ct{font-size:.68em;line-height:0;vertical-align:super;margin-left:1px}sup.ct a{color:#7a8794;text-decoration:none;font-weight:600}sup.ct+sup.ct::before{content:",";color:#7a8794}.src{font-size:.82em;color:#7a8794;list-style:none}ul.refl{list-style:none;padding:0}ul.refl li{padding:4px 0 4px 2.4em;text-indent:-2.4em;border-bottom:1px solid #eef1f4}ul.refl b.rn2{display:inline-block;min-width:2.1em;text-indent:0;color:#0e5e6f}ul.refl li.nocite{color:#5b6470;padding-left:0;text-indent:0}ul.refl li.plain{padding-left:0;text-indent:0}.used{display:block;text-indent:0;font-size:.82em;color:#7a8794}.nc{font-size:.78em;color:#b8c0c8}.refx{border:1px solid #d9a640;background:#fff8e6;padding:6px 10px;border-radius:6px;font-size:.88em}</style><h2 class="sec" data-en="Clinical Pathway"><span class="no">1</span>진료 길잡이</h2>
+<p><strong>적용:</strong> 성인 응급 개복술(복강경 포함)을 정하거나, 하거나, 개복 적응이 있었지만 하지 않기로 한 모든 환자에서 무엇을 언제 기록하고, 사망·재수술 같은 사건이 생기면 어떻게 검토하는지 · 다루지 않는 것은 2절 참고</p>
+<p>이 장은 환자를 치료하는 순서가 아니라 <strong>치료하면서 남길 기록과 검토의 순서</strong>다. 치료 결정은 C2(긴급도·수술 준비), C3(원천 조절), C35(고령·노쇠 위험별 결정)를 따른다. 상자 번호는 아래 "차트 숫자 카드"와 같다.</p>
+<p><strong>차트 1. 상황 고르기</strong> (즉시 위험 → 어느 차트로)</p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-1" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 796.754638671875px;" viewBox="4 4 796.754638671875 522.4000244140625" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-1{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-1 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-1 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-1 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-1 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-1 .edge-thickness-normal{stroke-width:1px;}#mmd-1 .edge-thickness-thick{stroke-width:3.5px;}#mmd-1 .edge-pattern-solid{stroke-dasharray:0;}#mmd-1 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-1 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-1 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-1 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-1 .marker.cross{stroke:#5b6470;}#mmd-1 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-1 p{margin:0;}#mmd-1 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-1 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-1 .cluster-label span{color:rgb(0, 0, 0);}#mmd-1 .cluster-label span p{background-color:transparent;}#mmd-1 .label text,#mmd-1 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-1 .node rect,#mmd-1 .node circle,#mmd-1 .node ellipse,#mmd-1 .node polygon,#mmd-1 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-1 .rough-node .label text,#mmd-1 .node .label text,#mmd-1 .image-shape .label,#mmd-1 .icon-shape .label{text-anchor:middle;}#mmd-1 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-1 .rough-node .label,#mmd-1 .node .label,#mmd-1 .image-shape .label,#mmd-1 .icon-shape .label{text-align:center;}#mmd-1 .node.clickable{cursor:pointer;}#mmd-1 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-1 .arrowheadPath{fill:#0b0b0b;}#mmd-1 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-1 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-1 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-1 .edgeLabel p{background-color:#ffffff;}#mmd-1 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-1 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-1 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-1 .cluster text{fill:rgb(0, 0, 0);}#mmd-1 .cluster span{color:rgb(0, 0, 0);}#mmd-1 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-1 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-1 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-1 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-1 rect.text{fill:none;stroke-width:0;}#mmd-1 .icon-shape,#mmd-1 .image-shape{background-color:#ffffff;text-align:center;}#mmd-1 .icon-shape p,#mmd-1 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-1 .icon-shape .label rect,#mmd-1 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-1 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-1 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-1 .node .neo-node{stroke:#94a3b8;}#mmd-1 [data-look="neo"].node rect,#mmd-1 [data-look="neo"].cluster rect,#mmd-1 [data-look="neo"].node polygon{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-1 [data-look="neo"].node path{stroke:url(#mmd-1-gradient);stroke-width:1px;}#mmd-1 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-1 [data-look="neo"].node circle{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-1 [data-look="neo"].icon-shape .icon{fill:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-1 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .warn rect{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn polygon{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn ellipse{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn circle{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .warn path{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-1 .loop rect{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop polygon{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop ellipse{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop circle{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-1 .loop path{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}</style><g><marker id="mmd-1_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-1_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-1_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M167.30630493164062,77.5999984741211L167.30630493164062,113.5999984741211" id="mmd-1-L_N1_N2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N1_N2_0" data-points="W3sieCI6MTY3LjMwNjMwNDkzMTY0MDYyLCJ5Ijo3Ny41OTk5OTg0NzQxMjExfSx7IngiOjE2Ny4zMDYzMDQ5MzE2NDA2MiwieSI6MTE3LjU5OTk5ODQ3NDEyMTF9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M136.44531249999994,171.6999969482422L136.19531249999997,171.4499969482422Q135.9453125,171.1999969482422 135.9453125,171.55355033883544L135.9453125,275.1999969482422" id="mmd-1-L_N2_N3_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N2_N3_0" data-points="W3sieCI6MTM2LjQ0NTMxMjQ5OTk5OTk0LCJ5IjoxNzEuNjk5OTk2OTQ4MjQyMn0seyJ4IjoxMzUuOTQ1MzEyNSwieSI6MTcxLjE5OTk5Njk0ODI0MjJ9LHsieCI6MTM1Ljk0NTMxMjUsInkiOjI3OS4xOTk5OTY5NDgyNDIyfV0=" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M199.16729736328122,171.6999969482422L198.91729736328125,171.4499969482422Q198.66729736328125,171.1999969482422 198.66729736328125,171.55355033883546L198.66729736328125,184.1289291363767Q198.66729736328125,191.1999969482422 205.73836517514673,191.1999969482422L428.86797332582984,191.1999969482422Q435.9390411376953,191.1999969482422 435.9390411376953,198.27106476010766L435.9390411376953,310.5999946594238" id="mmd-1-L_N2_N4_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N2_N4_0" data-points="W3sieCI6MTk5LjE2NzI5NzM2MzI4MTIyLCJ5IjoxNzEuNjk5OTk2OTQ4MjQyMn0seyJ4IjoxOTguNjY3Mjk3MzYzMjgxMjUsInkiOjE3MS4xOTk5OTY5NDgyNDIyfSx7IngiOjE5OC42NjcyOTczNjMyODEyNSwieSI6MTkxLjE5OTk5Njk0ODI0MjJ9LHsieCI6NDM1LjkzOTA0MTEzNzY5NTMsInkiOjE5MS4xOTk5OTY5NDgyNDIyfSx7IngiOjQzNS45MzkwNDExMzc2OTUzLCJ5IjozMTQuNTk5OTk0NjU5NDIzOH1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M436.4390411376953,351.0999946594238L436.1890411376953,350.8499946594238Q435.9390411376953,350.5999946594238 435.9390411376953,350.9535480500171L435.9390411376953,466.3999938964844" id="mmd-1-L_N4_G5_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N4_G5_0" data-points="W3sieCI6NDM2LjQzOTA0MTEzNzY5NTMsInkiOjM1MS4wOTk5OTQ2NTk0MjM4fSx7IngiOjQzNS45MzkwNDExMzc2OTUzLCJ5IjozNTAuNTk5OTk0NjU5NDIzOH0seyJ4Ijo0MzUuOTM5MDQxMTM3Njk1MywieSI6NDcwLjM5OTk5Mzg5NjQ4NDR9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M390.23591613769577,351.09999465942377L389.98591613769554,350.8499946594238Q389.7359161376953,350.5999946594238 389.7359161376953,350.9535480500172L389.7359161376953,375.3289260846189Q389.7359161376953,382.3999938964844 382.66484832582984,382.3999938964844L217.51638031186548,382.3999938964844Q210.4453125,382.3999938964844 210.4453125,389.47106170834985L210.4453125,448.92030334472656Q210.4453125,450.3999938964844 208.9656219482422,450.3999938964844L208.9656219482422,450.3999938964844Q207.48593139648438,450.3999938964844 207.48593139648438,451.8796844482422L207.48593139648438,466.3999938964844" id="mmd-1-L_N4_G11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N4_G11_0" data-points="W3sieCI6MzkwLjIzNTkxNjEzNzY5NTc3LCJ5IjozNTEuMDk5OTk0NjU5NDIzNzd9LHsieCI6Mzg5LjczNTkxNjEzNzY5NTMsInkiOjM1MC41OTk5OTQ2NTk0MjM4fSx7IngiOjM4OS43MzU5MTYxMzc2OTUzLCJ5IjozODIuMzk5OTkzODk2NDg0NH0seyJ4IjoyMTAuNDQ1MzEyNSwieSI6MzgyLjM5OTk5Mzg5NjQ4NDR9LHsieCI6MjEwLjQ0NTMxMjUsInkiOjQ1MC4zOTk5OTM4OTY0ODQ0fSx7IngiOjIwNy40ODU5MzEzOTY0ODQzOCwieSI6NDUwLjM5OTk5Mzg5NjQ4NDR9LHsieCI6MjA3LjQ4NTkzMTM5NjQ4NDM4LCJ5Ijo0NzAuMzk5OTkzODk2NDg0NH1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M482.6421661376955,351.09999465942377L482.3921661376954,350.8499946594238Q482.1421661376953,350.5999946594238 482.1421661376953,350.95354805001716L482.1421661376953,375.3289260846189Q482.1421661376953,382.3999938964844 489.2132339495608,382.3999938964844L685.7320175152829,382.3999938964844Q692.8030853271484,382.3999938964844 692.8030853271484,389.47106170834985L692.8030853271484,466.3999938964844" id="mmd-1-L_N4_G15_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N4_G15_0" data-points="W3sieCI6NDgyLjY0MjE2NjEzNzY5NTUsInkiOjM1MS4wOTk5OTQ2NTk0MjM3N30seyJ4Ijo0ODIuMTQyMTY2MTM3Njk1MywieSI6MzUwLjU5OTk5NDY1OTQyMzh9LHsieCI6NDgyLjE0MjE2NjEzNzY5NTMsInkiOjM4Mi4zOTk5OTM4OTY0ODQ0fSx7IngiOjY5Mi44MDMwODUzMjcxNDg0LCJ5IjozODIuMzk5OTkzODk2NDg0NH0seyJ4Ijo2OTIuODAzMDg1MzI3MTQ4NCwieSI6NDcwLjM5OTk5Mzg5NjQ4NDR9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M135.9453125,362.3999938964844L135.9453125,416.3999938964844L135.9453125,466.3999938964844" id="mmd-1-L_N3_G11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N3_G11_0" data-points="W3sieCI6MTM1Ljk0NTMxMjUsInkiOjM2Mi4zOTk5OTM4OTY0ODQ0fSx7IngiOjEzNS45NDUzMTI1LCJ5Ijo0MTYuMzk5OTkzODk2NDg0NH0seyJ4IjoxMzUuOTQ1MzEyNSwieSI6NDcwLjM5OTk5Mzg5NjQ4NDR9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(135.8125, 225.1999969482422)"><g class="label" data-id="L_N2_N3_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(435.6590270996094, 225.1999969482422)"><g class="label" data-id="L_N2_N4_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(435.7265319824219, 416.3999938964844)"><g class="label" data-id="L_N4_G5_0" transform="translate(-0.1390533447265625, -9)"><g><rect class="background" style="" x="-50.6484375" y="-5" width="101.57498168945312" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 결정</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전후</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(209.97437286376953, 416.3999938964844)"><g class="label" data-id="L_N4_G11_0" transform="translate(-0.13843536376953125, -9)"><g><rect class="background" style="" x="-52.890625" y="-5" width="106.05812072753906" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">수술장·수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 끝</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(692.6546478271484, 416.3999938964844)"><g class="label" data-id="L_N4_G15_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-69.8515625" y="-5" width="139.703125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">사망·재수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 등</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사건</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default" id="mmd-1-flowchart-N1-0" data-look="classic" transform="translate(167.30630493164062, 44.79999923706055)"><rect class="basic label-container" style="" x="-134.22499084472656" y="-32.79999923706055" width="268.4499816894531" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">①</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 진입:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 성인</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 응급</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 개복</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 적응</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">복강경·수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 함(No-Lap)</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 포함</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-1-flowchart-N2-1" data-look="classic" transform="translate(167.30630493164062, 144.39999771118164)"><polygon points="13.399999618530273,0 174.7659511566162,0 188.16595077514648,-26.799999237060547 174.7659511566162,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-94.08297538757324,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">②</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 즉시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 위험?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">등급</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 1</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 즉시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술·쇼크</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-1-flowchart-N3-3" data-look="classic" transform="translate(135.9453125, 320.7999954223633)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-123.9453125" y="-41.599998474121094" width="247.890625" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">③</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술·소생</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 먼저(C2·B3·B5)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">기록</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 때문에</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 늦추지</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 않음</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">점수는</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 끝에</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N4-5" data-look="classic" transform="translate(435.9390411376953, 332.5999946594238)"><polygon points="9,0 175.8125,0 184.8125,-18 175.8125,-36 9,-36 0,-18" class="label-container" transform="translate(-92.40625,18)"></polygon><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">④</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지금</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 어느</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 단계인가?</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-1-flowchart-G5-7" data-look="classic" transform="translate(435.9390411376953, 494.3999938964844)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-116.91249084472656" y="-24" width="233.82498168945312" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 결정</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전후</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-1-flowchart-G11-9" data-look="classic" transform="translate(171.7156219482422, 494.3999938964844)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-107.31092834472656" y="-24" width="214.62185668945312" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑪</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술장</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-1-flowchart-G15-11" data-look="classic" transform="translate(692.8030853271484, 494.3999938964844)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-99.95155334472656" y="-24" width="199.90310668945312" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑮</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사건</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 검토</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-1-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-1-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-1-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">① 진입: 성인 응급 개복 적응 복강경·수술 안 함(No-Lap) 포함</span><div class="seq">↓ <span class="st q"><b>② 즉시 위험? 등급 1 즉시 수술·쇼크</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st"><span class="mk red">●</span>③ 수술·소생 먼저(C2·B3·B5) 기록 때문에 늦추지 않음 점수는 수술 끝에</span><div class="seq">↓ <span class="st">→ 차트 2 ⑪ 수술장 기록</span></div></li><li><span class="el">아니오</span>&nbsp;→ <span class="st q"><b>④ 지금 어느 단계인가?</b></span><ul><li><span class="el">수술 결정 전후</span>&nbsp;→ <span class="st">→ 차트 2 ⑤ 결정 전후 기록</span></li><li><span class="el">수술장·수술 끝</span>&nbsp;→ <span class="ref">→ 차트 2 ⑪ 수술장 기록 <i>(위 단계)</i></span></li><li><span class="el">사망·재수술 등 사건</span>&nbsp;→ <span class="st">→ 차트 3 ⑮ 사건 검토</span></li></ul></li></ul></div></div></details>
+<p><strong>차트 2. 환자마다 남길 기록</strong> (수술 결정 → 수술장 → 30·<span class="nb">90일</span>)</p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-2" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 704.0765380859375px;" viewBox="4 4 704.0765380859375 1058.4000244140625" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-2{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-2 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-2 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-2 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-2 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-2 .edge-thickness-normal{stroke-width:1px;}#mmd-2 .edge-thickness-thick{stroke-width:3.5px;}#mmd-2 .edge-pattern-solid{stroke-dasharray:0;}#mmd-2 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-2 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-2 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-2 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-2 .marker.cross{stroke:#5b6470;}#mmd-2 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-2 p{margin:0;}#mmd-2 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-2 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-2 .cluster-label span{color:rgb(0, 0, 0);}#mmd-2 .cluster-label span p{background-color:transparent;}#mmd-2 .label text,#mmd-2 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-2 .node rect,#mmd-2 .node circle,#mmd-2 .node ellipse,#mmd-2 .node polygon,#mmd-2 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-2 .rough-node .label text,#mmd-2 .node .label text,#mmd-2 .image-shape .label,#mmd-2 .icon-shape .label{text-anchor:middle;}#mmd-2 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-2 .rough-node .label,#mmd-2 .node .label,#mmd-2 .image-shape .label,#mmd-2 .icon-shape .label{text-align:center;}#mmd-2 .node.clickable{cursor:pointer;}#mmd-2 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-2 .arrowheadPath{fill:#0b0b0b;}#mmd-2 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-2 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-2 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-2 .edgeLabel p{background-color:#ffffff;}#mmd-2 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-2 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-2 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-2 .cluster text{fill:rgb(0, 0, 0);}#mmd-2 .cluster span{color:rgb(0, 0, 0);}#mmd-2 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-2 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-2 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-2 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-2 rect.text{fill:none;stroke-width:0;}#mmd-2 .icon-shape,#mmd-2 .image-shape{background-color:#ffffff;text-align:center;}#mmd-2 .icon-shape p,#mmd-2 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-2 .icon-shape .label rect,#mmd-2 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-2 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-2 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-2 .node .neo-node{stroke:#94a3b8;}#mmd-2 [data-look="neo"].node rect,#mmd-2 [data-look="neo"].cluster rect,#mmd-2 [data-look="neo"].node polygon{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-2 [data-look="neo"].node path{stroke:url(#mmd-2-gradient);stroke-width:1px;}#mmd-2 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-2 [data-look="neo"].node circle{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-2 [data-look="neo"].icon-shape .icon{fill:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-2 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .warn rect{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn polygon{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn ellipse{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn circle{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .warn path{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-2 .ok rect{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok polygon{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok ellipse{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok circle{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok path{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .loop rect{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop polygon{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop ellipse{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop circle{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-2 .loop path{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}</style><g><marker id="mmd-2_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-2_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-2_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M154.50468826293945,77.5999984741211L154.50468826293945,113.5999984741211" id="mmd-2-L_N5_N6_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N5_N6_0" data-points="W3sieCI6MTU0LjUwNDY4ODI2MjkzOTQ1LCJ5Ijo3Ny41OTk5OTg0NzQxMjExfSx7IngiOjE1NC41MDQ2ODgyNjI5Mzk0NSwieSI6MTE3LjU5OTk5ODQ3NDEyMTF9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M154.50468826293945,183.1999969482422L154.50468826293945,219.1999969482422" id="mmd-2-L_N6_N7_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N6_N7_0" data-points="W3sieCI6MTU0LjUwNDY4ODI2MjkzOTQ1LCJ5IjoxODMuMTk5OTk2OTQ4MjQyMn0seyJ4IjoxNTQuNTA0Njg4MjYyOTM5NDUsInkiOjIyMy4xOTk5OTY5NDgyNDIyfV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M123.56250000000007,277.2999954223633L123.31250000000003,277.0499954223633Q123.0625,276.7999954223633 123.0625,277.15354881295656L123.0625,409.5999946594238" id="mmd-2-L_N7_N8_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N7_N8_0" data-points="W3sieCI6MTIzLjU2MjUwMDAwMDAwMDA3LCJ5IjoyNzcuMjk5OTk1NDIyMzYzM30seyJ4IjoxMjMuMDYyNSwieSI6Mjc2Ljc5OTk5NTQyMjM2MzN9LHsieCI6MTIzLjA2MjUsInkiOjQxMy41OTk5OTQ2NTk0MjM4fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M155.00468826293945,277.2999954223633L154.75468826293945,277.0499954223633Q154.50468826293945,276.7999954223633 154.50468826293945,277.15354881295656L154.50468826293945,309.7289276104978Q154.50468826293945,316.7999954223633 161.57575607480493,316.7999954223633L403.0617446881345,316.7999954223633Q410.1328125,316.7999954223633 410.1328125,323.87106323422876L410.1328125,400.7999954223633" id="mmd-2-L_N7_N9_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N7_N9_0" data-points="W3sieCI6MTU1LjAwNDY4ODI2MjkzOTQ1LCJ5IjoyNzcuMjk5OTk1NDIyMzYzM30seyJ4IjoxNTQuNTA0Njg4MjYyOTM5NDUsInkiOjI3Ni43OTk5OTU0MjIzNjMzfSx7IngiOjE1NC41MDQ2ODgyNjI5Mzk0NSwieSI6MzE2Ljc5OTk5NTQyMjM2MzN9LHsieCI6NDEwLjEzMjgxMjUsInkiOjMxNi43OTk5OTU0MjIzNjMzfSx7IngiOjQxMC4xMzI4MTI1LCJ5Ijo0MDQuNzk5OTk1NDIyMzYzM31d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M186.44687652587905,277.2999954223633L186.19687652587896,277.0499954223633Q185.9468765258789,276.7999954223633 185.9468765258789,277.1535488129566L185.9468765258789,289.7289276104978Q185.9468765258789,296.7999954223633 193.01794433774438,296.7999954223633L559.0695571881345,296.7999954223633Q566.140625,296.7999954223633 566.140625,303.87106323422876L566.140625,446.3999938964844L566.140625,523.9999923706055" id="mmd-2-L_N7_N10_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N7_N10_0" data-points="W3sieCI6MTg2LjQ0Njg3NjUyNTg3OTA1LCJ5IjoyNzcuMjk5OTk1NDIyMzYzM30seyJ4IjoxODUuOTQ2ODc2NTI1ODc4OSwieSI6Mjc2Ljc5OTk5NTQyMjM2MzN9LHsieCI6MTg1Ljk0Njg3NjUyNTg3ODksInkiOjI5Ni43OTk5OTU0MjIzNjMzfSx7IngiOjU2Ni4xNDA2MjUsInkiOjI5Ni43OTk5OTU0MjIzNjMzfSx7IngiOjU2Ni4xNDA2MjUsInkiOjQ0Ni4zOTk5OTM4OTY0ODQ0fSx7IngiOjU2Ni4xNDA2MjUsInkiOjUyNy45OTk5OTIzNzA2MDU1fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M123.0625,479.1999931335449L123.0625,523.9999923706055" id="mmd-2-L_N8_N11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N8_N11_0" data-points="W3sieCI6MTIzLjA2MjUsInkiOjQ3OS4xOTk5OTMxMzM1NDQ5fSx7IngiOjEyMy4wNjI1LCJ5Ijo1MjcuOTk5OTkyMzcwNjA1NX1d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M410.1328125,487.99999237060547L410.1328125,500.92892455874Q410.1328125,507.99999237060547 403.0617446881345,507.99999237060547L219.40335337501654,507.99999237060547Q212.33228556315106,507.99999237060547 212.33228556315106,515.071060182471L212.33228556315106,523.9999923706055" id="mmd-2-L_N9_N11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N9_N11_0" data-points="W3sieCI6NDEwLjEzMjgxMjUsInkiOjQ4Ny45OTk5OTIzNzA2MDU0N30seyJ4Ijo0MTAuMTMyODEyNSwieSI6NTA3Ljk5OTk5MjM3MDYwNTQ3fSx7IngiOjIxMi4zMzIyODU1NjMxNTEwNiwieSI6NTA3Ljk5OTk5MjM3MDYwNTQ3fSx7IngiOjIxMi4zMzIyODU1NjMxNTEwNiwieSI6NTI3Ljk5OTk5MjM3MDYwNTV9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M167.6973927815755,593.5999908447266L167.6973927815755,629.5999908447266" id="mmd-2-L_N11_N12_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N11_N12_0" data-points="W3sieCI6MTY3LjY5NzM5Mjc4MTU3NTUsInkiOjU5My41OTk5OTA4NDQ3MjY2fSx7IngiOjE2Ny42OTczOTI3ODE1NzU1LCJ5Ijo2MzMuNTk5OTkwODQ0NzI2Nn1d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M167.6973927815755,699.1999893188477L167.6973927815755,735.1999893188477" id="mmd-2-L_N12_N13_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N12_N13_0" data-points="W3sieCI6MTY3LjY5NzM5Mjc4MTU3NTUsInkiOjY5OS4xOTk5ODkzMTg4NDc3fSx7IngiOjE2Ny42OTczOTI3ODE1NzU1LCJ5Ijo3MzkuMTk5OTg5MzE4ODQ3N31d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M123.8378143310545,793.2999877929686L123.5878143310546,793.0499877929688Q123.33781433105469,792.7999877929688 123.33781433105469,793.153541183562L123.33781433105469,896.7999877929688" id="mmd-2-L_N13_G15b_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N13_G15b_0" data-points="W3sieCI6MTIzLjgzNzgxNDMzMTA1NDUsInkiOjc5My4yOTk5ODc3OTI5Njg2fSx7IngiOjEyMy4zMzc4MTQzMzEwNTQ2OSwieSI6NzkyLjc5OTk4Nzc5Mjk2ODh9LHsieCI6MTIzLjMzNzgxNDMzMTA1NDY5LCJ5Ijo5MDAuNzk5OTg3NzkyOTY4OH1d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M212.55697123209626,793.2999877929688L212.30697123209632,793.0499877929688Q212.05697123209637,792.7999877929688 212.05697123209637,793.153541183562L212.05697123209637,805.7289199811032Q212.05697123209637,812.7999877929688 219.12803904396185,812.7999877929688L340.3979873639158,812.7999877929688Q347.46905517578125,812.7999877929688 347.46905517578125,819.8710556048343L347.46905517578125,896.7999877929688" id="mmd-2-L_N13_N14_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N13_N14_0" data-points="W3sieCI6MjEyLjU1Njk3MTIzMjA5NjI2LCJ5Ijo3OTMuMjk5OTg3NzkyOTY4OH0seyJ4IjoyMTIuMDU2OTcxMjMyMDk2MzcsInkiOjc5Mi43OTk5ODc3OTI5Njg4fSx7IngiOjIxMi4wNTY5NzEyMzIwOTYzNywieSI6ODEyLjc5OTk4Nzc5Mjk2ODh9LHsieCI6MzQ3LjQ2OTA1NTE3NTc4MTI1LCJ5Ijo4MTIuNzk5OTg3NzkyOTY4OH0seyJ4IjozNDcuNDY5MDU1MTc1NzgxMjUsInkiOjkwMC43OTk5ODc3OTI5Njg4fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M566.140625,593.5999908447266L566.140625,666.3999900817871L566.140625,765.9999885559082L566.140625,846.7999877929688L566.140625,873.7289199811032Q566.140625,880.7999877929688 559.0695571881345,880.7999877929688L438.7198104876467,880.7999877929688Q431.64874267578125,880.7999877929688 431.64874267578125,887.8710556048343L431.64874267578125,896.7999877929688" id="mmd-2-L_N10_N14_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N10_N14_0" data-points="W3sieCI6NTY2LjE0MDYyNSwieSI6NTkzLjU5OTk5MDg0NDcyNjZ9LHsieCI6NTY2LjE0MDYyNSwieSI6NjY2LjM5OTk5MDA4MTc4NzF9LHsieCI6NTY2LjE0MDYyNSwieSI6NzY1Ljk5OTk4ODU1NTkwODJ9LHsieCI6NTY2LjE0MDYyNSwieSI6ODQ2Ljc5OTk4Nzc5Mjk2ODh9LHsieCI6NTY2LjE0MDYyNSwieSI6ODgwLjc5OTk4Nzc5Mjk2ODh9LHsieCI6NDMxLjY0ODc0MjY3NTc4MTI1LCJ5Ijo4ODAuNzk5OTg3NzkyOTY4OH0seyJ4Ijo0MzEuNjQ4NzQyNjc1NzgxMjUsInkiOjkwMC43OTk5ODc3OTI5Njg4fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M389.55889892578125,966.3999862670898L389.55889892578125,1002.3999862670898" id="mmd-2-L_N14_G20_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N14_G20_0" data-points="W3sieCI6Mzg5LjU1ODg5ODkyNTc4MTI1LCJ5Ijo5NjYuMzk5OTg2MjY3MDg5OH0seyJ4IjozODkuNTU4ODk4OTI1NzgxMjUsInkiOjEwMDYuMzk5OTg2MjY3MDg5OH1d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(122.97499084472656, 350.7999954223633)"><g class="label" data-id="L_N7_N8_0" transform="translate(-0.1390533447265625, -9)"><g><rect class="background" style="" x="-30.7734375" y="-5" width="61.824981689453125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">5%</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 미만</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(410.04530334472656, 350.7999954223633)"><g class="label" data-id="L_N7_N9_0" transform="translate(-0.1390533447265625, -9)"><g><rect class="background" style="" x="-30.7734375" y="-5" width="61.824981689453125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">5%</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이상</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(565.7087478637695, 350.7999954223633)"><g class="label" data-id="L_N7_N10_0" transform="translate(-0.13843536376953125, -9)"><g><rect class="background" style="" x="-35.9296875" y="-5" width="72.13624572753906" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 함</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(123.20500183105469, 846.7999877929688)"><g class="label" data-id="L_N13_G15b_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(347.1890411376953, 846.7999877929688)"><g class="label" data-id="L_N13_N14_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default" id="mmd-2-flowchart-N5-0" data-look="classic" transform="translate(154.50468826293945, 44.79999923706055)"><rect class="basic label-container" style="" x="-135.546875" y="-32.79999923706055" width="271.09375" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시계</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시작</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각·긴급도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 등급</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">진단·수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 결정</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록(C2·C3)</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N6-1" data-look="classic" transform="translate(154.50468826293945, 150.39999771118164)"><rect class="basic label-container" style="" x="-124.17749786376953" y="-32.79999923706055" width="248.35499572753906" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑥</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> NELA</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 예측</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사망</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> %</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">65세</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> CFS</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> AAST</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 등급</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-2-flowchart-N7-3" data-look="classic" transform="translate(154.50468826293945, 249.99999618530273)"><polygon points="13.399999618530273,0 112.36874961853027,0 125.76874923706055,-26.799999237060547 112.36874961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-62.88437461853027,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑦</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술하나?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예측</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사망은?</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-2-flowchart-N8-5" data-look="classic" transform="translate(123.0625, 446.3999938964844)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-111.0625" y="-32.79999923706055" width="222.125" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑧</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 통상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 경로</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> C2</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">점수·등급·시각</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 확인</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-2-flowchart-N9-7" data-look="classic" transform="translate(410.1328125, 446.3999938964844)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-136.0078125" y="-41.599998474121094" width="272.015625" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑨</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 고위험:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 교수</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 집도·마취</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전문의</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 후</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ICU</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 계획</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">25%</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다학제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 면담</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N10-9" data-look="classic" transform="translate(566.140625, 560.799991607666)"><rect class="basic label-container" style="" x="-133.93592834472656" y="-32.79999923706055" width="267.8718566894531" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑩</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> No-Lap</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 등록:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사유·치료</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 목표</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">원내</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사망까지</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 추적</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N11-11" data-look="classic" transform="translate(167.6973927815755, 560.799991607666)"><rect class="basic label-container" style="" x="-133.90467834472656" y="-32.79999923706055" width="267.8093566894531" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑪</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 타임아웃:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 점검표·항생제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">피부</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 절개</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N12-15" data-look="classic" transform="translate(167.6973927815755, 666.3999900817871)"><rect class="basic label-container" style="" x="-128.77967834472656" y="-32.79999923706055" width="257.5593566894531" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑫</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 끝:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 위험</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 점수</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 계산</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 후</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 병상과</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 그</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 이유</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-2-flowchart-N13-17" data-look="classic" transform="translate(167.6973927815755, 765.9999885559082)"><polygon points="13.399999618530273,0 252.75746726989746,0 266.15746688842773,-26.799999237060547 252.75746726989746,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-133.07873344421387,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑬</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 72시간</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사망·계획</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 외</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 재수술</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 밖</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ICU</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 입실·재입실?</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-2-flowchart-G15b-19" data-look="classic" transform="translate(123.33781433105469, 924.7999877929688)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-99.95155334472656" y="-24" width="199.90310668945312" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑮</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사건</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 검토</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N14-21" data-look="classic" transform="translate(389.55889892578125, 933.5999870300293)"><rect class="basic label-container" style="" x="-126.26953125" y="-32.79999923706055" width="252.5390625" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑭</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 30·90일</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 추적:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사망·합병증</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">재원</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기간·퇴원</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 장소</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-2-flowchart-G20-25" data-look="classic" transform="translate(389.55889892578125, 1030.3999862670898)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-99.95155334472656" y="-24" width="199.90310668945312" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑳</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 분기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 검토</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-2-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-2-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-2-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">⑤ 시계 시작 시각·긴급도 등급 진단·수술 결정 시각 기록(C2·C3)</span><div class="seq">↓ <span class="st">⑥ 수술 전 NELA 예측 사망 % 65세 이상 CFS · AAST 등급</span><div class="seq">↓ <span class="st q"><b>⑦ 수술하나? 예측 사망은?</b></span><ul><li><span class="el"><span class="nb">5%</span> 미만</span>&nbsp;→ <span class="st"><span class="mk grn">●</span>⑧ 통상 경로 C2 점수·등급·시각 기록 확인</span><div class="seq">↓ <span class="st">⑪ 타임아웃: 점검표·항생제 시각 피부 절개 시각 기록</span><div class="seq">↓ <span class="st">⑫ 수술 끝: 위험 점수 다시 계산 수술 후 병상과 그 이유 기록</span><div class="seq">↓ <span class="st q"><b>⑬ <span class="nb">72시간</span> 안 사망·계획 외 재수술 예상 밖 ICU 입실·재입실?</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st">→ 차트 3 ⑮ 사건 검토</span></li><li><span class="el">아니오</span>&nbsp;→ <span class="st">⑭ 30·<span class="nb">90일</span> 추적: 사망·합병증 재원 기간·퇴원 장소</span><div class="seq">↓ <span class="st">→ 차트 3 ⑳ 분기 검토</span></div></li></ul></div></div></div></li><li><span class="el"><span class="nb">5%</span> 이상</span>&nbsp;→ <span class="st"><span class="mk red">●</span>⑨ 고위험: 교수 집도·마취 전문의 수술 후 ICU 계획 기록 <span class="nb">25%</span> 이상 다학제 면담</span><div class="seq">↓ <span class="ref">⑪ 타임아웃: 점검표·항생제 시각 피부 절개 시각 기록 <i>(위 단계)</i></span></div></li><li><span class="el">수술 안 함</span>&nbsp;→ <span class="st">⑩ No-Lap 등록: 사유·치료 목표 원내 사망까지 추적</span><div class="seq">↓ <span class="ref">⑭ 30·<span class="nb">90일</span> 추적: 사망·합병증 재원 기간·퇴원 장소 <i>(위 단계)</i></span></div></li></ul></div></div></div></details>
+<p><strong>차트 3. 사건 검토와 분기 경보</strong></p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-3" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 477.864013671875px;" viewBox="4 4 477.864013671875 968" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-3{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-3 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-3 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-3 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-3 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-3 .edge-thickness-normal{stroke-width:1px;}#mmd-3 .edge-thickness-thick{stroke-width:3.5px;}#mmd-3 .edge-pattern-solid{stroke-dasharray:0;}#mmd-3 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-3 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-3 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-3 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-3 .marker.cross{stroke:#5b6470;}#mmd-3 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-3 p{margin:0;}#mmd-3 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-3 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-3 .cluster-label span{color:rgb(0, 0, 0);}#mmd-3 .cluster-label span p{background-color:transparent;}#mmd-3 .label text,#mmd-3 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-3 .node rect,#mmd-3 .node circle,#mmd-3 .node ellipse,#mmd-3 .node polygon,#mmd-3 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-3 .rough-node .label text,#mmd-3 .node .label text,#mmd-3 .image-shape .label,#mmd-3 .icon-shape .label{text-anchor:middle;}#mmd-3 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-3 .rough-node .label,#mmd-3 .node .label,#mmd-3 .image-shape .label,#mmd-3 .icon-shape .label{text-align:center;}#mmd-3 .node.clickable{cursor:pointer;}#mmd-3 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-3 .arrowheadPath{fill:#0b0b0b;}#mmd-3 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-3 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-3 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-3 .edgeLabel p{background-color:#ffffff;}#mmd-3 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-3 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-3 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-3 .cluster text{fill:rgb(0, 0, 0);}#mmd-3 .cluster span{color:rgb(0, 0, 0);}#mmd-3 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-3 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-3 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-3 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-3 rect.text{fill:none;stroke-width:0;}#mmd-3 .icon-shape,#mmd-3 .image-shape{background-color:#ffffff;text-align:center;}#mmd-3 .icon-shape p,#mmd-3 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-3 .icon-shape .label rect,#mmd-3 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-3 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-3 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-3 .node .neo-node{stroke:#94a3b8;}#mmd-3 [data-look="neo"].node rect,#mmd-3 [data-look="neo"].cluster rect,#mmd-3 [data-look="neo"].node polygon{stroke:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-3 [data-look="neo"].node path{stroke:url(#mmd-3-gradient);stroke-width:1px;}#mmd-3 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-3 [data-look="neo"].node circle{stroke:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-3 [data-look="neo"].icon-shape .icon{fill:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-3 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .warn rect{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-3 .warn polygon{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-3 .warn ellipse{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-3 .warn circle{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-3 .warn path{fill:rgb(255, 241, 220)!important;stroke:rgb(217, 130, 43)!important;}#mmd-3 .ok rect{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok polygon{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok ellipse{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok circle{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok path{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .loop rect{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-3 .loop polygon{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-3 .loop ellipse{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-3 .loop circle{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}#mmd-3 .loop path{fill:rgb(244, 244, 244)!important;stroke:rgb(136, 136, 136)!important;stroke-dasharray:4,3!important;}</style><g><marker id="mmd-3_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-3_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-3_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M345.1198933919271,95.19999694824219L345.1198933919271,131.1999969482422" id="mmd-3-L_N15_N16_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N15_N16_0" data-points="W3sieCI6MzQ1LjExOTg5MzM5MTkyNzEsInkiOjk1LjE5OTk5Njk0ODI0MjE5fSx7IngiOjM0NS4xMTk4OTMzOTE5MjcxLCJ5IjoxMzUuMTk5OTk2OTQ4MjQyMn1d" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M310.898017883301,189.29999542236328L310.6480178833009,189.04999542236328Q310.3980178833008,188.79999542236328 310.3980178833008,189.15354881295664L310.3980178833008,201.7289276104978Q310.3980178833008,208.79999542236328 303.3269500714353,208.79999542236328L247.46128336769232,208.79999542236328Q240.39021555582684,208.79999542236328 240.39021555582684,215.87106323422876L240.39021555582684,292.7999954223633" id="mmd-3-L_N16_N17_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N16_N17_0" data-points="W3sieCI6MzEwLjg5ODAxNzg4MzMwMSwieSI6MTg5LjI5OTk5NTQyMjM2MzI4fSx7IngiOjMxMC4zOTgwMTc4ODMzMDA4LCJ5IjoxODguNzk5OTk1NDIyMzYzMjh9LHsieCI6MzEwLjM5ODAxNzg4MzMwMDgsInkiOjIwOC43OTk5OTU0MjIzNjMyOH0seyJ4IjoyNDAuMzkwMjE1NTU1ODI2ODQsInkiOjIwOC43OTk5OTU0MjIzNjMyOH0seyJ4IjoyNDAuMzkwMjE1NTU1ODI2ODQsInkiOjI5Ni43OTk5OTU0MjIzNjMzfV0=" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M380.3417689005535,189.29999542236328L380.09176890055346,189.04999542236328Q379.8417689005534,188.79999542236328 379.8417689005534,189.1535488129566L379.8417689005534,338.3999938964844L379.8417689005534,415.99999237060547" id="mmd-3-L_N16_N18_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N16_N18_0" data-points="W3sieCI6MzgwLjM0MTc2ODkwMDU1MzUsInkiOjE4OS4yOTk5OTU0MjIzNjMyOH0seyJ4IjozNzkuODQxNzY4OTAwNTUzNCwieSI6MTg4Ljc5OTk5NTQyMjM2MzI4fSx7IngiOjM3OS44NDE3Njg5MDA1NTM0LCJ5IjozMzguMzk5OTkzODk2NDg0NH0seyJ4IjozNzkuODQxNzY4OTAwNTUzNCwieSI6NDE5Ljk5OTk5MjM3MDYwNTQ3fV0=" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M240.39021555582684,379.99999237060547L240.39021555582684,392.92892455874Q240.39021555582684,399.99999237060547 247.46128336769232,399.99999237060547L290.32256062644836,399.99999237060547Q297.39362843831384,399.99999237060547 297.39362843831384,407.07106018247094L297.39362843831384,415.99999237060547" id="mmd-3-L_N17_N18_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N17_N18_0" data-points="W3sieCI6MjQwLjM5MDIxNTU1NTgyNjg0LCJ5IjozNzkuOTk5OTkyMzcwNjA1NDd9LHsieCI6MjQwLjM5MDIxNTU1NTgyNjg0LCJ5IjozOTkuOTk5OTkyMzcwNjA1NDd9LHsieCI6Mjk3LjM5MzYyODQzODMxMzg0LCJ5IjozOTkuOTk5OTkyMzcwNjA1NDd9LHsieCI6Mjk3LjM5MzYyODQzODMxMzg0LCJ5Ijo0MTkuOTk5OTkyMzcwNjA1NDd9XQ==" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M338.6176986694336,485.59999084472656L338.6176986694336,521.5999908447266" id="mmd-3-L_N18_N19_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N18_N19_0" data-points="W3sieCI6MzM4LjYxNzY5ODY2OTQzMzYsInkiOjQ4NS41OTk5OTA4NDQ3MjY1Nn0seyJ4IjozMzguNjE3Njk4NjY5NDMzNiwieSI6NTI1LjU5OTk5MDg0NDcyNjZ9XQ==" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M338.6176986694336,608.7999877929688L338.6176986694336,644.7999877929688" id="mmd-3-L_N19_N20_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N19_N20_0" data-points="W3sieCI6MzM4LjYxNzY5ODY2OTQzMzYsInkiOjYwOC43OTk5ODc3OTI5Njg4fSx7IngiOjMzOC42MTc2OTg2Njk0MzM2LCJ5Ijo2NDguNzk5OTg3NzkyOTY4OH1d" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M306.10415649414006,702.8999862670898L305.85415649414034,702.6499862670898Q305.6041564941406,702.3999862670898 305.6041564941406,702.753539657683L305.6041564941406,715.3289184552243Q305.6041564941406,722.3999862670898 298.53308868227515,722.3999862670898L128.56325531186548,722.3999862670898Q121.4921875,722.3999862670898 121.4921875,729.4710540789554L121.4921875,806.3999862670898" id="mmd-3-L_N20_N21_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N20_N21_0" data-points="W3sieCI6MzA2LjEwNDE1NjQ5NDE0MDA2LCJ5Ijo3MDIuODk5OTg2MjY3MDg5OH0seyJ4IjozMDUuNjA0MTU2NDk0MTQwNiwieSI6NzAyLjM5OTk4NjI2NzA4OTh9LHsieCI6MzA1LjYwNDE1NjQ5NDE0MDYsInkiOjcyMi4zOTk5ODYyNjcwODk4fSx7IngiOjEyMS40OTIxODc1LCJ5Ijo3MjIuMzk5OTg2MjY3MDg5OH0seyJ4IjoxMjEuNDkyMTg3NSwieSI6ODEwLjM5OTk4NjI2NzA4OTh9XQ==" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M372.1312408447265,702.8999862670898L371.88124084472656,702.6499862670898Q371.63124084472656,702.3999862670898 371.63124084472656,702.7535396576831L371.63124084472656,806.3999862670898" id="mmd-3-L_N20_N22_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N20_N22_0" data-points="W3sieCI6MzcyLjEzMTI0MDg0NDcyNjUsInkiOjcwMi44OTk5ODYyNjcwODk4fSx7IngiOjM3MS42MzEyNDA4NDQ3MjY1NiwieSI6NzAyLjM5OTk4NjI2NzA4OTh9LHsieCI6MzcxLjYzMTI0MDg0NDcyNjU2LCJ5Ijo4MTAuMzk5OTg2MjY3MDg5OH1d" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M121.4921875,875.9999847412109L121.4921875,911.9999847412109" id="mmd-3-L_N21_R20_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N21_R20_0" data-points="W3sieCI6MTIxLjQ5MjE4NzUsInkiOjg3NS45OTk5ODQ3NDEyMTA5fSx7IngiOjEyMS40OTIxODc1LCJ5Ijo5MTUuOTk5OTg0NzQxMjEwOX1d" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(240.25740305582684, 242.79999542236328)"><g class="label" data-id="L_N16_N17_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(379.7697397867839, 242.79999542236328)"><g class="label" data-id="L_N16_N18_0" transform="translate(-0.13890838623046875, -9)"><g><rect class="background" style="" x="-43.2890625" y="-5" width="86.85594177246094" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오·사망</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(121.35218048095703, 756.3999862670898)"><g class="label" data-id="L_N20_N21_0" transform="translate(-0.13343048095703125, -9)"><g><rect class="background" style="" x="-16.7265625" y="-5" width="33.71998596191406" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">경보</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(371.4577941894531, 756.3999862670898)"><g class="label" data-id="L_N20_N22_0" transform="translate(-0.1390533447265625, -9)"><g><rect class="background" style="" x="-33.6875" y="-5" width="67.65310668945312" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">경보</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없음</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default" id="mmd-3-flowchart-N15-0" data-look="classic" transform="translate(345.1198933919271, 53.599998474121094)"><rect class="basic label-container" style="" x="-120.70155334472656" y="-41.599998474121094" width="241.40310668945312" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑮</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사건</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 72시간</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사망</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">계획</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 외</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 재수술·예상</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 밖</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ICU</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">48시간</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 보고</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-3-flowchart-N16-1" data-look="classic" transform="translate(345.1198933919271, 161.99999618530273)"><polygon points="13.399999618530273,0 194.93124961853027,0 208.33124923706055,-26.799999237060547 194.93124961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-104.16562461853027,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑯</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 환자가</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지금</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 위험한가?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">악화·재수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 필요</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-3-flowchart-N17-3" data-look="classic" transform="translate(240.39021555582684, 338.3999938964844)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-119.45155334472656" y="-41.599998474121094" width="238.90310668945312" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑰</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 진료</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 먼저:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> EGS</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 당직</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 교수</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">재수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 판단(B2·C7·C8)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">기록은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안정</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan></tspan></text></g></g></g><g class="node default" id="mmd-3-flowchart-N18-5" data-look="classic" transform="translate(338.6176986694336, 452.799991607666)"><rect class="basic label-container" style="" x="-123.67221069335938" y="-32.79999923706055" width="247.34442138671875" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑱</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 자료</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 확인:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 점수·시각·등급</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">빠진</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 값은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 7일</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 채움</tspan></tspan></text></g></g></g><g class="node default" id="mmd-3-flowchart-N19-9" data-look="classic" transform="translate(338.6176986694336, 567.1999893188477)"><rect class="basic label-container" style="" x="-91.98999786376953" y="-41.599998474121094" width="183.97999572753906" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑲</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 사례</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 검토(M&amp;M)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">체계</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 원인을</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 찾음</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">개인</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 책임</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 판정</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 함</tspan></tspan></text></g></g></g><g class="node default warn" id="mmd-3-flowchart-N20-11" data-look="classic" transform="translate(338.6176986694336, 675.5999870300293)"><polygon points="13.399999618530273,0 184.68124961853027,0 198.08124923706055,-26.799999237060547 184.68124961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-99.04062461853027,26.799999237060547)" style="fill:#fff1dc !important;stroke:#d9822b !important"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑳</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 분기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 검토:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 경보인가?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">O/E·공정</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지표</tspan></tspan></text></g></g></g><g class="node default" id="mmd-3-flowchart-N21-13" data-look="classic" transform="translate(121.4921875, 843.1999855041504)"><rect class="basic label-container" style="" x="-107.90625" y="-32.79999923706055" width="215.8125" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">㉑</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 개선</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 계획:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 개입</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 1–2개</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">책임자·기한·다시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 잴</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 날</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-3-flowchart-N22-15" data-look="classic" transform="translate(371.63124084472656, 843.1999855041504)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-102.23280334472656" y="-32.79999923706055" width="204.46560668945312" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">㉒</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 결과</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 공유·정기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 보고</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">다음</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 분기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 계속</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 측정</tspan></tspan></text></g></g></g><g class="node default loop" id="mmd-3-flowchart-R20-17" data-look="classic" transform="translate(121.4921875, 939.9999847412109)"><rect class="basic label-container" style="fill:#f4f4f4 !important;stroke:#888 !important;stroke-dasharray:4 3 !important" x="-109.4921875" y="-24" width="218.984375" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">↩</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑳</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다음</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 분기에</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 잼</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-3-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-3-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-3-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">⑮ 사건 기록: <span class="nb">72시간</span> 안 사망 계획 외 재수술·예상 밖 ICU <span class="nb">48시간</span> 안 보고</span><div class="seq">↓ <span class="st q"><b>⑯ 환자가 지금 위험한가? 악화·재수술 필요</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st"><span class="mk red">●</span>⑰ 진료 먼저: EGS 당직 교수 재수술 판단(B2·C7·C8) 기록은 안정 뒤</span><div class="seq">↓ <span class="st">⑱ 자료 확인: 점수·시각·등급 빠진 값은 <span class="nb">7일</span> 안 채움</span><div class="seq">↓ <span class="st">⑲ 사례 검토(M&amp;M) 체계 원인을 찾음 개인 책임 판정 안 함</span><div class="seq">↓ <span class="st q"><b>⑳ 분기 검토: 경보인가? O/E·공정 지표</b></span><ul><li><span class="el">경보</span>&nbsp;→ <span class="st">㉑ 개선 계획: 개입 1–2개 책임자·기한·다시 잴 날</span><div class="seq">↓ <span class="st">↩ ⑳ 다음 분기에 다시 잼</span></div></li><li><span class="el">경보 없음</span>&nbsp;→ <span class="st"><span class="mk grn">●</span>㉒ 결과 공유·정기 보고 다음 분기 계속 측정</span></li></ul></div></div></div></li><li><span class="el">아니오·사망</span>&nbsp;→ <span class="ref">⑱ 자료 확인: 점수·시각·등급 빠진 값은 <span class="nb">7일</span> 안 채움 <i>(위 단계)</i></span></li></ul></div></div></details>
+<p><strong><span class="mk wrn">▲</span> 놓치면 안 되는 것:</strong></p>
+<ul>
+<li><strong>등급 1 수술을 점수 계산·기록 때문에 늦추지 않는다.</strong> 시각만 남기고 위험 점수는 수술 끝에 계산한다(③).</li>
+<li><strong>수술하지 않은 환자를 등록부에서 빼면 사망률이 좋아 보인다.</strong> 병원 간 사망률 비교는 고위험 환자 수술을 피하게 만드는 유인이 될 수 있어, No-Lap을 같이 센다(⑩).</li>
+<li><strong>위험 점수는 판단을 돕는 값이다.</strong> 점수 하나로 수술 여부를 정하지 않는다. NELA 모델은 국내에서 보정되지 않았다(⑥, <strong>[대표 결정 #44]</strong>).</li>
+<li><strong>지표를 개인 평가·징계에 쓰지 않는다.</strong> 체계의 빈틈을 찾는 데만 쓴다(⑲, <strong>[대표 결정 Q20]</strong>).</li>
+<li><strong><span class="nb">72시간</span> 안 사망은 1건이라도 사례 검토한다</strong>(⑮).</li>
+</ul>
+<details class="allcards"><summary>차트 숫자 카드 전체 표 (펼치기)</summary>
+<table class="t">
+<thead>
+<tr>
+<th>상자</th>
+<th>기준·용량·시간</th>
+</tr>
+</thead>
+<tbody>
+<tr class="cardrow" data-syms="①"><td>①</td>
+<td>등록 대상: 18세 이상 응급 개복술(복강경 포함 응급 복부 대수술, NELA 정의 준용 <span class="hosp">원내 확인</span>). 충수·담낭 단독 절제와 외상 개복은 분모에서 뺀다(외상은 A8). 개복 적응이 있었지만 수술하지 않은 환자(No-Lap)는 따로 올린다. 병원이 맡는 EGS 범위(질환·중증도)는 원내에서 먼저 정한다 <sup class="ct"><a href="#ref-15" title="지침: Pule 2023 BJS">15</a></sup><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.15">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.4 p.68">1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="②"><td>②</td>
+<td>즉시 위험 = C2 등급 1(출혈성 쇼크, 출혈 지속, 괴사 장 + 불안정, 복부구획증후군, 교액 탈장 + 복막염·쇼크 등). 대기 중 쇼크가 생기면 등급을 올린다(C2) C2 카드 ②</td>
+</tr>
+<tr class="cardrow" data-syms="③"><td>③</td>
+<td>등급 1: 수술·소생(B3 패혈증, B5 대량 출혈)이 먼저다. 수술 결정 시각과 피부 절개 시각만 남기고, 수술 전 점수는 수술 끝에 소급해 계산하고 "수술 후 계산"이라고 표시한다 <span class="hosp">원내 확인</span> C2 / <sup class="ct"><a href="#ref-8" title="지침: Peden 2021 ERAS Part 1 PDF p.9–10">8</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑤"><td>⑤</td>
+<td>시계 시작: 원천 조절 대상은 <strong>진단 시각</strong>(C3 정의: 영상 판독 또는 담당의 판독 기록 시각, 영상 없이 수술을 정하면 임상 진단 기록 시각), 그 외는 수술 결정 시각(C2). 목표: 패혈성 쇼크 <span class="nb">6시간</span>, 그 외 <span class="nb">12시간</span>(C3 정본, <strong>[대표 결정 Q1]</strong> 잠정). 목표를 넘기면 지연 사유를 C2 목록(소생 중, 영상·검사 대기, 수술실 없음, 마취 인력 없음, 동의 지연, 환자·보호자 거부, 의학적 이유로 의도한 지연)에서 고른다. 결정→절개 시간은 보조 지표(목표값 없음) C3 카드 ① / C2 카드 ㉒㉓ / <sup class="ct"><a href="#ref-18" title="지침: Hobika 2026 JAMA Surg p.7">18</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑥"><td>⑥</td>
+<td><strong>NELA 개정 모델</strong>(2023): 수술 전 13개 변수(수술 적응, 나이, 혈압, 맥박, 호흡기 병력, 긴급도, 혈액 검사(알부민·백혈구 등), GCS, 예상 악성 종양, 예상 복막 오염, ASA 등), 검증 C 0.86. 알부민·GCS가 있어야 계산된다. 긴급도는 NELA 범주(즉시 &lt;<span class="nb">2시간</span>, 긴급 <span class="nb">2–6시간</span>, <span class="nb">6–18시간</span> 등)로 바꿔 넣는다(C2 등급 대응표 <span class="hosp">원내 확인</span>). 65세 이상은 CFS(C35). 모든 EGS 협진 기록에 AAST 해부 중증도 등급(I–V, D9) <sup class="ct"><a href="#ref-10" title="지침: Eugene 2023 Anaesthesia p.1, p.4–5">10</a></sup><sup class="ct"><a href="#ref-3" title="교과서: CCU22 2022 ch.62 p.356">3</a></sup><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.16">2</a></sup><sup class="ct"><a href="#ref-6" title="스탠포드: AAST Anatomic Grading Scale 2019">6</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑦"><td>⑦</td>
+<td>고위험 = 예측 <span class="nb">30일</span> 사망 <span class="nb">5%</span> 이상. <span class="nb">25%</span> 이상은 다학제 면담 문턱, <span class="nb">50%</span> 이상은 초고위험(따로 보고) <sup class="ct"><a href="#ref-3" title="교과서: CCU22 2022 ch.62 p.354">3</a></sup><sup class="ct"><a href="#ref-10" title="지침: Eugene 2023 p.7">10</a></sup><sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Anaesthesia p.1">13</a></sup> · C35</td>
+</tr>
+<tr class="cardrow" data-syms="⑨"><td>⑨</td>
+<td><span class="nb">5%</span> 이상에서 기록할 것: 교수(전문의) 집도·참여, 마취 전문의 참여, 수술 직후 ICU(고의존 병상) 입실 계획. <span class="nb">25%</span> 이상이면 수술 전 교수 주도 다학제 면담과 치료 목표 기록(<strong>[대표 결정 Q13]</strong> 잠정). 결정 내용은 C35·A5 <sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Anaesthesia p.2">13</a></sup><sup class="ct"><a href="#ref-10" title="지침: Eugene 2023 p.7">10</a></sup><sup class="ct"><a href="#ref-9" title="지침: Scott 2023 ERAS Part 2 PDF p.19">9</a></sup> · C35</td>
+</tr>
+<tr class="cardrow" data-syms="⑩"><td>⑩</td>
+<td>No-Lap 기록: 개복 적응 판단 시각, 하지 않은 이유(환자 거부, 치료 목표, 수술로 살릴 수 없다는 판단 등), 치료 목표 기록 여부, 원내 사망. 호주 감사에서 No-Lap <span class="nb">188명</span> 중 <span class="nb">64.9%</span>가 원내 사망했고 <span class="nb">84.0%</span>에 치료 목표 기록이 있었다 <sup class="ct"><a href="#ref-15" title="지침: Pule 2023 BJS p.3">15</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑪"><td>⑪</td>
+<td>수술 안전 점검표(마취 전 sign-in, 절개 전 time-out, 끝날 때 sign-out). 등급 1도 time-out은 한다. time-out에서 항생제 투여 시각(D3), 예상 출혈·혈액 준비를 확인한다. 피부 절개 시각을 기록한다 <sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.5 p.84">1</a></sup><sup class="ct"><a href="#ref-5" title="스탠포드: Pre-Operative Surgical Recommendations 2022">5</a></sup> · D3</td>
+</tr>
+<tr class="cardrow" data-syms="⑫"><td>⑫</td>
+<td>수술 끝에 위험 점수를 다시 계산·기록한다(ERAS High/Strong). 수술 후 병상(ICU, 고의존 병상, 병동)과 이유(위험 점수, 수술 소견, 생리 불안정)를 기록한다. 수술 중 수술할 수 없는 병변이 확인되면 그 사실도 적는다 <sup class="ct"><a href="#ref-8" title="지침: Peden 2021 ERAS Part 1 PDF p.5, p.10">8</a></sup><sup class="ct"><a href="#ref-9" title="지침: Scott 2023 ERAS Part 2 PDF p.19">9</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑬"><td>⑬</td>
+<td>사건 = 수술 뒤 <span class="nb">72시간</span> 안 사망, <span class="nb">30일</span> 안 계획 외 재수술, 예상 밖 ICU 입실·재입실. NELA에서 <span class="nb">72시간</span> 안 사망은 <span class="nb">4%</span>였고 이들의 NELA 예측 사망 중앙값은 <span class="nb">32.4%</span>(생존군 <span class="nb">3.8%</span>)였다 <sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Tech Coloproctol p.1">13</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑭"><td>⑭</td>
+<td><span class="nb">30일</span>·<span class="nb">90일</span> 사망, 주요 합병증, 계획 외 재수술, 재원 기간, 퇴원 장소(집·요양시설·전원), 재입원. No-Lap은 원내 사망·퇴원 장소까지 <sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.20–21">2</a></sup><sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Anaesthesia">13</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑮"><td>⑮</td>
+<td>사건은 담당 전공의 또는 EGS 1차 진료의가 <span class="nb">48시간</span> 안에 등록부에 표시하고 적정진료(QI)팀에 알린다 <span class="hosp">원내 확인</span>. <span class="nb">72시간</span> 안 사망은 1건이라도 사례 검토 원내 운영 초안 / <sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Tech Coloproctol">13</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑰"><td>⑰</td>
+<td>환자가 살아 있고 악화 중이면 기록보다 진료가 먼저다. 수술 후 급성 악화 B2, 수술 후 출혈 C7, 누출·농양 C8 B2 · C7 · C8</td>
+</tr>
+<tr class="cardrow" data-syms="⑱"><td>⑱</td>
+<td>누락 점검: 수술 전 점수, 수술 끝 점수, CFS(65세 이상), 시계 시작·절개 시각, 긴급도 등급, AAST 등급. 빠진 값은 <span class="nb">7일</span> 안에 소급 입력 <span class="hosp">원내 확인</span>. 입력 값은 범위·형식 검증을 둔다 <sup class="ct"><a href="#ref-4" title="교과서: OHCC3 2009 ch.1 p.55">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑲"><td>⑲</td>
+<td>사례 검토(M&amp;M): 결정 시점, 시간 지연과 사유, 고위험 대응(⑨) 여부, 치료 목표 대화, 수술 후 병상, 구조 실패 여부를 본다. 사람을 탓하지 않고 체계 원인(인력, 장비, 수술실, 연락 체계)을 찾는다 <sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.5 p.82">1</a></sup><sup class="ct"><a href="#ref-4" title="교과서: OHCC3 2009 ch.1 p.53">4</a></sup> · <strong>[대표 결정 Q20]</strong></td>
+</tr>
+<tr class="cardrow" data-syms="⑳"><td>⑳</td>
+<td>분기 경보(초안): <span class="nb">30일</span> 사망 O/E의 <span class="nb">95%</span> 신뢰구간 <strong>하한</strong>이 1을 넘음(관찰 사망이 예측보다 유의하게 많음), 또는 같은 공정 지표가 목표에 2분기 연속 못 미침. 건수가 적으면 1년 누적으로 본다. 경보 규칙·목표값 <span class="hosp">원내 확인</span> <code>[근거 약함]</code> 원내 운영 초안 · 8절</td>
+</tr>
+<tr class="cardrow" data-syms="㉑"><td>㉑</td>
+<td>개선 계획은 구체적 개입 1–2개로 좁히고 책임자, 기한, 다시 잴 시점을 정한다. 다시 재서 바뀌었는지 확인한다. 37개 요소 경로를 한꺼번에 도입한 대규모 RCT(EPOCH)는 <span class="nb">90일</span> 사망을 줄이지 못했다(<span class="nb">16%</span> vs <span class="nb">16%</span>) <sup class="ct"><a href="#ref-4" title="교과서: OHCC3 2009 ch.1 p.55">4</a></sup><sup class="ct"><a href="#ref-16" title="지침: Peden 2019 Lancet p.1, p.3">16</a></sup></td>
+</tr>
+</tbody>
+</table></details>
+<p><strong>부를 사람:</strong></p>
+<table class="t">
+<thead>
+<tr>
+<th>상황</th>
+<th>누구</th>
+<th>언제</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수술 전 점수·CFS·AAST 등급·시각 입력</td>
+<td>EGS 1차 진료의(점수 확인은 EGS 당직 교수) <span class="hosp">원내 확인</span></td>
+<td>수술 결정 때(등급 1은 수술 끝)</td>
+</tr>
+<tr>
+<td>예측 사망 <span class="nb">5%</span> 이상</td>
+<td>EGS 당직 교수 + 마취통증의학과 당직 전문의 + SICU 당직</td>
+<td>수술 결정 즉시(C35·C2)</td>
+</tr>
+<tr>
+<td>예측 사망 <span class="nb">25%</span> 이상, No-Lap 결정</td>
+<td>EGS 당직 교수 주도 다학제 면담(C35), 치료 목표 대화 A5</td>
+<td>수술 결정 전</td>
+</tr>
+<tr>
+<td>절개·수술 끝 시각, 점검표</td>
+<td>수술실 간호사, 마취통증의학과</td>
+<td>수술 중</td>
+</tr>
+<tr>
+<td><span class="nb">72시간</span> 안 사망, 계획 외 재수술, 예상 밖 ICU</td>
+<td>적정진료(QI)팀 + ACS 책임 교수</td>
+<td><span class="nb">48시간</span> 안 <span class="hosp">원내 확인</span></td>
+</tr>
+<tr>
+<td>환자가 살아 있고 악화 중</td>
+<td>EGS 당직 교수(B2)</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>분기 경보</td>
+<td>ACS 책임 교수 → QI위원회</td>
+<td>분기 검토 회의</td>
+</tr>
+<tr>
+<td>자료 누락·입력 오류</td>
+<td>QI 코디네이터 → EGS 담당 교수 <span class="hosp">원내 확인</span></td>
+<td>매주</td>
+</tr>
+<tr>
+<td>야간·휴일</td>
+<td>외과 당직 전문의(대체) <span class="hosp">원내 확인</span></td>
+<td>다음 근무일 소급 입력 허용</td>
+</tr>
+<tr>
+<td>미응답</td>
+<td>외과 과장 <span class="hosp">원내 확인</span></td>
+<td>응답 기준 시간 <span class="hosp">원내 확인</span></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Scope & Definitions"><span class="no">2</span>범위와 정의</h2>
+<ul>
+<li><strong>대상:</strong> 18세 이상 응급 개복술(복강경 포함)을 받았거나 받을 적응이 있었던 환자. 장소: 응급실, 병동, 수술실, SICU. 사용자: EGS 1차 진료의, EGS 당직 교수, 마취통증의학과, SICU, 수술실 간호사, 적정진료(QI)팀.</li>
+<li><strong>다루지 않는 것 → 갈 곳:</strong><ul>
+<li>노쇠 선별 도구, 위험별 수술·완화 결정, 노년내과 협진 → C35</li>
+<li>치료 목표 대화·연명의료 → A5</li>
+<li>긴급도 등급, 수술 준비, 지연 사유 목록 → C2</li>
+<li>원천 조절 시계의 정의와 시간 목표 → C3</li>
+<li>수술 후 섬망·체온·배액·창상 드레싱 같은 진료 묶음 → B17·C2·C11b</li>
+<li>AAST 질환별 중증도 등급표 → D9</li>
+</ul>
+</li>
+<li><strong>목적:</strong> 원내 응급 개복술의 지표 세트, 위험 보정 방법, 검토 절차를 정한다. 진료 체계를 고치는 데만 쓰고 개인 책임을 판정하지 않는다.</li>
+<li><strong>용어:</strong><ul>
+<li>No-Lap: 개복 적응이 있었지만 수술하지 않은 환자.</li>
+<li>예측 사망: NELA 모델이 계산한 <span class="nb">30일</span> 사망 확률. 고위험 <span class="nb">5%</span> 이상, 초고위험 <span class="nb">50%</span> 이상.</li>
+<li>O/E: 관찰 사망 수 ÷ 예측 사망 합. 1보다 크면 예측보다 많이 죽은 것이다.</li>
+<li>계획 외 재수술: 첫 수술 때 계획하지 않은, <span class="nb">30일</span> 안 다시 수술실로 간 것(계획된 개방복부 재수술은 뺀다).</li>
+<li>구조 실패(failure to rescue): 수술 뒤 주요 합병증이 생긴 환자 중 사망한 비율.</li>
+<li>시계: 원천 조절 대상은 진단 시각, 그 외는 수술 결정 시각에서 시작해 피부 절개(또는 경피 천자·담관 배액)에서 끝난다(C2·C3).</li>
+</ul>
+</li>
+<li><strong>EGS의 정의:</strong> 일반외과 범위의 질환으로 응급 외과 평가(수술 여부와 관계없이)가 필요한 입원·응급실 환자. 병원마다 맡을 수 있는 범위가 달라, 원내 범위와 전원 기준을 먼저 정한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.15–16">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: CCU22 2022 ch.62 p.354">3</a></sup><sup class="ct"><a href="#ref-10" title="지침: Eugene 2023 Anaesthesia">10</a></sup><sup class="ct"><a href="#ref-15" title="지침: Pule 2023 BJS">15</a></sup></span></li>
+</ul>
+<h2 class="sec" data-en="Key Recommendations"><span class="no">3</span>핵심 권고</h2>
+<aside class="note">
+<p>읽는 법: 굵은 글씨가 권고, 그 아래가 조건과 숫자, 마지막 줄이 근거다.</p>
+</aside>
+<h4>대상과 등록</h4>
+<div class="recb"><div class="rec"><span class="rn">1</span><p class="rh">성인 응급 개복술은 모두 등록부에 올리고, 수술하지 않은 환자(No-Lap)도 함께 올린다.</p></div><div class="recbody">
+<ul>
+<li>수술한 환자만 세면 수술 대상 선택이 결과를 가린다. 호주 감사의 <span class="nb">30일</span> 사망은 <span class="nb">5.6%</span>로 낮았는데, No-Lap <span class="nb">188명</span> 중 <span class="nb">64.9%</span>가 원내 사망했다(통계 검정 없는 기술 비교).</li>
+<li>병원 간 사망률 비교(벤치마킹)는 고위험 환자 수술을 피하는 유인을 만들 수 있다. 위험 보정이 없으면 병원 결과를 비교할 수 없다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-15" title="지침: Pule 2023 BJS p.2–3">15</a></sup><sup class="ct"><a href="#ref-11" title="지침: Eugene 2018 Br J Anaesth p.2">11</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">2</span><p class="rh">병원이 맡는 EGS 범위(질환·중증도)와 전원 기준을 먼저 정하고, 지표 대상도 거기에 맞춘다.</p></div><div class="recbody">
+<ul>
+<li>모든 병원이 모든 EGS 질환과 중증도를 감당할 자원을 갖추지는 않는다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.15">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.4 p.68–69">1</a></sup> → A1</span></li>
+</ul>
+</div></div><h4>위험 점수와 중증도</h4>
+<div class="recb"><div class="rec"><span class="rn">3</span><p class="rh">검증된 위험 점수를 수술 전과 수술 끝에 모두 계산하고 기록한다.</p></div><div class="recbody">
+<ul>
+<li>점수는 수술 후 병상 결정, 팀 안 논의, 환자·가족 설명에 쓴다.</li>
+<li>수술 전·끝에 점수를 계산하지 않은 환자는 수술 후 계획 ICU 입실 같은 보호 조치를 덜 받았다.</li>
+<li>점수는 판단을 돕는 값이고 임상 판단을 대신하지 않는다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-8" title="지침: Peden 2021 ERAS Part 1 High/Strong, PDF p.9–10">8</a></sup><sup class="ct"><a href="#ref-3" title="교과서: CCU22 2022 ch.62 p.357">3</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">4</span><p class="rh">응급 개복술의 개인 예측과 위험 보정에는 NELA 개정 모델(수술 전 13개 변수)을 쓴다.</p></div><div class="recbody">
+<ul>
+<li>검증 C 0.86이었고 <span class="nb">5%</span>(ICU 배정)·<span class="nb">25%</span>(다학제 면담) 문턱에서 성능이 만족스러웠다.</li>
+<li>2018년 원판(C 0.863)은 수술 중 정보가 들어 있어 병원 비교(벤치마킹)용이다.</li>
+<li>ASA-PS는 주관적이라 평가자마다 다르고, POSSUM·P-POSSUM은 수술 중 변수가 필요하며 일부 집단에서 위험을 높게 잡는다. ACS NSQIP 계산기는 응급수술에서 검증되지 않았다.</li>
+<li>국내에서 보정되지 않았고, 긴급도 변수는 영국 범주(즉시 &lt;<span class="nb">2시간</span>, 긴급 <span class="nb">2–6시간</span>, <span class="nb">6–18시간</span> 등)라 원내 등급을 바꿔 넣어야 한다 <span class="hosp">원내 확인</span>.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-10" title="지침: Eugene 2023 Anaesthesia p.1, p.7">10</a></sup><sup class="ct"><a href="#ref-11" title="지침: Eugene 2018 Br J Anaesth p.2">11</a></sup><sup class="ct"><a href="#ref-3" title="교과서: CCU22 2022 ch.62 p.354–356">3</a></sup> <strong>[대표 결정 #44]</strong></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">5</span><p class="rh">EGS 협진 기록마다 AAST 해부 중증도 등급(I–V)을 남긴다.</p></div><div class="recbody">
+<ul>
+<li>I 장기 안 국한·경미, II 장기 안 국한·심함, III 장기 밖 국소, IV 장기 밖 주변, V 장기 밖 광범위. 질환별 표는 D9.</li>
+<li>생리 점수(SOFA, APACHE, ASA-PS, POSSUM)와 함께 쓰면 위험 보정과 질환별 비교에 쓸 수 있다.</li>
+<li>임상 소견으로 매기고, 항목마다 다르면 가장 높은 등급을 쓴다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.16">2</a></sup><sup class="ct"><a href="#ref-6" title="스탠포드: AAST Anatomic Grading Scale 2019">6</a></sup><sup class="ct"><a href="#ref-7" title="스탠포드: EGS Handout 2020">7</a></sup> → D9</span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">6</span><p class="rh">65세 이상은 수술 전 CFS를 기록한다.</p></div><div class="recbody">
+<ul>
+<li>NELA 연계 자료에서 CFS 1–3 대비 <span class="nb">90일</span> 이후 사망 위험(HR)은 CFS 4 1.52, CFS 5 1.69로 계단처럼 올랐다.</li>
+<li>응급 상황에 맞춘 노쇠 점수는 아직 표준이 없다. 원내 도구와 문턱은 C35를 따른다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-12" title="지침: Price 2025 Anaesthesia p.2">12</a></sup><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.28 p.508">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.40 p.448–449">2</a></sup> → C35</span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">7</span><p class="rh">SICU에 입실한 응급 개복 환자는 중증도 점수(APACHE II 입실 <span class="nb">24시간</span>, SOFA 매일)를 남겨 ICU 결과 비교에 쓴다.</p></div><div class="recbody">
+<ul>
+<li>APACHE II·SAPS II는 입실 첫 <span class="nb">24시간</span> 값으로 만든 점수다. 경과를 보려면 매일 매기는 SOFA를 쓴다.</li>
+<li>평가자마다 해석이 다를 수 있어 입력 기준을 정한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-4" title="교과서: OHCC3 2009 ch.1 p.57, p.59, p.63">4</a></sup> <span class="hosp">원내 확인</span>(점수 종류·자동 계산)</span></li>
+</ul>
+</div></div><h4>시간 지표</h4>
+<div class="recb"><div class="rec"><span class="rn">8</span><p class="rh">원천 조절 시간은 C3 시계(진단 시각부터 패혈성 쇼크 <span class="nb">6시간</span>, 그 외 <span class="nb">12시간</span>)로 잰다.</p></div><div class="recbody">
+<ul>
+<li>결정→절개 시간은 보조 지표로 함께 기록하고 목표값은 두지 않는다.</li>
+<li>인증 연구에서 수술이 <span class="nb">24시간</span> 늦어질 때마다 사망 오즈가 <span class="nb">7.2%</span> 올랐다.</li>
+<li>목표를 넘긴 건은 지연 사유(C2 목록)를 고른다. 사유는 지표에만 쓴다.</li>
+<li class="ev"><b>근거</b><span>C3 카드 ① / C2 / <sup class="ct"><a href="#ref-18" title="지침: Hobika 2026 JAMA Surg p.7">18</a></sup> <strong>[대표 결정 Q1]</strong> 잠정</span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">9</span><p class="rh">패혈증이 의심되는 응급 개복 환자의 <span class="nb">1시간</span> 안 항생제 투여율을 잰다.</p></div><div class="recbody">
+<ul>
+<li>NELA <span class="nb">72시간</span> 안 사망 환자 중 패혈증으로 온 환자의 3분의 1도 안 되는 환자만 첫 <span class="nb">1시간</span> 안에 항생제를 받았다.</li>
+<li>시간 목표와 약은 B3·B28을 따른다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Tech Coloproctol p.7">13</a></sup> → B3·B28</span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">10</span><p class="rh">수술 안전 점검표(sign-in, time-out, sign-out)는 응급 수술에도 쓰고 완료율을 잰다.</p></div><div class="recbody">
+<ul>
+<li>WHO 점검표 국제 시범에서 합병증 <span class="nb">36%</span>, 사망 <span class="nb">47%</span>가 줄었지만, 의무화한 캐나다 온타리오 주에서는 사망·합병증이 줄지 않았다.</li>
+<li>효과는 순응도와 눈에 보이는 지도부의 지지에 달려 있다.</li>
+<li>생명이 걸린 응급(등급 1)은 병동 수술 전 점검표를 생략할 수 있지만 time-out은 한다 <span class="hosp">원내 확인</span>.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.5 p.84, p.86, p.88">1</a></sup><sup class="ct"><a href="#ref-5" title="스탠포드: Pre-Operative Surgical Recommendations 2022">5</a></sup></span></li>
+</ul>
+</div></div><h4>고위험 환자 공정 지표</h4>
+<div class="recb"><div class="rec"><span class="rn">11</span><p class="rh">예측 사망 <span class="nb">5%</span> 이상이면 교수 집도 참여, 마취 전문의 참여, 수술 직후 ICU(고의존 병상) 입실을 기록하고 달성률을 본다.</p></div><div class="recbody">
+<ul>
+<li>NELA는 예측 사망 <span class="nb">5%</span> 이상을 고위험으로 정의하고 이 세 가지를 위험 완화책으로 둔다.</li>
+<li>수술 후 ICU 배정은 객관적 위험 평가, 수술 위험, 혈역학을 기준으로 한 원내 프로토콜로 정한다. 계획 ICU 입실의 사망 감소 근거는 관찰 연구 수준이다.</li>
+<li>결정 자체는 C35·C2를 따른다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-3" title="교과서: CCU22 2022 ch.62 p.354">3</a></sup><sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Anaesthesia p.2">13</a></sup><sup class="ct"><a href="#ref-10" title="지침: Eugene 2023 p.7">10</a></sup><sup class="ct"><a href="#ref-9" title="지침: Scott 2023 ERAS Part 2 PDF p.19">9</a></sup> <strong>[대표 결정 Q13]</strong></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">12</span><p class="rh">예측 사망 <span class="nb">25%</span> 이상이거나 80세 이상이면 수술 전 치료 목표 기록률을 잰다(No-Lap 포함).</p></div><div class="recbody">
+<ul>
+<li>호주 감사에서 80세 이상 응급 개복 환자의 치료 목표 기록은 <span class="nb">65.0%</span>였다.</li>
+<li>치료 목표 대화는 고령 환자 입원 때부터 시작한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-15" title="지침: Pule 2023 BJS p.3">15</a></sup><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.40 p.452">2</a></sup> → C35·A5</span></li>
+</ul>
+</div></div><h4>결과 지표와 해석</h4>
+<div class="recb"><div class="rec"><span class="rn">13</span><p class="rh"><span class="nb">30일</span> 사망은 위험 보정(O/E)으로 보고, <span class="nb">72시간</span>·<span class="nb">90일</span> 사망, 계획 외 재수술, 퇴원 장소를 함께 본다.</p></div><div class="recbody">
+<ul>
+<li>NELA <span class="nb">72시간</span> 안 사망은 <span class="nb">4%</span>였다. 젖산 4–6(OR 5.27)·6 초과(OR 9.51), 장 허혈(OR 2.67)이 조기 사망과 관련됐다.</li>
+<li>미국 EGS 자료에서 계획 외 재수술은 <span class="nb">4.0%</span>, 수술 뒤 재입원은 <span class="nb">15.2%</span>였다.</li>
+<li>65세 이상 EGS 대수술 환자의 <span class="nb">78.6%</span>가 어느 정도 독립성을 잃었고, 80세 이상은 집 아닌 곳으로 퇴원할 오즈가 4.72배였다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Tech Coloproctol p.1, p.6">13</a></sup><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.20–21">2</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">14</span><p class="rh">구조 실패(주요 합병증 뒤 사망)를 따로 잰다.</p></div><div class="recbody">
+<ul>
+<li>고령 환자는 젊은 환자보다 구조 실패가 많고, 특히 첫 합병증이 감염·폐 합병증일 때 그렇다.</li>
+<li>노쇠한 환자는 합병증 뒤 사망이 더 많다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.40 p.452">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.28 p.509">1</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">15</span><p class="rh">예측 사망 <span class="nb">50%</span> 이상(초고위험)은 따로 보고한다.</p></div><div class="recbody">
+<ul>
+<li>NELA 초고위험군의 <span class="nb">30일</span> 사망 <span class="nb">58%</span>, <span class="nb">90일</span> 사망 <span class="nb">64%</span>(예측 위험 <span class="nb">10%</span> 구간별 <span class="nb">57–83%</span>)였고, 사망자의 <span class="nb">46%</span>가 수술 뒤 <span class="nb">24시간</span> 안에 죽었다.</li>
+<li>이 구간에서 NELA 모델의 AUROC는 0.74로 정밀도가 떨어진다.</li>
+<li>초고위험 기준(NELA <span class="nb">50%</span> vs NSQIP <span class="nb">75%</span>)은 C35와 같게 둔다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Anaesthesia p.4, p.7">13</a></sup> <strong>[대표 결정 #42]</strong></span></li>
+</ul>
+</div></div><h4>자료와 검토 체계</h4>
+<div class="recb"><div class="rec"><span class="rn">16</span><p class="rh">자료는 정해진 최소 항목만 모으고, 입력 검증과 전담 인력을 둔다.</p></div><div class="recbody">
+<ul>
+<li>항목이 너무 많으면 수집이 오래 못 간다. 입력 오류는 자료 전체의 가치를 떨어뜨린다.</li>
+<li>자료 수집은 중환자 진료를 아는 사람이 맡고, 저년차에게만 넘기지 않는다.</li>
+<li>병상 값(점수·등급)은 협진 기록 양식에 넣어 전자의무기록에서 자동으로 뽑는다 <span class="hosp">원내 확인</span>.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-4" title="교과서: OHCC3 2009 ch.1 p.55">4</a></sup><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.4 p.72">1</a></sup><sup class="ct"><a href="#ref-7" title="스탠포드: EGS Handout 2020">7</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">17</span><p class="rh">검토 회의는 정해진 일정으로 열고, 정한 개선은 다시 재서 바뀌었는지 확인한다.</p></div><div class="recbody">
+<ul>
+<li>회의는 의장과 목표를 두고, 논의 결과는 실행할 변화로 이어져야 한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-4" title="교과서: OHCC3 2009 ch.1 p.55">4</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">18</span><p class="rh">지표는 진료 체계 개선에만 쓰고 개인 책임 판정에 쓰지 않는다.</p></div><div class="recbody">
+<ul>
+<li>오류는 개인의 실수와 체계의 약점(인력 부족, 장비, 경험 부족)이 겹쳐 생긴다. 탓하지 않고 공개적으로 논의하는 문화가 결과를 좋게 한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.5 p.82">1</a></sup> <strong>[대표 결정 Q20]</strong></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">19</span><p class="rh">진료 경로·묶음을 도입하는 것만으로 사망이 준다고 기대하지 않는다.</p></div><div class="recbody">
+<ul>
+<li>EPOCH(93개 병원 stepped-wedge RCT, <span class="nb">15,873명</span>)는 37개 요소 경로를 도입했지만 <span class="nb">90일</span> 사망 <span class="nb">16%</span> vs <span class="nb">16%</span>(HR 1.11)였다. 병원마다 고른 요소와 변화 속도가 크게 달랐다.</li>
+<li>경로 연구 <span class="nb">30편</span> 중 <span class="nb">20편</span>이 구성 요소를 제대로 보고하지 않았다(TIDieR 미보고).</li>
+<li>적은 수의 구체적 개입과 QI 책임자의 보호 시간을 둔다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-16" title="지침: Peden 2019 Lancet p.1–2, p.6">16</a></sup><sup class="ct"><a href="#ref-17" title="지침: Harji 2025 WJES p.1">17</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">20</span><p class="rh">EGS 체계의 구조·공정 표준(전담 팀, 전담 수술실, 자료 등록, 정기 검토)을 갖춘다.</p></div><div class="recbody">
+<ul>
+<li>ACS EGS 인증(43개 표준) 병원 5곳은 차이의 차이 분석에서 재원 −<span class="nb">1.31일</span>, AKI −<span class="nb">1.23%</span>p, <span class="nb">30일</span> 사망 −<span class="nb">1.63%</span>p(위험 보정 후 −<span class="nb">1.68%</span>p)였고, 외과 입원 74.8→<span class="nb">85.7%</span>, 비수술 실패 25.5→<span class="nb">19.0%</span>, 수술까지 시간 −<span class="nb">10.7시간</span>이 함께 개선됐다(준실험).</li>
+<li>ACS 체계 도입 뒤 협진→수술 시간, 야간·주말 수술 비율, 재원, 비용이 개선됐다는 보고가 있다. 전담 수술실이 없으면 전담 팀의 이점이 사라진다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-18" title="지침: Hobika 2026 JAMA Surg p.1, p.6">18</a></sup><sup class="ct"><a href="#ref-19" title="지침: Coleman 2024 J Trauma Acute Care Surg">19</a></sup><sup class="ct"><a href="#ref-1" title="교과서: ACSH1 2017 ch.4 p.71–73, p.78">1</a></sup> → A1</span></li>
+</ul>
+</div></div><h2 class="sec" data-en="Assessment"><span class="no">4</span>평가: 무엇을 언제 기록하나</h2>
+<h3>4-1. 시점별 최소 기록</h3>
+<table class="t">
+<thead>
+<tr>
+<th>시점</th>
+<th>항목</th>
+<th>누가</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>협진·진단</td>
+<td>진단 시각, AAST 등급, 패혈증 여부, 첫 항생제 시각</td>
+<td>EGS 1차 진료의</td>
+</tr>
+<tr>
+<td>수술 결정</td>
+<td>결정 시각, 긴급도 등급(C2), NELA 예측 사망, CFS(65세 이상), 치료 목표 기록 여부</td>
+<td>EGS 1차 진료의, EGS 당직 교수</td>
+</tr>
+<tr>
+<td>수술 안 함</td>
+<td>No-Lap 사유, 치료 목표, 이후 원내 사망</td>
+<td>EGS 당직 교수</td>
+</tr>
+<tr>
+<td>수술장</td>
+<td>time-out, 피부 절개 시각, 교수·마취 전문의 참여</td>
+<td>수술실 간호사, 마취통증의학과</td>
+</tr>
+<tr>
+<td>수술 끝</td>
+<td>수술 끝 점수, 수술 후 병상과 이유, 수술 불가 병변 여부</td>
+<td>집도의</td>
+</tr>
+<tr>
+<td>수술 뒤</td>
+<td><span class="nb">72시간</span>·<span class="nb">30일</span>·<span class="nb">90일</span> 사망, 계획 외 재수술, 주요 합병증, ICU 재입실, 재원, 퇴원 장소</td>
+<td>QI 코디네이터 <span class="hosp">원내 확인</span></td>
+</tr>
+<tr>
+<td>- 등급 1은 수술 결정·절개 시각만 먼저 남기고 나머지는 수술 끝에 채운다.</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>4-2. 위험 도구 고르기</h3>
+<table class="t">
+<thead>
+<tr>
+<th>도구</th>
+<th>특징</th>
+<th>이 장에서</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NELA 개정 모델</td>
+<td>응급 개복술 전용, 수술 전 13개 변수, C 0.86</td>
+<td>개인 예측·위험 보정</td>
+</tr>
+<tr>
+<td>NELA 2018 원판</td>
+<td>수술 중 정보 포함, C 0.863</td>
+<td>병원 비교 참고</td>
+</tr>
+<tr>
+<td>ASA-PS</td>
+<td>간단하지만 주관적, 평가자 간 차이</td>
+<td>NELA 입력 변수로만</td>
+</tr>
+<tr>
+<td>POSSUM·P-POSSUM</td>
+<td>생리 12개 + 수술 6개 변수, 수술 중 정보 필요, 일부 과대 예측</td>
+<td>쓰지 않음</td>
+</tr>
+<tr>
+<td>SORT</td>
+<td>수술 전 6개 변수, 간단</td>
+<td>참고</td>
+</tr>
+<tr>
+<td>ACS NSQIP 계산기</td>
+<td>변수 많고 번거로움, 응급수술 미검증</td>
+<td>초고위험 비교(C35)에만</td>
+</tr>
+<tr>
+<td>AAST 해부 등급</td>
+<td>질환별 I–V</td>
+<td>모든 협진</td>
+</tr>
+<tr>
+<td>APACHE II·SOFA</td>
+<td>ICU 중증도, SOFA는 매일</td>
+<td>SICU 입실 환자</td>
+</tr>
+<tr>
+<td>- 근거: <sup class="ct"><a href="#ref-3" title="교과서: CCU22 2022 ch.62 p.354–356">3</a></sup><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.16, p.20">2</a></sup><sup class="ct"><a href="#ref-4" title="교과서: OHCC3 2009 ch.1 p.57–63">4</a></sup><sup class="ct"><a href="#ref-10" title="지침: Eugene 2023">10</a></sup><sup class="ct"><a href="#ref-11" title="지침: Eugene 2018">11</a></sup></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>4-3. 해석할 때 주의</h3>
+<ul>
+<li>예측 사망이 낮아도 노쇠·인지 저하는 점수에 다 들어가지 않는다(C35).</li>
+<li>사망만 보면 살아남은 환자의 기능 상실을 놓친다. 퇴원 장소와 재입원을 같이 본다.</li>
+<li>초고위험·No-Lap 환자를 수술하느냐 마느냐에 따라 <span class="nb">30일</span> 사망이 크게 달라진다. 두 군을 따로 보고 같이 해석한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: EGSPA 2019 ch.1 p.21">2</a></sup><sup class="ct"><a href="#ref-15" title="지침: Pule 2023">15</a></sup><sup class="ct"><a href="#ref-13" title="지침: Javanmard-Emamghissi 2023 Anaesthesia">13</a></sup></span></li>
+</ul>
+<h2 class="sec" data-en="Operations"><span class="no">5</span>운영: 지표 세트·위험 보정·검토</h2>
+<h3>5-1. 원내 응급 개복술 지표 세트</h3>
+<table class="t">
+<thead>
+<tr>
+<th>구분</th>
+<th>지표</th>
+<th>정의(분자 / 분모)</th>
+<th>주기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>공정</td>
+<td>수술 전 위험 점수 기록률</td>
+<td>수술 전 NELA 기록 / 응급 개복 전체</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>수술 끝 위험 점수 기록률</td>
+<td>수술 끝 점수 기록 / 응급 개복 전체</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>65세 이상 CFS 기록률</td>
+<td>CFS 기록 / 65세 이상 응급 개복</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>AAST 등급 기록률</td>
+<td>AAST 등급이 있는 협진 / EGS 협진</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>원천 조절 시간 달성률(주 지표)</td>
+<td>진단 시각부터 쇼크 <span class="nb">6시간</span>·그 외 <span class="nb">12시간</span> 안 원천 조절 / 해당 환자(C3 정의)</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>결정→절개 시간(보조)</td>
+<td>결정 시각→피부 절개 중앙값(목표값 없음)</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>패혈증 <span class="nb">1시간</span> 항생제율</td>
+<td><span class="nb">1시간</span> 안 항생제 / 패혈증 의심 응급 개복</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>time-out 완료율</td>
+<td>time-out 기록 / 응급 개복 전체</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>고위험 교수 참여율</td>
+<td>교수(전문의) 집도·참여 / 예측 사망 <span class="nb">5%</span> 이상</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>고위험 마취 전문의 참여율</td>
+<td>마취 전문의 참여 / 예측 사망 <span class="nb">5%</span> 이상</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>고위험 수술 후 ICU 입실률</td>
+<td>수술 직후 ICU·고의존 병상 / 예측 사망 <span class="nb">5%</span> 이상</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>공정</td>
+<td>치료 목표 기록률</td>
+<td>수술 전 치료 목표 기록 / 80세 이상 또는 예측 사망 <span class="nb">25%</span> 이상(No-Lap 포함)</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>결과</td>
+<td><span class="nb">30일</span> 사망 O/E</td>
+<td>관찰 사망 / NELA 예측 사망 합</td>
+<td>분기(1년 누적)</td>
+</tr>
+<tr>
+<td>결과</td>
+<td><span class="nb">72시간</span> 안 사망</td>
+<td><span class="nb">72시간</span> 안 사망 / 응급 개복</td>
+<td>분기</td>
+</tr>
+<tr>
+<td>결과</td>
+<td>구조 실패율</td>
+<td>주요 합병증 뒤 사망 / 주요 합병증 환자</td>
+<td>반기</td>
+</tr>
+<tr>
+<td>결과</td>
+<td><span class="nb">90일</span> 사망, 계획 외 재수술(<span class="nb">30일</span>), ICU 재입실, 재원, 집 아닌 곳 퇴원</td>
+<td>각 정의대로</td>
+<td>반기</td>
+</tr>
+<tr>
+<td>균형</td>
+<td>No-Lap 수와 원내 사망</td>
+<td>개복 적응 있으나 수술 안 함, 그 원내 사망</td>
+<td>반기</td>
+</tr>
+<tr>
+<td>균형</td>
+<td>초고위험 수와 결과</td>
+<td>예측 사망 <span class="nb">50%</span> 이상의 수, 30·<span class="nb">90일</span> 사망</td>
+<td>반기</td>
+</tr>
+<tr>
+<td>구조</td>
+<td>EGS 체계 표준</td>
+<td>전담 팀·전담 수술실·등록부·정기 검토 회의 개최</td>
+<td>연 1회</td>
+</tr>
+<tr>
+<td>- 목표값은 첫 1년 측정 뒤 정한다 <span class="hosp">원내 확인</span>.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>5-2. 위험 보정과 경보</h3>
+<ul>
+<li>O/E는 1년 누적으로 계산하고 분기마다 갱신한다. 건수가 적은 분기는 한 분기 값만으로 판단하지 않는다.</li>
+<li>경보(초안): O/E <span class="nb">95%</span> 신뢰구간 하한이 1을 넘거나, 같은 공정 지표가 2분기 연속 목표에 못 미치면 ACS 책임 교수가 QI위원회에 올린다 <span class="hosp">원내 확인</span> <code>[근거 약함]</code>.</li>
+<li>초고위험(<span class="nb">50%</span> 이상)과 No-Lap은 O/E와 따로 보고한다.</li>
+<li>NELA 모델은 국내 보정이 되지 않아 O/E는 원내 추세를 보는 데 쓰고, 다른 병원과의 절대 비교에는 쓰지 않는다(<strong>[대표 결정 #44]</strong>).</li>
+</ul>
+<h3>5-3. 사례 검토(M&amp;M)</h3>
+<ul>
+<li>대상: <span class="nb">72시간</span> 안 사망 전부, 계획 외 재수술, 예상 밖 ICU 입실·재입실, 구조 실패 사례.</li>
+<li>순서: 사건 표시(<span class="nb">48시간</span> 안 <span class="hosp">원내 확인</span>) → 자료 확인·누락 보완(<span class="nb">7일</span> 안 <span class="hosp">원내 확인</span>) → 검토 회의 → 체계 원인 → 개선 과제.</li>
+<li>볼 것: 진단에서 결정까지, 결정에서 절개까지, 지연 사유, 고위험 대응(교수·마취 전문의·ICU), 치료 목표 대화, 수술 후 병상, 합병증 인지와 대응.</li>
+<li>검토 결과를 개인 평가·징계에 쓰지 않는다(<strong>[대표 결정 Q20]</strong>).</li>
+</ul>
+<h3>5-4. 다른 장의 지표(정의는 각 장)</h3>
+<table class="t">
+<thead>
+<tr>
+<th>장</th>
+<th>지표</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C2</td>
+<td>긴급도 등급·시계 시작·절개 시각·지연 사유 기록</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>원천 조절 시간 달성률(시계 정본)</td>
+</tr>
+<tr>
+<td>C18</td>
+<td>쇼크 담관염 <span class="nb">6시간</span>·Grade II <span class="nb">24시간</span> 배액 준수율</td>
+</tr>
+<tr>
+<td>C32</td>
+<td>교액 의심→수술 시작 중앙값, 창 등급·mesh 기록률</td>
+</tr>
+<tr>
+<td>C33</td>
+<td><span class="nb">6시간</span> 안 변연절제율, <span class="nb">24시간</span> 안 재탐색률</td>
+</tr>
+<tr>
+<td>C35</td>
+<td>65세 이상 CFS 기록률, 예측 사망 <span class="nb">25%</span> 이상 면담·치료 목표 기록률</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>재수술 결정→수술 시작 시간</td>
+</tr>
+<tr>
+<td>B28</td>
+<td>패혈성 쇼크 <span class="nb">1시간</span> 안 항생제율</td>
+</tr>
+<tr>
+<td>- 다른 장 지표도 등록 대상(①), 시계(⑤), 검토 절차(5-3), 이용 범위(권고 18)는 이 장을 따른다.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Order Sets"><span class="no">6</span>처방 표 (초안 — 약제부·담당 교수 확인)</h2>
+<p>처방 없음(지표 장). 기록 항목은 4-1, 지표 정의는 5-1.</p>
+<h2 class="sec" data-en="Monitoring, Reassessment & Escalation"><span class="no">7</span>감시·재평가·연락 기준</h2>
+<table class="t wide">
+<thead>
+<tr>
+<th>항목</th>
+<th>빈도</th>
+<th>기준값</th>
+<th>할 일</th>
+<th>연락 대상</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>지표 자료 누락</td>
+<td>매주</td>
+<td>수술 전 점수·CFS(65세 이상)·시각·등급 중 하나라도 없음</td>
+<td><span class="nb">7일</span> 안 소급 입력 <span class="hosp">원내 확인</span></td>
+<td>QI 코디네이터 → EGS 담당 교수</td>
+</tr>
+<tr>
+<td><span class="nb">72시간</span> 안 사망</td>
+<td>발생 시</td>
+<td>1건</td>
+<td><span class="nb">48시간</span> 안 사건 표시, 사례 검토</td>
+<td>적정진료(QI)팀, ACS 책임 교수</td>
+</tr>
+<tr>
+<td>계획 외 재수술·예상 밖 ICU</td>
+<td>발생 시</td>
+<td>1건</td>
+<td>사건 표시, 사례 검토 대상 여부 판단</td>
+<td>적정진료(QI)팀, ACS 책임 교수</td>
+</tr>
+<tr>
+<td><span class="nb">30일</span> 사망 O/E</td>
+<td>분기(1년 누적)</td>
+<td><span class="nb">95%</span> 신뢰구간 하한 &gt;1 <span class="hosp">원내 확인</span></td>
+<td>사례 검토, 개선 계획</td>
+<td>ACS 책임 교수 → QI위원회</td>
+</tr>
+<tr>
+<td>공정 지표 달성률</td>
+<td>분기</td>
+<td>2분기 연속 목표 미달 <span class="hosp">원내 확인</span></td>
+<td>개선 과제 1–2개 지정</td>
+<td>ACS 책임 교수</td>
+</tr>
+<tr>
+<td>초고위험·No-Lap</td>
+<td>반기</td>
+<td>수와 사망 추세</td>
+<td>따로 보고</td>
+<td>ACS 책임 교수</td>
+</tr>
+<tr>
+<td>개선 과제</td>
+<td>정한 날</td>
+<td>다시 잰 값</td>
+<td>유지·수정·종료</td>
+<td>QI위원회</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Evidence Comparison"><span class="no">8</span>근거 비교: 교과서 vs 스탠포드 vs 최신 지침</h2>
+<table class="t wide">
+<thead>
+<tr>
+<th>항목</th>
+<th>교과서(판·쪽)</th>
+<th>스탠포드(문서·연도)</th>
+<th>최신 지침(연도)</th>
+<th>이 장의 선택</th>
+<th>표시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D8-1 원천 조절 시간 목표</td>
+<td>시간 숫자 없음. ACS 체계 도입 뒤 협진→수술 시간 단축(ACSH1 2017 ch.4 p.73)</td>
+<td>숫자 없음(Pre-Op 2022: 생명 위협 응급은 수술 전 요건 예외)</td>
+<td>ERAS 2021 Part 1: 쇼크 <span class="nb">3시간</span>·패혈증 <span class="nb">6시간</span>(High/Strong) / SIS 2024: 쇼크 <span class="nb">6시간</span>·그 외 <span class="nb">12시간</span>(C3)</td>
+<td>C3 정본 6·<span class="nb">12시간</span>, 진단 시각부터. ERAS 값은 비교로만</td>
+<td><strong>[대표 결정]</strong> Q1</td>
+</tr>
+<tr>
+<td>D8-2 위험 모델</td>
+<td>CCU22 2022 p.354–356: ASA 주관적, POSSUM 수술 중 변수, NSQIP 응급 미검증, 응급 개복은 NELA 계산기 · EGSPA 2019 p.20: NSQIP 계산기·ESS·POSSUM·노쇠 점수</td>
+<td>생리 위험 모델 없음, AAST 해부 등급만(2019)</td>
+<td>ERAS 2021: 검증 모델 수술 전·끝(High/Strong) · NELA 2023 개정 C 0.86</td>
+<td>NELA 2023 개정, 국내 미보정 상태로 사용</td>
+<td><strong>[대표 결정]</strong> #44</td>
+</tr>
+<tr>
+<td>D8-3 고위험 대응 문턱</td>
+<td>예측 사망 ≥<span class="nb">5%</span> = 고위험, 대응 내용 없음(CCU22 2022 p.354)</td>
+<td>없음</td>
+<td>NELA ≥<span class="nb">5%</span>: 교수·마취 전문의·ICU(Javanmard-Emamghissi 2023<sup class="ct"><a href="#ref-14">14</a></sup><sup class="ct"><a href="#ref-13">13</a></sup>) · <span class="nb">25%</span> 다학제(Eugene 2023<sup class="ct"><a href="#ref-10">10</a></sup>)</td>
+<td>≥<span class="nb">5%</span> 세 가지, ≥<span class="nb">25%</span> 다학제 면담</td>
+<td><strong>[대표 결정]</strong> Q13</td>
+</tr>
+<tr>
+<td>D8-4 초고위험 기준</td>
+<td>없음</td>
+<td>없음</td>
+<td>NELA ≥<span class="nb">50%</span>(Javanmard-Emamghissi 2023<sup class="ct"><a href="#ref-14">14</a></sup><sup class="ct"><a href="#ref-13">13</a></sup>) / NSQIP ≥<span class="nb">75%</span>(C35 인용)</td>
+<td>둘 다 따로 보고(C35와 같게)</td>
+<td><strong>[대표 결정]</strong> #42</td>
+</tr>
+<tr>
+<td>D8-5 지표 결과 이용</td>
+<td>OHCC3 2009 p.53: 저성과를 알아보고 조치하는 체계 필요 · ACSH1 2017 p.82: 탓하지 않는 공개 논의</td>
+<td>품질 부서 안에 환자안전·질 분석·성과 개선 조직을 따로 둠(Quality Dept Org Chart 2025)</td>
+<td>EPOCH 2019: QI 책임자 보호 시간</td>
+<td>체계 개선용만, 개인 평가 금지</td>
+<td><strong>[대표 결정]</strong> Q20</td>
+</tr>
+<tr>
+<td>긴급도 범주</td>
+<td>없음</td>
+<td>없음</td>
+<td>NELA 모델 변수: 즉시 &lt;<span class="nb">2시간</span>, 긴급 <span class="nb">2–6시간</span>, <span class="nb">6–18시간</span> 등(Eugene 2023<sup class="ct"><a href="#ref-10">10</a></sup> p.4)</td>
+<td>C2 4등급(즉시·6·12·<span class="nb">24시간</span>)을 NELA 범주로 바꿔 입력</td>
+<td><span class="hosp">원내 확인</span></td>
+</tr>
+<tr>
+<td>수술 안전 점검표</td>
+<td>WHO 3단계, 시범 합병증 <span class="nb">36%</span>·사망 <span class="nb">47%</span> 감소, 온타리오 의무화 효과 없음, 순응·지도부가 중요(ACSH1 2017 ch.5 p.84–88)</td>
+<td>생명 위협 응급은 병동 수술 전 점검표 예외(Pre-Op 2022)</td>
+<td>WHO 2009(교과서 인용)</td>
+<td>등급 1도 time-out은 함</td>
+<td><span class="hosp">원내 확인</span></td>
+</tr>
+<tr>
+<td>노쇠 도구</td>
+<td>응급용 점수 없음, VES-13이 가장 나음(ACSH1 2017 p.508) · EGSFI ≥0.325(EGSPA 2019 p.449)</td>
+<td>없음</td>
+<td>NELA 연계 CFS 4 HR 1.52(Price 2025<sup class="ct"><a href="#ref-12">12</a></sup>)</td>
+<td>CFS(C35)</td>
+<td>비교만</td>
+</tr>
+<tr>
+<td>결과 관찰 기간</td>
+<td><span class="nb">30일</span> 사망·재입원·계획 외 재수술 <span class="nb">4.0%</span>·독립성 상실(EGSPA 2019 p.20–21)</td>
+<td>없음</td>
+<td>NELA <span class="nb">30일</span> 위험 보정·<span class="nb">90일</span>, <span class="nb">72시간</span> 조기 사망(Javanmard-Emamghissi 2023<sup class="ct"><a href="#ref-14">14</a></sup><sup class="ct"><a href="#ref-13">13</a></sup>)</td>
+<td><span class="nb">30일</span> O/E 주 지표 + <span class="nb">72시간</span>·<span class="nb">90일</span>·퇴원 장소</td>
+<td>같은 방향</td>
+</tr>
+<tr>
+<td>구조 실패</td>
+<td>노인 QI의 가장 알맞은 목표(EGSPA 2019 p.452) · 고령 구조 실패 많음(ACSH1 2017 p.509)</td>
+<td>없음</td>
+<td>—</td>
+<td>지표로 넣음</td>
+<td>추가</td>
+</tr>
+<tr>
+<td>자료 수집</td>
+<td>최소 자료·입력 검증·저년차에게만 넘기지 않음(OHCC3 2009 p.55) · 전담 연구 인력(ACSH1 2017 p.72)</td>
+<td>협진 전공의가 AAST 등급을 협진 양식에 입력, 전자의무기록 자동 추출(EGS Handout 2020)</td>
+<td>NELA·ANZELA 등록부</td>
+<td>병상 값은 1차 진료의가 양식에, 검증·추적은 QI 코디네이터</td>
+<td><span class="hosp">원내 확인</span></td>
+</tr>
+<tr>
+<td>경로·묶음 효과</td>
+<td>점검표 효과가 일정하지 않음(ACSH1 2017 p.86)</td>
+<td>없음</td>
+<td>EPOCH 2019 효과 없음 · Harji 2025<sup class="ct"><a href="#ref-17">17</a></sup> 보고 부실</td>
+<td>적은 수의 구체적 개입 + 책임자</td>
+<td>같은 방향</td>
+</tr>
+<tr>
+<td>O/E 경보 규칙</td>
+<td>없음</td>
+<td>없음</td>
+<td>확인 필요</td>
+<td><span class="nb">95%</span> 신뢰구간 하한 &gt;1 또는 2분기 연속 공정 미달</td>
+<td><span class="hosp">원내 확인</span> <code>[근거 약함]</code></td>
+</tr>
+<tr>
+<td>No-Lap 포함</td>
+<td>무익한 수술 판단은 어렵고 근거가 없음(ACSH1 2017 p.510)</td>
+<td>없음</td>
+<td>Pule 2023<sup class="ct"><a href="#ref-15">15</a></sup> · Eugene 2018<sup class="ct"><a href="#ref-11">11</a></sup> p.2(벤치마킹이 고위험 회피 유인)</td>
+<td>등록</td>
+<td>추가</td>
+</tr>
+<tr>
+<td>SICU 중증도 점수</td>
+<td>APACHE II <span class="nb">24시간</span>, SAPS II, SOFA 매일(OHCC3 2009 p.57–64)</td>
+<td>없음</td>
+<td>—</td>
+<td>APACHE II + SOFA</td>
+<td><span class="hosp">원내 확인</span></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Institutional Verification"><span class="no">9</span><span class="hosp">원내 확인</span> 항목</h2>
+<table class="t">
+<thead>
+<tr>
+<th>확인 항목</th>
+<th>담당 부서</th>
+<th>배포 차단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>응급 개복 등록부(No-Lap 포함) 운영 주체·인력·입력 기한</td>
+<td>적정진료(QI)팀, 외과(ACS)</td>
+<td class="blk">차단</td>
+</tr>
+<tr>
+<td>지표 결과의 이용 범위(개인 평가 금지, 체계 개선용) 승인(Q20)</td>
+<td>QI위원회</td>
+<td class="blk">차단</td>
+</tr>
+<tr>
+<td>등록부 개인정보 처리 승인 절차, 연구 활용 시 IRB</td>
+<td>개인정보보호 담당, IRB</td>
+<td class="blk">차단</td>
+</tr>
+<tr>
+<td>NELA 계산기 전자의무기록 탑재(또는 외부 계산기 허용), 국내 보정 계획(#44)</td>
+<td>의료정보팀, 외과, 적정진료(QI)팀</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>C2 긴급도 등급 → NELA 긴급도 범주 대응표</td>
+<td>외과(ACS), 마취통증의학과</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>등록 대상 정의(NELA 정의 준용, 제외 수술)</td>
+<td>외과(ACS)</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>EGS 협진 기록 양식에 AAST 등급·점수 칸, 시각 자동 추출</td>
+<td>의료정보팀, 수술실</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>수술 후 ICU 배정 원내 프로토콜(예측 사망 <span class="nb">5%</span> 이상)</td>
+<td>SICU, 마취통증의학과</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>등급 1 수술의 time-out 최소 항목, 점검표 완료 기록</td>
+<td>수술실, 마취통증의학과</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>사건 표시 기한(<span class="nb">48시간</span>), 누락 소급 기한(<span class="nb">7일</span>)</td>
+<td>적정진료(QI)팀</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>O/E 경보 규칙, 공정 지표 목표값(첫 1년 측정 뒤)</td>
+<td>QI위원회, ACS 책임 교수</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>SICU 중증도 점수 종류와 자동 계산</td>
+<td>의료정보팀, SICU</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>M&amp;M 운영 규정, 검토 자료의 보호 범위(환자안전법)</td>
+<td>QI위원회, 법무</td>
+<td class="nblk">비차단</td>
+</tr>
+<tr>
+<td>야간·휴일 대체, 미응답 시 다음 연락과 시간</td>
+<td>외과(ACS)</td>
+<td class="nblk">비차단</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="References"><span class="no">10</span>참고문헌</h2>
+<h3>(가) 교과서 — 책, 판, 연도, 장, PDF 쪽</h3>
+<ul class="refl">
+<li id="ref-1"><b class="rn2">1</b>ACSH1: Acute Care Surgery Handbook vol.1, 1판, 2017. ch.4 Organization of an Acute Care Surgery Service and Patient Safety Management, PDF p.67–79. ch.5 Safety and the Use of Checklists in Acute Care Surgery, PDF p.80–91. ch.28 Geriatric Emergency Surgery, PDF p.505–512.<span class="used">본문에서 쓴 곳: ch.4 p.68–69, 71–73, 78 · ch.5 p.82, 84, 86, 88 · ch.28 p.508–509</span></li>
+<li id="ref-2"><b class="rn2">2</b>EGSPA: Emergency General Surgery: A Practical Approach, 1판, 2019. ch.1 Definition of EGS and Its Burden on the Society, PDF p.15–25. ch.40 Emergency General Surgery in the Elderly, PDF p.444–456.<span class="used">본문에서 쓴 곳: ch.1 p.15–16, 20–21 · ch.40 p.448–449, 452</span></li>
+<li id="ref-3"><b class="rn2">3</b>CCU22: Critical Care Update 2022, 4판, 2022. ch.62 Perioperative Risk Prediction, PDF p.354–358.<span class="used">본문에서 쓴 곳: ch.62 p.354–357</span></li>
+<li id="ref-4"><b class="rn2">4</b>OHCC3: Oxford Handbook of Critical Care, 3판, 2009. ch.1 Clinical governance, Audit, Critical care scoring systems, PDF p.53–66.<span class="used">본문에서 쓴 곳: ch.1 p.53, 55, 57–63</span></li>
+</ul>
+<h3>(나) 스탠포드 원내 문서 — 문서명, 검토일</h3>
+<ul class="refl">
+
+<li id="ref-5"><b class="rn2">5</b>Pre-Operative Surgical Recommendations (Stanford Health Care Tri-Valley, Patient Care #18), 개정 2022-10.</li>
+
+<li id="ref-6"><b class="rn2">6</b>Orientation – AAST Anatomic Grading Scale (Notion ACS manual), 검토 2019-01-03.</li>
+<li id="ref-7"><b class="rn2">7</b>Orientation – EGS Handout (Notion ACS manual), 검토·개정 2020-06-05.</li>
+</ul>
+<h3>(다) 학회 지침·논문 — 검증된 서지(PMID 유지)</h3>
+<ul class="refl">
+<li id="ref-8"><b class="rn2">8</b>Peden 외. Guidelines for Perioperative Care for Emergency Laparotomy Enhanced Recovery After Surgery (ERAS) Society Recommendations: Part 1-Preoperative: Diagnosis, Rapid Assessment and Optimization. World J Surg 2021;45:1272-1290. PMID 33677649.<span class="used">본문에서 쓴 곳: p.5, 9–10</span></li>
+<li id="ref-9"><b class="rn2">9</b>Scott 외. Consensus Guidelines for Perioperative Care for Emergency Laparotomy Enhanced Recovery After Surgery (ERAS®) Society Recommendations Part 2-Emergency Laparotomy: Intra- and Postoperative Care. World J Surg 2023;47:1850-1880. PMID 37277507.<span class="used">본문에서 쓴 곳: p.19</span></li>
+<li id="ref-10"><b class="rn2">10</b>Eugene 외. Development and validation of a prognostic model for death 30 days after adult emergency laparotomy. Anaesthesia 2023;78:1262-1271. PMID 37450350.<span class="used">본문에서 쓴 곳: p.1, 4–5, 7 · Anaesthesia</span></li>
+<li id="ref-11"><b class="rn2">11</b>Eugene 외. Development and internal validation of a novel risk adjustment model for adult patients undergoing emergency laparotomy surgery: the National Emergency Laparotomy Audit risk model. Br J Anaesth 2018;121:739-748. PMID 30236236.<span class="used">본문에서 쓴 곳: p.2</span></li>
+<li id="ref-12"><b class="rn2">12</b>Price 외. Estimating the effect of frailty on longer-term survival following emergency laparotomy: an observational study using National Emergency Laparotomy Audit data. Anaesthesia 2025;80:1083-1092. PMID 40432239.<span class="used">본문에서 쓴 곳: p.2</span></li>
+<li id="ref-13"><b class="rn2">13</b>Javanmard-Emamghissi 외. Quantitative futility in emergency laparotomy: an exploration of early-postoperative death in the National Emergency Laparotomy Audit. Tech Coloproctol 2023;27:729-738. PMID 36609892.<span class="used">본문에서 쓴 곳: p.1–2, 4, 6–7 · Anaesthesia · Tech Coloproctol</span></li>
+<li id="ref-14"><b class="rn2">14</b>Javanmard-Emamghissi 외. Beyond high-risk: analysis of the outcomes of extreme-risk patients in the National Emergency Laparotomy Audit. Anaesthesia 2023;78:1376-1385. PMID 37772642.</li>
+<li id="ref-15"><b class="rn2">15</b>Pule 외. Low mortality rate after emergency laparotomy in Australia is a reflection of its national surgical mortality audit influencing futile surgery. Br J Surg 2023;110:1367-1373. PMID 37409943.<span class="used">본문에서 쓴 곳: p.2–3 · BJS</span></li>
+<li id="ref-16"><b class="rn2">16</b>Peden 외. Effectiveness of a national quality improvement programme to improve survival after emergency abdominal surgery (EPOCH): a stepped-wedge cluster-randomised trial. Lancet 2019;393:2213-2221. PMID 31030986.<span class="used">본문에서 쓴 곳: p.1–3, 6</span></li>
+<li id="ref-17"><b class="rn2">17</b>Harji 외. Key interventions and outcomes in perioperative care pathways in emergency laparotomy: a systematic review. World J Emerg Surg 2025;20:20. PMID 40065381.<span class="used">본문에서 쓴 곳: p.1</span></li>
+<li id="ref-18"><b class="rn2">18</b>Hobika 외. Improving Quality Through the Emergency General Surgery Verification Program. JAMA Surg 2026. PMID 42981071.<span class="used">본문에서 쓴 곳: p.1, 6–7</span></li>
+<li id="ref-19"><b class="rn2">19</b>Coleman 외. Emergency general surgery verification: Quality improvement and the case for optimal resources and process standards. J Trauma Acute Care Surg 2024;96:e1-e4. PMID 37678150.
+- SIS 2024(원천 조절 6·<span class="nb">12시간</span>)는 C3 장의 서지를 따른다. WHO 수술 안전 점검표(2009)는 교과서(ACSH1 ch.5) 인용으로만 쓴다.<span class="used">본문에서 쓴 곳: J Trauma Acute Care Surg</span></li>
+</ul>
+<h3>(라) 국내 법령·고시·급여 기준</h3>
+<ul class="refl">
+<li class="plain">「환자안전법」: 환자안전사고 보고·검토 자료의 보호 범위 — 확인 필요.</li>
+<li class="plain">「개인정보 보호법」: 등록부 운영 시 가명처리 기준 — 확인 필요.</li>
+<li class="plain">의료기관 인증평가 수술·환자안전 관련 기준 — 확인 필요.</li>
+</ul><h3>(마) 더 읽을거리 — 본문 번호는 없지만 배경으로 참고한 자료</h3><ul class="refl further"><li class="nocite">Acute Care Surgery (ACS) Structure, 검토 2025-02-03.</li><li class="nocite">Quality Dept Org Chart Master, 2025-06(조직 구조만 참고, 이름은 옮기지 않음).</li></ul></main>
+<section class="app"><div class="app-h">장 정보</div><h2 data-en="Document Information">문서 정보</h2>
+<ul>
+<li>근거 기준일: 2026-12-21. 교과서 발췌: ACSH1 2017 ch.4–5·ch.28, EGSPA 2019 ch.1·ch.40, CCU22 2022 ch.62, OHCC3 2009 ch.1. 스탠포드: Acute Care Surgery (ACS) Structure(2025), Pre-Operative Surgical Recommendations(2022), Quality Dept Org Chart(2025), Notion ACS manual의 AAST Anatomic Grading Scale(2019)·EGS Handout(2020). 주요 지침·논문: ERAS 응급 개복술 Part 1(2021)·Part 2(2023), NELA 위험 모델 2018·개정 모델 2023, NELA 초고위험 2023·<span class="nb">72시간</span> 사망 2023, NELA 노쇠 장기 생존 2025, ANZELA-QI 2023, EPOCH 2019, 진료 경로 체계적 고찰 2025, ACS EGS 인증 2024·2026.</li>
+<li>다른 장의 "측정 지표"·"질 지표"는 이 장의 등록 대상·시계·검토 절차를 따른다(5-4).</li>
+</ul>
+<aside class="note">
+<p>초안 v0.4 · 근거 순위 교과서 → 스탠포드 → 지침 · 처방·용량은 초안(약제부·담당 교수 확인) · 개별 환자는 담당 의사 판단이 우선한다.</p>
+</aside>
+<h2 data-en="Revision History">개정 기록</h2>
+<ul>
+<li>2026-12-21 신규 집필 v0.4 초안(근거·프로토콜 연구원 역할, Claude): 원본 C13. 변경표 notes/원점검토/D8_변경표.md</li>
+<li>2026-12-22 인용 검증·검토(인용 검증·검토 연구원 역할, Claude): 차트 상자의 카드 번호 꼬리 삭제, 숫자 카드 근거 칸의 원본 장 표기를 "원내 운영 초안"으로, 벤치마킹 유인 문장을 원문(Eugene 2018<sup class="ct"><a href="#ref-11">11</a></sup> p.2)에 맞춤, Hobika 2026<sup class="ct"><a href="#ref-18">18</a></sup> 쪽 추가. Codex 교차 점검은 사용 한도로 실패. 변경표 notes/원점검토/D8_변경표.md, 검증기록 notes/원점검토/D8_검증기록.md</li>
+<li>2026-12-22 차트 규칙 v2로 차트 재구성(내용 변경 없음): 차트 3개 모두 상자 16개 이하·3줄·한 줄 30자 이하, 번호는 장 전체에서 이어짐, 점검 통과</li>
+</ul></section>
+<nav class="top bot"><a href="index.html#D">D. 부록 · 목차</a><span class="pn"><a href="D7.html">← D7</a><a href="D9.html">D9 →</a></span></nav>
+
+
+<div class="flowzoom" id="fz"><button class="x" onclick="document.getElementById('fz').classList.remove('on');document.body.style.overflow=''">닫기 ✕</button></div>
+<script>/* 폰: 흐름도는 화면 폭에 맞춰 한눈에, 누르면 전체 화면(두 손가락 확대) */
+(function(){var fz=document.getElementById('fz');
+document.querySelectorAll('.flow').forEach(function(f){f.addEventListener('click',function(e){
+ if(innerWidth>700)return;if(window.__cardNodeAt&&window.__cardNodeAt(e,f))return;var v=f.querySelector('svg');if(!v)return;var c=v.cloneNode(true);var b=v.viewBox&&v.viewBox.baseVal;
+ c.removeAttribute('style');c.style.width=(b?b.width*0.85:900)+'px';c.style.maxWidth='none';c.style.height='auto';
+ var old=fz.querySelector('svg');if(old)old.remove();fz.appendChild(c);fz.classList.add('on');document.body.style.overflow='hidden';
+ fz.scrollTop=0;fz.scrollLeft=0;var n=c.querySelector('g.node');if(n){var r=n.getBoundingClientRect(),cr=c.getBoundingClientRect();fz.scrollLeft=Math.max(0,r.left-cr.left+r.width/2-innerWidth/2);}});});})();
+</script><div id="chap-toc" hidden><div class="pt">A. 운영 체계</div><a href="A1.html"><b>A1</b> ACS 구조·역할·closed ICU·당직 범위</a><a href="A2.html"><b>A2</b> 회진·인계·회진 양식·ICU 기본 처방 세트</a><a href="A3.html"><b>A3</b> 연락 기준·연락 체계·조기 경고</a><a href="A4.html"><b>A4</b> 중환자실 입실·퇴실·병동 전동</a><a href="A5.html"><b>A5</b> 치료 목표 대화·연명의료·수술 전후 완화의료</a><a href="A6.html"><b>A6</b> 사망 확인·뇌사 판정·장기기증 연계</a><a href="A7.html"><b>A7</b> 억제대(신체보호대)·중환자실 밖 이동(검사·시술·수술실·실외 동행)</a><a href="A8.html"><b>A8</b> 외상 초기 대응·협진·전원</a><div class="pt">B. SCC 중환자</div><a href="B1.html"><b>B1</b> 심정지 · 수술 후 가역 원인(재개복·재개흉 판단) · ROSC 후 관리</a><a href="B2.html"><b>B2</b> 수술 후 급성 악화·쇼크 감별 (저혈량·심인성·폐쇄성·분포성)</a><a href="B3.html"><b>B3</b> 패혈증·패혈성 쇼크 첫 6시간 (선별 → 1시간 묶음 → 수액·승압제·스테로이드)</a><a href="B4.html"><b>B4</b> 아나필락시스</a><a href="B5.html"><b>B5</b> 대량 출혈·대량수혈 프로토콜(MTP)</a><a href="B5b.html"><b>B5b</b> 수혈 역치·혈액 보존·급성 수혈 반응(TRALI·TACO·용혈)</a><a href="B6.html"><b>B6</b> 응급 기도·어려운 기도·외과적 기도</a><a href="B6b.html"><b>B6b</b> 기관절개관 응급(막힘·빠짐·출혈)</a><a href="B7.html"><b>B7</b> 급성 호흡부전·산소치료·HFNC·NIV·첫 인공호흡기 설정</a><a href="B8.html"><b>B8</b> ARDS 관리</a><a href="B9.html"><b>B9</b> 인공호흡 중 급변: 갑작스러운 저산소·고기도압(DOPE)</a><a href="B10.html"><b>B10</b> 인공호흡기 이탈·SBT·발관·발관 실패</a><a href="B11.html"><b>B11</b> 기흉·혈흉·농흉, 흉관 관리</a><a href="B12.html"><b>B12</b> 급성 폐색전증</a><a href="B13.html"><b>B13</b> ECMO 의뢰·이송</a><a href="B14.html"><b>B14</b> 수술 후 부정맥(심방세동 중심)</a><a href="B15.html"><b>B15</b> 수술 후 심근손상(MINS)·급성관동맥증후군·심인성 쇼크 연결</a><a href="B15b.html"><b>B15b</b> 고혈압 응급</a><a href="B16.html"><b>B16</b> 급성 의식저하·수술 후 뇌졸중(혈전제거술 호출 기준)·경련 첫 대응</a><a href="B17.html"><b>B17</b> 진정·통증·섬망(PADIS)·조기 재활·알코올 금단</a><a href="B18.html"><b>B18</b> 중증 외상성 뇌손상·ICP</a><a href="B19.html"><b>B19</b> AKI·RRT</a><a href="B20.html"><b>B20</b> 위험한 전해질 이상(고칼륨·저나트륨·칼슘·마그네슘·인)</a><a href="B20b.html"><b>B20b</b> 산염기 장애</a><a href="B21.html"><b>B21</b> 혈당 관리(TPN 고혈당 포함)·DKA/HHS</a><a href="B22.html"><b>B22</b> 부신 위기·스테로이드 보충 (갑상선 응급은 호출 카드)</a><a href="B23.html"><b>B23</b> 영양(경장·정맥)</a><a href="B24.html"><b>B24</b> 간경변·간부전 환자의 SICU 관리와 응급수술</a><a href="B25.html"><b>B25</b> 정맥혈전색전증(VTE) 예방</a><a href="B26.html"><b>B26</b> 출혈·응급수술 시 항응고제·항혈소판제 역전</a><a href="B26b.html"><b>B26b</b> 계획 수술 전 항혈전제 중단·수술 후 재개</a><a href="B27.html"><b>B27</b> 혈소판감소(HIT 포함)·응고장애(DIC)</a><a href="B28.html"><b>B28</b> 경험적 항생제·항생제 관리</a><a href="B29.html"><b>B29</b> ICU 신규 발열: 감별·배양 기준·카테터 감염·침습성 칸디다·UTI/CAUTI</a><a href="B30.html"><b>B30</b> 병원획득 폐렴(HAP)·인공호흡기 관련 폐렴(VAP)</a><a href="B31.html"><b>B31</b> 균혈증·황색포도알균 균혈증(SAB)</a><a href="B32.html"><b>B32</b> C. difficile 감염: 내과 치료 → 전격성 → 수술 결정</a><a href="B33.html"><b>B33</b> 감염 예방·격리·다제내성균</a><a href="B34.html"><b>B34</b> 흉부 외상·다발 늑골골절</a><a href="B35.html"><b>B35</b> 고형장기 손상 비수술 관찰과 실패 전환</a><a href="B36.html"><b>B36</b> 척수 손상 초기 관리·협진</a><div class="pt">C. EGS 응급수술</div><a href="C1.html"><b>C1</b> 급성 복증 평가·영상·진단적 복강경</a><a href="C2.html"><b>C2</b> 응급수술 공통 경로 (결정 → 준비 → 수술실 → 수술 후 병상)</a><a href="C3.html"><b>C3</b> 복강내 감염: 원천 조절·경피 배액·항생제 기간</a><a href="C4.html"><b>C4</b> 복부구획증후군(ACS)·복강내고혈압(IAH)</a><a href="C5.html"><b>C5</b> 손상통제수술·개방복부 (비외상 응급외과)</a><a href="C6.html"><b>C6</b> 장피누공·장대기누공</a><a href="C7.html"><b>C7</b> 수술 후 출혈·재수술 판단(가성동맥류 포함)</a><a href="C8.html"><b>C8</b> 문합부 누출·수술 후 복강내 농양</a><a href="C9.html"><b>C9</b> 담즙 누출·담관 손상</a><a href="C10.html"><b>C10</b> 췌장루·췌장 수술 후 합병증</a><a href="C11.html"><b>C11</b> 복강경·내시경 시술 후 의인성 손상, 근막 열개</a><a href="C11b.html"><b>C11b</b> 수술 부위 감염(SSI) 진단과 처치</a><a href="C12.html"><b>C12</b> 식도 천공 (흉부외과와 경계 명시)</a><a href="C13.html"><b>C13</b> 감돈 식도열공탈장·위염전</a><a href="C14.html"><b>C14</b> 천공성 소화성궤양</a><a href="C15.html"><b>C15</b> 상부 위장관 출혈: 외과 구제</a><a href="C16.html"><b>C16</b> 하부·소장 위장관 출혈: 외과 구제</a><a href="C17.html"><b>C17</b> 급성 담낭염 (PTGBD·안전한 절제·ICG)</a><a href="C18.html"><b>C18</b> 급성 담관염·총담관결석(ERCP·PTBD)</a><a href="C19.html"><b>C19</b> 급성 췌장염 초기 관리</a><a href="C20.html"><b>C20</b> 괴사성 췌장염·중재 결정</a><a href="C21.html"><b>C21</b> 간농양 (화농성·아메바성, 포충낭 감별) [권장]</a><a href="C22.html"><b>C22</b> 유착성 소장폐색·소장 염전·장중첩증·담석 장폐색</a><a href="C23.html"><b>C23</b> 소장 천공 (이물 천공 포함)</a><a href="C24.html"><b>C24</b> 염증성 장질환 외과 응급</a><a href="C25.html"><b>C25</b> 급성 장간막 허혈 (동맥 색전·혈전, NOMI, 장간막정맥 혈전)</a><a href="C26.html"><b>C26</b> 급성 충수염</a><a href="C27.html"><b>C27</b> 급성 게실염</a><a href="C28.html"><b>C28</b> 기계적 대장 폐색·결장 염전</a><a href="C29.html"><b>C29</b> 급성 가성 대장폐색(Ogilvie 증후군, ACPO)</a><a href="C30.html"><b>C30</b> 허혈성 대장염</a><a href="C31.html"><b>C31</b> 항문직장 응급: 항문주위 농양·치핵 응급·항문 출혈·직장 이물</a><a href="C32.html"><b>C32</b> 감돈·교액 탈장 (+ 복직근초 혈종)</a><a href="C33.html"><b>C33</b> 괴사성 연조직 감염 (NSTI: 괴사성 근막염·근괴사·Fournier 괴저·가스 괴저)</a><a href="C34.html"><b>C34</b> 일반 피부·연조직 감염(봉와직염·단독·피부 농양·화농성 근염) + 유방 감염·유방 농양</a><a href="C35.html"><b>C35</b> 고령·노쇠 환자 응급수술 — 평가, 위험 설명, 수술·비수술·완화 결정, 수술 후 고령 관리</a><a href="C36.html"><b>C36</b> 혈액질환·면역저하·이식 환자 응급수술 (+ 호중구감소성 장염)</a><a href="C37.html"><b>C37</b> 비만대사수술 후 응급 합병증</a><a href="C38.html"><b>C38</b> 임신부의 비산과 응급수술</a><a href="C39.html"><b>C39</b> 복막투석 환자의 복막염 vs 장천공</a><div class="pt">D. 부록</div><a href="D1.html"><b>D1</b> 시술: 중심정맥·동맥관·흉관·복수천자·경피적 기관절개·POCUS·혈역학 감시</a><a href="D2.html"><b>D2</b> 항생제 용량표: 신기능·CRRT·비만·TDM·연장 주입</a><a href="D3.html"><b>D3</b> 수술 예방 항생제 표</a><a href="D4.html"><b>D4</b> ICU 매일 예방 묶음: SUP·VTE 점검·기구 제거·CAUTI·CLABSI 예방</a><a href="D5.html"><b>D5</b> 위험 약 안전: 말초 승압제 혈관외유출 · 국소마취제 독성(LAST) · 경막외 혈종</a><a href="D6.html"><b>D6</b> 퇴원 진통제 처방</a><a href="D7.html"><b>D7</b> 다수 사상자(MCI)·재난 대응</a><a href="D8.html"><b>D8</b> 응급 개복술 질 지표</a><a href="D9.html"><b>D9</b> AAST 중증도 등급표 (EGS 질환 · 외상 장기 손상)</a><a href="D10.html"><b>D10</b> 타과 질환 호출 카드 (갑상선 응급·경련 중첩증·rAAA·급성 사지허혈·사지 구획증후군 등)</a></div><style>
+/* PC 넓은 화면: 왼쪽에 목차를 고정, 오른쪽은 본문 */
+.side{display:none}
+@media screen and (min-width:1200px){
+  html.sd{background:#fff}
+  html.sd body{margin:0 0 0 calc((300px + max(0px, (100vw - 300px - 1000px) / 2)) / 1.32);width:min(calc(1000px / 1.32), calc((100vw - 300px) / 1.32));max-width:none;box-sizing:border-box;padding:6mm 10mm 18mm;box-shadow:none}
+  html.sd .side{display:block;position:fixed;top:0;left:0;bottom:0;width:300px;zoom:calc(1 / 1.32);overflow-y:auto;
+    background:#f7f9fa;border-right:1px solid #dde3e8;padding:18px 14px 30px 18px;box-sizing:border-box;
+    font:400 13.5px/1.45 "Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;color:#3d4650}
+  html.sd .side .sc{font:800 22px/1.1 "Noto Sans KR",sans-serif;color:var(--ac)}
+  html.sd .side .st{font-weight:700;color:#1d1d1f;margin:4px 0 12px;font-size:14px}
+  html.sd .side a{color:inherit;text-decoration:none;display:block;border-radius:5px;padding:3px 8px}
+  html.sd .side a:hover{background:#e9eef2}
+  html.sd .side ol{list-style:none;margin:0;padding:0}
+  html.sd .side li.h2>a{font-weight:700;color:#1d1d1f;margin-top:4px}
+  html.sd .side li.h2>a b{display:inline-block;min-width:1.6em;color:var(--ac)}
+  html.sd .side li.h3>a{padding-left:30px;font-size:12.5px;color:#5b6470}
+  html.sd .side a.on{background:#e1edf0;color:var(--ac)!important}
+  html.sd .side .nv{margin-top:16px;padding-top:10px;border-top:1px solid #dde3e8;display:flex;flex-wrap:wrap;gap:4px}
+  html.sd .side .nv a{font-weight:600;color:var(--ac)}
+  html.sd .side details{margin-top:10px;border-top:1px solid #dde3e8;padding-top:8px}
+  html.sd .side summary{cursor:pointer;font-weight:700;color:var(--ac);padding:3px 8px}
+  html.sd .side details a{font-size:12.5px;padding:2px 8px}
+  html.sd .side details a.cur{background:#e1edf0;font-weight:700}
+  html.sd .side details .pt{font-weight:700;color:#1d1d1f;margin:8px 8px 2px;font-size:12.5px}
+  html.sd nav.top{display:none}
+  html.sd .flow svg{width:auto!important;max-width:100%!important;height:auto!important;display:block;margin:0 auto}
+  html.sd h2,html.sd h3{scroll-margin-top:12px}
+}
+</style>
+<script>/* PC(폭 1200px 이상): 왼쪽 목차 */
+(function(){
+var b=document.body,H=document.documentElement;
+var hs=[].slice.call(document.querySelectorAll('main h2, main h3, section.app h2'));if(!hs.length)return;
+var code=(document.querySelector('.opener .num')||{}).textContent||'',title=(document.querySelector('.opener h1')||{}).textContent||'';
+var nav=document.querySelector('nav.top');
+var s='<div class="sc">'+code+'</div><div class="st">'+title+'</div><ol>';
+hs.forEach(function(h,i){if(!h.id)h.id='s'+i;var no=h.querySelector('.no'),t=h.textContent;
+ if(h.tagName=='H2'){var n=no?no.textContent:'';t=no?t.replace(n,''):t;s+='<li class="h2"><a href="#'+h.id+'"><b>'+n+'</b>'+t+'</a></li>'}
+ else s+='<li class="h3"><a href="#'+h.id+'">'+t+'</a></li>'});
+s+='</ol>';
+if(nav)s+='<div class="nv">'+nav.innerHTML.replace(/<span class="pn">|<\/span>/g,'')+'</div>';
+var all=document.getElementById('chap-toc');if(all){s+='<details><summary>다른 장 보기</summary>'+all.innerHTML.replace('href="'+code+'.html"','class="cur" href="'+code+'.html"')+'</details>';all.remove()}
+var d=document.createElement('aside');d.className='side';d.innerHTML=s;b.insertBefore(d,b.firstChild);H.classList.add('sd');
+var links={};d.querySelectorAll('ol a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+function spy(){var cur=null;for(var i=0;i<hs.length;i++){if(hs[i].getBoundingClientRect().top<120)cur=hs[i];else break}
+ d.querySelectorAll('a.on').forEach(function(a){a.classList.remove('on')});var a=cur&&links[cur.id];
+ if(a){a.classList.add('on');var r=a.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight-40)a.scrollIntoView({block:'center'})}}
+var tk;addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(function(){tk=0;spy()})},{passive:true});spy();
+})();
+</script>
+<div id="cdrawer"><div class="hd"><b id="cdt"></b><button id="cdp">◀ 이전</button><button id="cdn">다음 ▶</button><button class="x" id="cdx">닫기 ✕</button></div><div class="bd" id="cdb"></div></div>
+<script>
+(function(){
+var RE=/[\u2460-\u2473\u3251-\u325F\u32B1-\u32BF]/;
+var G={},C={};/* G[번호]=[행], C['차트:번호']=[행] */
+document.querySelectorAll('tr.cardrow').forEach(function(r){(r.dataset.syms||'').split(',').forEach(function(s){if(!s)return;
+  var k=r.dataset.chart?r.dataset.chart+':'+s:s,M=r.dataset.chart?C:G;(M[k]=M[k]||[]).push(r);});});
+var flows=[].slice.call(document.querySelectorAll('.flow'));
+var dr=document.getElementById('cdrawer'),bd=document.getElementById('cdb'),tt=document.getElementById('cdt');
+function fixZoom(){var z=parseFloat(getComputedStyle(document.body).zoom)||1;dr.style.zoom=(1/z);}
+function chartNo(svg){var real=svg&&svg.id?document.querySelector('.flow svg#'+svg.id):svg;var f=real&&real.closest('.flow');return f?flows.indexOf(f)+1:0;}
+function rowsFor(svg,s){var n=chartNo(svg);return C[n+':'+s]||G[s]||null;}
+function symOf(g){var l=g.querySelector('.nodeLabel, foreignObject, text');var s=(l?l.textContent:g.textContent).trim();
+  var m=s.match(RE);return (m&&s.indexOf(m[0])<3)?m[0]:null;}
+function nodesOf(svg){var out=[];svg.querySelectorAll('g.node').forEach(function(g){var s=symOf(g);if(s&&rowsFor(svg,s)&&out.indexOf(s)<0)out.push(s);});return out;}
+var cur=null,list=[],curSvg=null;
+function mark(svg,s){document.querySelectorAll('g.node.on').forEach(function(g){g.classList.remove('on');});if(!s)return;
+  var ids=svg&&svg.id;document.querySelectorAll('svg').forEach(function(v){if(v===svg||(ids&&v.id===ids))v.querySelectorAll('g.node').forEach(function(g){if(symOf(g)===s)g.classList.add('on');});});}
+function render(){bd.innerHTML='';var seen=[];list.forEach(function(s){rowsFor(curSvg,s).forEach(function(r){if(seen.indexOf(r)>=0)return;seen.push(r);
+  var d=document.createElement('div');d.className='cd'+(s===cur?' on':'');d.innerHTML='<span class="n">'+r.cells[0].innerHTML+'</span>'+r.cells[1].innerHTML;
+  d.onclick=function(){if(s!==cur)open(curSvg,s);};bd.appendChild(d);});});
+  var on=bd.querySelector('.cd.on');if(on)on.scrollIntoView({block:'nearest'});
+  var k=list.indexOf(cur);document.getElementById('cdp').disabled=k<=0;document.getElementById('cdn').disabled=k>=list.length-1;}
+function open(svg,s){fixZoom();curSvg=svg;list=nodesOf(svg);cur=s;tt.textContent='카드 '+s;dr.classList.add('on');document.documentElement.classList.add('cdopen');render();mark(svg,s);}
+function step(d){var k=list.indexOf(cur)+d;if(k>=0&&k<list.length)open(curSvg,list[k]);}
+function close(){dr.classList.remove('on');document.documentElement.classList.remove('cdopen');mark(null,null);}
+document.getElementById('cdp').onclick=function(){step(-1)};document.getElementById('cdn').onclick=function(){step(1)};document.getElementById('cdx').onclick=close;
+document.addEventListener('keydown',function(e){if(!dr.classList.contains('on'))return;if(e.key==='Escape')close();
+  if(e.key==='ArrowRight'||e.key==='ArrowDown'){step(1);e.preventDefault();}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){step(-1);e.preventDefault();}});
+function findNode(e,root){var g=e.target&&e.target.closest?e.target.closest('g.node'):null;if(g)return g;
+  var x=e.clientX,y=e.clientY,hit=null;root.querySelectorAll('g.node').forEach(function(n){var r=n.getBoundingClientRect();
+  if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)hit=n;});return hit;}
+/* 상자를 누르면 크게 보기는 열지 않는다. '→ 차트 N' 상자는 그 차트로 이동, 카드가 있으면 카드 */
+window.__cardNodeAt=function(e,root){return findNode(e,root);};
+function jumpOf(g){var s=(g.textContent||'').replace(/\s+/g,' ').trim();var m=s.match(/^[^가-힣A-Za-z0-9]{0,4}→\s*차트\s*(\d+)/);return m?+m[1]:0;}
+function goChart(n){var f=flows[n-1];if(!f)return;var fz=document.getElementById('fz');if(fz)fz.classList.remove('on');close();
+  var tg=f,p=f.previousElementSibling,k=0;while(p&&k<3){if((p.textContent||'').indexOf('차트 '+n)>=0){tg=p;break;}p=p.previousElementSibling;k++;}
+  var y=tg.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:'smooth'});}
+function hook(root){root.addEventListener('click',function(e){var g=findNode(e,root);if(!g)return;
+  e.stopPropagation();e.stopImmediatePropagation();e.preventDefault();
+  var j=jumpOf(g);if(j){goChart(j);return;}
+  var svg=g.ownerSVGElement||g.closest('svg'),s=symOf(g);if(s&&rowsFor(svg,s))open(svg,s);},true);}
+var any=false;
+flows.forEach(function(f){var sv=f.querySelector('svg');if(!sv)return;var n=0;sv.querySelectorAll('g.node').forEach(function(g){var s=symOf(g);if(s&&rowsFor(sv,s)){g.classList.add('hascard');n++;}});
+  [].forEach.call(sv.querySelectorAll('g.node'),function(g){if(jumpOf(g)){g.classList.add('hascard');g.style.cursor='pointer';}});
+  any=true;hook(f);if(!n)return;var h=document.createElement('div');h.className='cardhint';h.textContent=innerWidth>700?'상자를 누르면 그 상자의 카드가 열립니다':'상자 = 카드 · 빈 곳 = 크게 보기';f.parentNode.insertBefore(h,f);});
+var fz=document.getElementById('fz');if(fz&&any)hook(fz);
+addEventListener('beforeprint',function(){document.querySelectorAll('details.allcards').forEach(function(d){d.open=true;});});
+})();
+</script><div id="pwa-up" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:80;background:#0e5e6f;color:#fff;
+font:600 14px/1.4 sans-serif;padding:10px 16px;border-radius:22px;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer;zoom:1">새 판이 있습니다 · 눌러서 다시 열기</div>
+<script>
+(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:'&&location.hostname!=='127.0.0.1'&&location.hostname!=='localhost')return;
+var up=document.getElementById('pwa-up');
+navigator.serviceWorker.register('sw.js').then(function(reg){
+ function show(){var z=parseFloat(getComputedStyle(document.body).zoom)||1;up.style.zoom=1/z;up.style.display='block';}
+ if(reg.waiting&&navigator.serviceWorker.controller)show();
+ reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;w.addEventListener('statechange',function(){
+  if(w.state==='installed'&&navigator.serviceWorker.controller)show();});});
+ up.onclick=function(){if(reg.waiting)reg.waiting.postMessage('skip');else location.reload();};
+});
+var done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(done)return;done=true;location.reload();});
+})();
+</script></body></html>

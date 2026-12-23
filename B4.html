@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="ko" class=""><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B4 아나필락시스</title>
+<style>
+@font-face{font-family:"Noto Sans KR";src:url("file:///C:/Windows/Fonts/NotoSansKR-VF.ttf");font-weight:100 900}
+@font-face{font-family:"Noto Serif KR";src:url("file:///C:/Windows/Fonts/NotoSerifKR-VF.ttf");font-weight:200 900}
+:root{--ac:#1f4e79;--ink:#1d1d1f;--mut:#5b6470;--rule:#c9cfd6;--bg:#f5f7f9;
+  --red:#c0392b;--org:#d35400;--blu:#1f5fbf;--grn:#2e8b57;--wrn:#b7791f}
+@page{size:182mm 257mm;margin:20mm 16mm 22mm 21mm;
+  @bottom-right{content:counter(page);font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}}
+@page :left{margin:20mm 21mm 22mm 16mm;
+  @top-left{content:"B. SCC 중환자";font:500 7.5pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}
+  @bottom-left{content:counter(page);font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}
+  @bottom-right{content:none}}
+@page :right{@top-right{content:"B4  아나필락시스";font:500 7.5pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#5b6470}}
+@page :first{@top-right{content:none}@top-left{content:none}
+  @right-top{content:"B4";background:#1f4e79;color:#fff;font:800 10pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center;vertical-align:middle;width:11mm;height:24mm;margin:22mm 0 0 5mm;border-radius:2mm 0 0 2mm}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font:400 9.2pt/1.62 "Noto Sans KR",sans-serif;color:var(--ink);
+  font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:break-word;orphans:2;widows:2}
+/* 장 첫 쪽 */
+.opener{position:relative;padding:0 0 3mm;margin-bottom:3.5mm;border-bottom:2.2pt solid var(--ac)}
+.opener .part{font:600 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.08em;color:var(--ac)}
+.opener .num{font:800 28pt/1 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ac);margin:1.5mm 0 1mm}
+.opener h1{font:700 17pt/1.3 "Noto Serif KR",serif;margin:0;letter-spacing:-.01em}
+.tab{position:absolute;top:0;right:-16mm;width:9mm;height:26mm;background:var(--ac);color:#fff;
+  font:800 9pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;writing-mode:vertical-rl;text-align:center;line-height:9mm;border-radius:2mm 0 0 2mm}
+/* 절 제목 */
+h2{font:700 13pt/1.35 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:9mm 0 3mm;break-after:avoid;color:var(--ink)}
+h2.sec{display:flex;align-items:baseline;gap:2.5mm;border-bottom:.6pt solid var(--rule);padding-bottom:1.6mm}
+h2.sec .no{color:var(--ac);font-weight:800;font-size:15pt}
+h3{font:700 10.6pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:6mm 0 2mm;color:var(--ac);break-after:avoid}
+h4{font:700 9.4pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:4.5mm 0 1.5mm;color:var(--mut);letter-spacing:.04em;break-after:avoid}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2.4mm;padding-left:5mm}
+li{margin:.4mm 0}
+li::marker{color:var(--ac)}
+strong{font-weight:700}
+em{font-style:normal;color:#4a5568}
+.nb{white-space:nowrap}
+h2 + *,h3 + *,h4 + *{break-before:avoid}
+li:has(> ol),li:has(> ul){break-inside:avoid}
+h2 .hosp{border:0;background:none;font:inherit;color:var(--wrn);padding:0;vertical-align:baseline}
+/* 실행 카드 */
+.card{border:1pt solid var(--ac);border-radius:2.2mm;overflow:hidden;background:var(--bg);break-inside:avoid;margin:0 0 4mm}
+.card-h{display:flex;justify-content:space-between;background:var(--ac);color:#fff;padding:1.4mm 3.2mm;font:700 10pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.06em}
+.card-h .cc{font-weight:800;opacity:.85}
+.card table{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.42}
+.card td{padding:1.15mm 2.8mm;border-top:.5pt solid #dde3e8;vertical-align:top}
+.card tr:first-child td{border-top:0}
+.card td:first-child{width:29mm;font-weight:700;color:var(--ink)}
+.card td:first-child strong{font-weight:700}
+.card td:last-child{background:#fff}
+.card tr.r-red td{background:#fdf3f2}.card tr.r-red td:first-child{box-shadow:inset 2.4pt 0 0 var(--red)}
+.card tr.r-wrn td{background:#fef9ec}.card tr.r-wrn td:first-child{box-shadow:inset 2.4pt 0 0 var(--wrn)}
+.card tr.r-blu td{background:#f2f7fd}.card tr.r-blu td:first-child{box-shadow:inset 2.4pt 0 0 var(--blu)}
+.card tr.r-org td:first-child{box-shadow:inset 2.4pt 0 0 var(--org)}
+/* 역할 표 */
+.roles{break-inside:avoid;margin:0 0 5mm;font-size:8pt}
+.roles table.t{font-size:8pt;margin:0}.roles table.t td,.roles table.t th{padding:.9mm 2mm}
+.roles-h{font:700 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ac);letter-spacing:.08em;margin-bottom:1mm}
+.roles table{width:100%;border-collapse:collapse}
+.roles thead{display:none}
+.roles td{padding:1.1mm 2mm;border-bottom:.5pt solid var(--rule)}
+.roles td:first-child{width:46mm;color:var(--mut)}
+/* 기호 */
+.mk{font-size:.85em;margin-right:.6mm;position:relative;top:-.05em}
+.mk.red{color:var(--red)}.mk.org{color:var(--org)}.mk.blu{color:var(--blu)}.mk.grn{color:var(--grn)}.mk.wrn{color:var(--wrn)}
+.hosp{display:inline-block;font:600 7pt/1.5 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#8a5a00;border:.6pt solid #d9a640;background:#fff8e6;
+  border-radius:1mm;padding:0 1.2mm;white-space:nowrap;vertical-align:.08em}
+code{font:500 .92em "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#eef1f4;padding:0 .8mm;border-radius:.6mm}
+/* 권고 */
+.rec{display:flex;gap:2.4mm;align-items:flex-start;margin:4mm 0 1.2mm;break-after:avoid;break-inside:avoid}
+.rn{flex:0 0 5.6mm;height:5.6mm;border-radius:50%;background:var(--ac);color:#fff;font:800 7.6pt/5.6mm "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;text-align:center;margin-top:.3mm}
+.rh{font:700 9.6pt/1.5 "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;margin:0}
+.recbody{margin-left:8mm}
+.recbody > :first-child{break-before:avoid}
+li.ev{list-style:none;margin-left:-5mm;margin-top:1mm;font-size:8.2pt;color:#454f5b;line-height:1.5;display:grid;grid-template-columns:auto 1fr;column-gap:4pt}
+li.ev b{color:var(--ac);font-weight:700}
+/* 표 */
+table.t{width:100%;border-collapse:collapse;font-size:8.2pt;line-height:1.5;margin:1.5mm 0 4mm;
+  border-top:1.1pt solid var(--ink);border-bottom:1.1pt solid var(--ink)}
+table.t th{background:#eef2f5;text-align:left;font-weight:700;padding:1.4mm 2mm;border-bottom:.7pt solid var(--ink);vertical-align:bottom}
+table.t td{padding:1.3mm 2mm;border-bottom:.4pt solid #dfe4e8;vertical-align:top}
+table.t tr{break-inside:avoid}
+table.t.wide{font-size:7.6pt}
+table.t.wide td,table.t.wide th{padding:1.2mm 1.4mm}
+table.t thead{display:table-header-group}
+table.t.keep{break-inside:avoid}
+table.t.fixed{table-layout:fixed}
+td.blk{color:var(--red);font-weight:700}td.nblk{color:#64748b}
+/* 그림 */
+figure{margin:5mm auto 5mm;text-align:center;break-inside:avoid}
+figure img{width:50%;display:block;margin:0 auto 2mm}
+figcaption{font-size:7.9pt;color:var(--mut);text-align:left;width:64%;margin:0 auto}
+figcaption b{color:var(--ink)}
+.flow{break-inside:avoid;margin:3mm 0 4mm;text-align:center}
+.flow svg{max-width:100%!important;height:auto;max-height:200mm}
+pre.mermaid{font-size:0}
+/* 안내 */
+aside.note{border-left:1.6pt solid var(--ac);background:var(--bg);padding:2mm 3.5mm;margin:2mm 0 4mm;font-size:8.4pt;color:#33383f}
+aside.note p{margin:0}
+hr{display:none}
+/* 부록 정보 */
+.app{margin-top:10mm;border-top:2.2pt solid var(--ac);padding-top:2mm;font-size:7.6pt;line-height:1.5;color:#33383f}
+.app .app-h{font:700 8pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:.08em;color:var(--ac);margin-bottom:1mm}
+.app h2{font-size:9pt;margin:4mm 0 1.5mm;border:0;padding:0}
+.app table.t{font-size:7.4pt}
+.app ul{padding-left:4mm}
+.app,.app p,.app li,.app aside.note{font-size:7.6pt}
+/* 참고문헌 */
+h3 + ol{font-size:7.2pt;line-height:1.42;padding-left:5mm;column-count:2;column-gap:6mm}
+h3 ~ ul{font-size:7.6pt}
+h3 + ol li{margin:.6mm 0;break-inside:avoid}
+/* ---- 화면(PC·폰)용 ---- */
+nav.top{display:none}
+@media screen{
+  html{background:#e9edf1}
+  body{zoom:1.32;width:min(590px,calc(100vw / 1.32 - 2px));max-width:none;margin:0 auto;background:#fff;padding:6mm 9mm 18mm;box-shadow:0 0 0 1px #d7dde3}
+  nav.top{display:flex;justify-content:space-between;align-items:center;gap:3mm;position:sticky;top:0;z-index:5;
+    background:rgba(255,255,255,.96);border-bottom:.6pt solid var(--rule);margin:-6mm -9mm 4mm;padding:2mm 9mm;font:600 7.6pt "Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+  nav.top a{color:var(--ac);text-decoration:none}
+  nav.top .pn a{margin-left:3mm}
+  nav.bot{display:flex;margin:8mm 0 0;border-top:.6pt solid var(--rule);padding-top:3mm;position:static}
+  .flow{overflow-x:auto}
+  .flow svg{max-height:none}
+  .card{break-inside:auto}
+}
+@media screen and (max-width:700px){
+  body{zoom:1.12;width:calc(100vw / 1.12);max-width:none;margin:0;padding:4mm 4mm 14mm;box-shadow:none}
+  .opener h1{font-size:15pt}
+  nav.top{margin:-4mm -4mm 3mm;padding:2mm 4mm}
+  .card td{display:block;width:auto!important}
+  .card td:first-child{padding-bottom:0;background:transparent}
+  .card td:last-child{background:transparent;border-top:0}
+  .card tr{display:block;border-top:.5pt solid #dde3e8}
+  .card tr.r-red{background:#fdf3f2}.card tr.r-wrn{background:#fef9ec}.card tr.r-blu{background:#f2f7fd}
+  .card tr.r-red td,.card tr.r-wrn td,.card tr.r-blu td{background:transparent}
+  .card tr.r-red{box-shadow:inset 2.4pt 0 0 var(--red)}.card tr.r-wrn{box-shadow:inset 2.4pt 0 0 var(--wrn)}
+  .card tr.r-blu{box-shadow:inset 2.4pt 0 0 var(--blu)}.card tr.r-org{box-shadow:inset 2.4pt 0 0 var(--org)}
+  .card tr td:first-child{box-shadow:none!important}
+  table.t.wide,table.t.fixed{display:block;overflow-x:auto;table-layout:auto}
+  table.t.wide td,table.t.wide th{min-width:6.5em}
+  h3 + ol{column-count:1}
+  .recbody{margin-left:4mm}
+  figure img,figcaption{width:100%}
+}
+@media print{nav.top{display:none!important}}
+svg foreignObject{overflow:visible}
+html.rendering body{zoom:1!important}
+.evi{display:block;font-size:.86em;color:#454f5b;margin-top:.4mm}.evi b{color:var(--ac)}
+main ol > li{margin:1.6mm 0}
+details.steps{margin:-1mm 0 5mm;border:.6pt solid var(--rule);border-radius:1.6mm;padding:1.6mm 3mm;font-size:8.4pt;line-height:1.5;background:#fbfcfd}
+details.steps summary{cursor:pointer;font-weight:700;color:var(--ac)}
+details.steps ul{list-style:none;margin:.6mm 0 .6mm 2.2mm;padding-left:3mm;border-left:.8pt solid #d5dbe1}
+details.steps li{margin:1mm 0}
+details.steps .el{display:inline-block;font-size:.88em;font-weight:700;color:#334;background:#eef1f4;border-radius:1mm;padding:0 1.2mm}
+details.steps .el.dot{background:#fff3e6;color:#8a4b00}
+details.steps .q b{color:var(--ink)}
+details.steps .ref{color:var(--mut)}details.steps .ref i{font-style:normal;font-size:.85em}
+details.steps .root{margin:1.5mm 0}
+details.steps .seq{margin:.8mm 0}
+@media screen and (max-width:700px){details.steps ul{margin-left:.8mm;padding-left:2.2mm}}
+@media print{details.steps{display:none}}
+.flowzoom{position:fixed;inset:0;z-index:50;background:#fff;overflow:auto;display:none;zoom:1}
+.flowzoom.on{display:block}
+.flowzoom .x{position:fixed;top:10px;right:10px;z-index:51;font:700 15px sans-serif;background:#0e5e6f;color:#fff;border:0;border-radius:18px;padding:8px 14px}
+.flowzoom svg{display:block;margin:50px 10px 20px}
+@media screen and (max-width:700px){
+  .flow svg{width:100%!important;max-width:100%!important;height:auto}
+  .flow{cursor:zoom-in;position:relative}
+  .flow::after{content:"누르면 크게 보기";position:absolute;right:1mm;bottom:1mm;font-size:7pt;color:#fff;background:rgba(14,94,111,.85);padding:.4mm 1.6mm;border-radius:1mm}
+}
+</style>
+
+
+<style id="encss">
+h2[data-en]::after{content:attr(data-en);display:block;font:600 .46em/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:#8a96a3;margin-top:.25em}
+.h1en{font:500 .92rem/1.35 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.02em;color:#5b6470;margin:.3em 0 0}
+.part .pen{font-weight:600;letter-spacing:.08em;color:#8a96a3}
+@media print{h2[data-en]::after{color:#888}}
+</style>
+<style id="noxs">
+/* 폰에서 옆으로 밀리는 빈 공간 막기(대표 요청 2026-12-21) */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+.opener .part,.opener h1,.h1en{overflow-wrap:anywhere}
+.flow,table,pre{max-width:100%}
+</style>
+
+<style id="cardui">
+.flow g.node.hascard{cursor:pointer}
+.flow g.node.hascard:hover .label-container{filter:brightness(.93)}
+g.node.on .label-container{stroke:#d9480f!important;stroke-width:3.5px!important}
+.cardhint{font-size:.8em;color:#0e5e6f;margin:-1mm 0 1mm;text-align:right}
+details.allcards>summary{cursor:pointer;font-weight:700;color:#0e5e6f;margin:4mm 0 2mm}
+#cdrawer{position:fixed;z-index:60;background:#fff;box-shadow:0 0 24px rgba(0,0,0,.22);display:none;flex-direction:column;
+  font:400 15px/1.6 "Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;color:#1d1d1f}
+#cdrawer.on{display:flex}
+#cdrawer .hd{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #dde3e8;background:#f2f7f8}
+#cdrawer .hd b{font-size:17px;color:#0e5e6f;flex:1}
+#cdrawer .hd button{font:600 14px sans-serif;border:1px solid #b9c7cd;background:#fff;border-radius:16px;padding:4px 12px;cursor:pointer}
+#cdrawer .hd button.x{background:#0e5e6f;color:#fff;border-color:#0e5e6f}
+#cdrawer .bd{overflow-y:auto;padding:4px 16px 24px}
+#cdrawer .cd{border-left:4px solid transparent;padding:8px 10px;margin:6px 0;border-radius:4px;cursor:pointer}
+#cdrawer .cd .n{font-weight:800;color:#0e5e6f;font-size:18px;margin-right:6px}
+#cdrawer .cd.on{border-left-color:#d9480f;background:#fff4ec;cursor:default}
+#cdrawer .cd:not(.on){color:#7a8794;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#cdrawer .cd:not(.on):hover{color:#3d4650}
+@media screen and (min-width:901px){
+  #cdrawer{top:0;right:0;bottom:0;width:440px;border-left:1px solid #dde3e8}
+}
+@media screen and (min-width:1200px){
+  html.sd.cdopen body{margin-left:calc(300px / 1.32)!important;width:calc((100vw - 300px - 440px) / 1.32)!important}
+}
+@media screen and (max-width:900px){
+  #cdrawer{left:0;right:0;bottom:0;max-height:62vh;border-radius:14px 14px 0 0}
+  #cdrawer .cd:not(.on){display:none}
+  .flow::after{content:none!important;display:none!important}
+}
+@media print{#cdrawer,.cardhint{display:none!important}details.allcards>summary{display:none}}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e5e6f">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CMC SCC·EGS"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+</head><body data-ready="1"><div id="draftbar" style="background:#fff4d6;border-bottom:1px solid #e8c873;color:#6b4a00;font:600 13px/1.5 sans-serif;padding:6px 12px;text-align:center">초안 — 원내 검토 중인 문서입니다. 처방·용량은 실제 사용 전 약제부·담당 교수 확인이 필요합니다.</div>
+<nav class="top"><a href="index.html#B">B. SCC 중환자 · 목차</a><span class="pn"><a href="B3.html">← B3</a><a href="B5.html">B5 →</a></span></nav>
+<header class="opener">
+<div class="part">B. SCC 중환자 <span class="pen">· Surgical Critical Care</span> <span class="grp">› 소생·쇼크 <span class="pen">· Resuscitation & Shock</span></span></div><div class="num">B4</div><h1>아나필락시스</h1><div class="h1en">Anaphylaxis</div></header>
+<main><style>sup.ct{font-size:.68em;line-height:0;vertical-align:super;margin-left:1px}sup.ct a{color:#7a8794;text-decoration:none;font-weight:600}sup.ct+sup.ct::before{content:",";color:#7a8794}.src{font-size:.82em;color:#7a8794;list-style:none}ul.refl{list-style:none;padding:0}ul.refl li{padding:4px 0 4px 2.4em;text-indent:-2.4em;border-bottom:1px solid #eef1f4}ul.refl b.rn2{display:inline-block;min-width:2.1em;text-indent:0;color:#0e5e6f}ul.refl li.nocite{color:#5b6470;padding-left:0;text-indent:0}ul.refl li.plain{padding-left:0;text-indent:0}.used{display:block;text-indent:0;font-size:.82em;color:#7a8794}.nc{font-size:.78em;color:#b8c0c8}.refx{border:1px solid #d9a640;background:#fff8e6;padding:6px 10px;border-radius:6px;font-size:.88em}</style><h2 class="sec" data-en="Clinical Pathway"><span class="no">1</span>진료 길잡이</h2>
+<p><strong>적용:</strong> 외과계 성인(SICU·외과 병동·응급실 외과 협진·수술장·시술실)에서 약·수혈·조영제·라텍스 등에 노출된(또는 노출이 의심되는) 뒤 갑자기 기도·호흡·순환 문제가 생겨 아나필락시스가 의심될 때. 원인 약을 특정하지 못해도 들어온다 · 다루지 않는 것은 2절 참고</p>
+<p><strong>어느 차트 어느 단계든 맥박이 없어지면 바로 B1.</strong> ④와 ⑤는 차례가 아니라 첫 1분 안에 함께 한다.</p>
+<p><strong>차트 1. 첫 1분과 상황 고르기</strong></p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-1" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 836.515625px;" viewBox="4 4 836.515625 882.3999633789062" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-1{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-1 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-1 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-1 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-1 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-1 .edge-thickness-normal{stroke-width:1px;}#mmd-1 .edge-thickness-thick{stroke-width:3.5px;}#mmd-1 .edge-pattern-solid{stroke-dasharray:0;}#mmd-1 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-1 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-1 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-1 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-1 .marker.cross{stroke:#5b6470;}#mmd-1 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-1 p{margin:0;}#mmd-1 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-1 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-1 .cluster-label span{color:rgb(0, 0, 0);}#mmd-1 .cluster-label span p{background-color:transparent;}#mmd-1 .label text,#mmd-1 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-1 .node rect,#mmd-1 .node circle,#mmd-1 .node ellipse,#mmd-1 .node polygon,#mmd-1 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-1 .rough-node .label text,#mmd-1 .node .label text,#mmd-1 .image-shape .label,#mmd-1 .icon-shape .label{text-anchor:middle;}#mmd-1 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-1 .rough-node .label,#mmd-1 .node .label,#mmd-1 .image-shape .label,#mmd-1 .icon-shape .label{text-align:center;}#mmd-1 .node.clickable{cursor:pointer;}#mmd-1 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-1 .arrowheadPath{fill:#0b0b0b;}#mmd-1 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-1 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-1 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-1 .edgeLabel p{background-color:#ffffff;}#mmd-1 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-1 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-1 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-1 .cluster text{fill:rgb(0, 0, 0);}#mmd-1 .cluster span{color:rgb(0, 0, 0);}#mmd-1 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-1 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-1 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-1 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-1 rect.text{fill:none;stroke-width:0;}#mmd-1 .icon-shape,#mmd-1 .image-shape{background-color:#ffffff;text-align:center;}#mmd-1 .icon-shape p,#mmd-1 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-1 .icon-shape .label rect,#mmd-1 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-1 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-1 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-1 .node .neo-node{stroke:#94a3b8;}#mmd-1 [data-look="neo"].node rect,#mmd-1 [data-look="neo"].cluster rect,#mmd-1 [data-look="neo"].node polygon{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-1 [data-look="neo"].node path{stroke:url(#mmd-1-gradient);stroke-width:1px;}#mmd-1 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-1 [data-look="neo"].node circle{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-1 [data-look="neo"].icon-shape .icon{fill:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-1-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-1 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-1 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-1 .nav rect{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-1 .nav polygon{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-1 .nav ellipse{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-1 .nav circle{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-1 .nav path{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}</style><g><marker id="mmd-1_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-1_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-1_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-1_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-1_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M616.8367182413738,95.19999694824219L616.8367182413738,131.1999969482422" id="mmd-1-L_N1_N2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N1_N2_0" data-points="W3sieCI6NjE2LjgzNjcxODI0MTM3MzgsInkiOjk1LjE5OTk5Njk0ODI0MjE5fSx7IngiOjYxNi44MzY3MTgyNDEzNzM4LCJ5IjoxMzUuMTk5OTk2OTQ4MjQyMn1d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M578.1304677327478,189.29999542236322L577.8804677327475,189.04999542236325Q577.6304677327474,188.79999542236328 577.6304677327474,189.15354881295664L577.6304677327474,201.7289276104978Q577.6304677327474,208.79999542236328 570.559399920882,208.79999542236328L371.08592987241235,208.79999542236328Q364.0148620605469,208.79999542236328 364.0148620605469,215.87106323422876L364.0148620605469,292.7999954223633" id="mmd-1-L_N2_N3_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N2_N3_0" data-points="W3sieCI6NTc4LjEzMDQ2NzczMjc0NzgsInkiOjE4OS4yOTk5OTU0MjIzNjMyMn0seyJ4Ijo1NzcuNjMwNDY3NzMyNzQ3NCwieSI6MTg4Ljc5OTk5NTQyMjM2MzI4fSx7IngiOjU3Ny42MzA0Njc3MzI3NDc0LCJ5IjoyMDguNzk5OTk1NDIyMzYzMjh9LHsieCI6MzY0LjAxNDg2MjA2MDU0NjksInkiOjIwOC43OTk5OTU0MjIzNjMyOH0seyJ4IjozNjQuMDE0ODYyMDYwNTQ2OSwieSI6Mjk2Ljc5OTk5NTQyMjM2MzN9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M656.54296875,189.2999954223632L656.29296875,189.04999542236322Q656.04296875,188.79999542236328 656.04296875,189.15354881295653L656.04296875,292.7999954223633" id="mmd-1-L_N2_N4_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N2_N4_0" data-points="W3sieCI6NjU2LjU0Mjk2ODc1LCJ5IjoxODkuMjk5OTk1NDIyMzYzMn0seyJ4Ijo2NTYuMDQyOTY4NzUsInkiOjE4OC43OTk5OTU0MjIzNjMyOH0seyJ4Ijo2NTYuMDQyOTY4NzUsInkiOjI5Ni43OTk5OTU0MjIzNjMzfV0=" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M656.04296875,379.99999237060547L656.04296875,415.99999237060547" id="mmd-1-L_N4_N5_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N4_N5_0" data-points="W3sieCI6NjU2LjA0Mjk2ODc1LCJ5IjozNzkuOTk5OTkyMzcwNjA1NDd9LHsieCI6NjU2LjA0Mjk2ODc1LCJ5Ijo0MTkuOTk5OTkyMzcwNjA1NDd9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M656.04296875,503.19998931884766L656.04296875,539.1999893188477" id="mmd-1-L_N5_N6_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N5_N6_0" data-points="W3sieCI6NjU2LjA0Mjk2ODc1LCJ5Ijo1MDMuMTk5OTg5MzE4ODQ3NjZ9LHsieCI6NjU2LjA0Mjk2ODc1LCJ5Ijo1NDMuMTk5OTg5MzE4ODQ3N31d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M626.1796874999999,579.6999893188477L625.9296875,579.4499893188477Q625.6796875,579.1999893188477 625.6796875,579.5535427094409L625.6796875,592.1289215069821Q625.6796875,599.1999893188477 618.6086196881345,599.1999893188477L135.11794281186548,599.1999893188477Q128.046875,599.1999893188477 128.046875,606.2710571307132L128.046875,703.1999893188477" id="mmd-1-L_N6_S2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N6_S2_0" data-points="W3sieCI6NjI2LjE3OTY4NzQ5OTk5OTksInkiOjU3OS42OTk5ODkzMTg4NDc3fSx7IngiOjYyNS42Nzk2ODc1LCJ5Ijo1NzkuMTk5OTg5MzE4ODQ3N30seyJ4Ijo2MjUuNjc5Njg3NSwieSI6NTk5LjE5OTk4OTMxODg0Nzd9LHsieCI6MTI4LjA0Njg3NSwieSI6NTk5LjE5OTk4OTMxODg0Nzd9LHsieCI6MTI4LjA0Njg3NSwieSI6NzA3LjE5OTk4OTMxODg0Nzd9XQ==" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M656.54296875,579.6999893188477L656.29296875,579.4499893188477Q656.04296875,579.1999893188477 656.04296875,579.5535427094409L656.04296875,612.1289215069821Q656.04296875,619.1999893188477 648.9719009381345,619.1999893188477L399.2663803118655,619.1999893188477Q392.1953125,619.1999893188477 392.1953125,626.2710571307132L392.1953125,703.1999893188477" id="mmd-1-L_N6_S3_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N6_S3_0" data-points="W3sieCI6NjU2LjU0Mjk2ODc1LCJ5Ijo1NzkuNjk5OTg5MzE4ODQ3N30seyJ4Ijo2NTYuMDQyOTY4NzUsInkiOjU3OS4xOTk5ODkzMTg4NDc3fSx7IngiOjY1Ni4wNDI5Njg3NSwieSI6NjE5LjE5OTk4OTMxODg0Nzd9LHsieCI6MzkyLjE5NTMxMjUsInkiOjYxOS4xOTk5ODkzMTg4NDc3fSx7IngiOjM5Mi4xOTUzMTI1LCJ5Ijo3MDcuMTk5OTg5MzE4ODQ3N31d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M686.9062500000019,579.6999893188477L686.6562500000009,579.4499893188477Q686.40625,579.1999893188477 686.40625,579.5535427094416L686.40625,703.1999893188477" id="mmd-1-L_N6_N7_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N6_N7_0" data-points="W3sieCI6Njg2LjkwNjI1MDAwMDAwMTksInkiOjU3OS42OTk5ODkzMTg4NDc3fSx7IngiOjY4Ni40MDYyNSwieSI6NTc5LjE5OTk4OTMxODg0Nzd9LHsieCI6Njg2LjQwNjI1LCJ5Ijo3MDcuMTk5OTg5MzE4ODQ3N31d" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path><path d="M686.40625,790.3999862670898L686.40625,826.3999862670898" id="mmd-1-L_N7_S2b_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N7_S2b_0" data-points="W3sieCI6Njg2LjQwNjI1LCJ5Ijo3OTAuMzk5OTg2MjY3MDg5OH0seyJ4Ijo2ODYuNDA2MjUsInkiOjgzMC4zOTk5ODYyNjcwODk4fV0=" data-look="classic" marker-end="url(#mmd-1_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(363.8820495605469, 242.79999542236328)"><g class="label" data-id="L_N2_N3_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(655.7629547119141, 242.79999542236328)"><g class="label" data-id="L_N2_N4_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(127.8828125, 653.1999893188477)"><g class="label" data-id="L_N6_S2_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-56.3359375" y="-5" width="112.671875" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">병동·ICU·응급실</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(392.07593536376953, 653.1999893188477)"><g class="label" data-id="L_N6_S3_0" transform="translate(-0.13843536376953125, -9)"><g><rect class="background" style="" x="-64.7421875" y="-5" width="129.76124572753906" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">마취·수술·시술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(686.1324768066406, 653.1999893188477)"><g class="label" data-id="L_N6_N7_0" transform="translate(-0.132476806640625, -9)"><g><rect class="background" style="" x="-80.09375" y="-5" width="160.45245361328125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">두드러기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없는</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 혈관부종</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default" id="mmd-1-flowchart-N1-0" data-look="classic" transform="translate(616.8367182413738, 53.599998474121094)"><rect class="basic label-container" style="" x="-157.7578125" y="-41.599998474121094" width="315.515625" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">①</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 아나필락시스</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 의심</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">노출(의심)</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 급성</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기도·호흡·순환</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 문제</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">피부</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 증상·원인</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 몰라도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 의심</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N2-2" data-look="classic" transform="translate(616.8367182413738, 161.99999618530273)"><polygon points="13.399999618530273,0 221.83749961853027,0 235.23749923706055,-26.799999237060547 221.83749961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-117.61874961853027,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">②</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 맥박</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없음?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">(무호흡·맥박</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 있음은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 카드</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ②)</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-1-flowchart-N3-4" data-look="classic" transform="translate(364.0148620605469, 338.3999938964844)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-105.63905334472656" y="-41.599998474121094" width="211.27810668945312" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">③</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> CPR·ALS</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시작(B1)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">원인</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중단</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 코드</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 호출</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">소생</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ↩</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑤부터</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N4-6" data-look="classic" transform="translate(656.04296875, 338.3999938964844)"><rect class="basic label-container" style="" x="-146.38905334472656" y="-41.599998474121094" width="292.7781066894531" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">④</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑤와</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 동시에:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 원인</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중단·도움</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 호출</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">눕히고</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다리</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 올림</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 고유량</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 산소</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">SpO₂·심전도·혈압</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 감시</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-1-flowchart-N5-8" data-look="classic" transform="translate(656.04296875, 461.59999084472656)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-136.9453125" y="-41.599998474121094" width="273.890625" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> epinephrine</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 0.5</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mg</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 즉시</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">1</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mg/mL</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 0.5</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mL,</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 대퇴</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 앞바깥쪽</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">투여</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록(마취</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 카드</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑤)</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N6-10" data-look="classic" transform="translate(656.04296875, 561.1999893188477)"><polygon points="9,0 112.453125,0 121.453125,-18 112.453125,-36 9,-36 0,-18" class="label-container" transform="translate(-60.7265625,18)"></polygon><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑥</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 어떤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 상황?</tspan></tspan></text></g></g></g><g class="node default nav" id="mmd-1-flowchart-S2-12" data-look="classic" transform="translate(128.046875, 731.1999893188477)"><rect class="basic label-container" style="fill:#fff8dc !important;stroke:#b8860b !important" x="-116.046875" y="-24" width="232.09375" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 병동·ICU(⑧부터)</tspan></tspan></text></g></g></g><g class="node default nav" id="mmd-1-flowchart-S3-14" data-look="classic" transform="translate(392.1953125, 731.1999893188477)"><rect class="basic label-container" style="fill:#fff8dc !important;stroke:#b8860b !important" x="-108.1015625" y="-24" width="216.203125" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술장(⑱부터)</tspan></tspan></text></g></g></g><g class="node default" id="mmd-1-flowchart-N7-16" data-look="classic" transform="translate(686.40625, 748.7999877929688)"><rect class="basic label-container" style="" x="-146.109375" y="-41.599998474121094" width="292.21875" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑦</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ACE억제제·유전성</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 혈관부종</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 의심</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">epinephrine</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 효과</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 적을</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 있음</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">기도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 먼저</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑧</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 카드</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑦</tspan></tspan></text></g></g></g><g class="node default nav" id="mmd-1-flowchart-S2b-18" data-look="classic" transform="translate(686.40625, 854.3999862670898)"><rect class="basic label-container" style="fill:#fff8dc !important;stroke:#b8860b !important" x="-102.984375" y="-24" width="205.96875" height="48"></rect><g class="label" style="" transform="translate(0, -12)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">→</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 차트</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 판단(⑧)</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-1-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-1-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-1-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">① 아나필락시스 의심 노출(의심) 뒤 급성 기도·호흡·순환 문제 피부 증상·원인 몰라도 의심</span><div class="seq">↓ <span class="st q"><b>② 맥박 없음? (무호흡·맥박 있음은 카드 ②)</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st"><span class="mk red">●</span>③ CPR·ALS 시작(B1) 원인 약 중단 · 코드 호출 소생 뒤 ↩ ⑤부터</span></li><li><span class="el">아니오</span>&nbsp;→ <span class="st">④ ⑤와 동시에: 원인 중단·도움 호출 눕히고 다리 올림 · 고유량 산소 SpO₂·심전도·혈압 감시</span><div class="seq">↓ <span class="st"><span class="mk red">●</span>⑤ epinephrine <span class="nb">0.5 mg</span> IM 즉시 <span class="nb">1 mg</span>/mL <span class="nb">0.5 mL</span>, 대퇴 앞바깥쪽 투여 시각 기록(마취 중은 카드 ⑤)</span><div class="seq">↓ <span class="st q"><b>⑥ 어떤 상황?</b></span><ul><li><span class="el">병동·ICU·응급실</span>&nbsp;→ <span class="st">→ 차트 2 병동·ICU(⑧부터)</span></li><li><span class="el">마취·수술·시술 중</span>&nbsp;→ <span class="st">→ 차트 3 수술장(⑱부터)</span></li><li><span class="el">두드러기 없는 혈관부종</span>&nbsp;→ <span class="st">⑦ ACE억제제·유전성 혈관부종 의심 epinephrine 효과 적을 수 있음 기도 먼저 ⑧ · 약은 카드 ⑦</span><div class="seq">↓ <span class="st">→ 차트 2 기도 판단(⑧)</span></div></li></ul></div></div></li></ul></div></div></details>
+<p><strong>차트 2. 병동·ICU·응급실 (⑤ 뒤)</strong></p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-2" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 455.6595764160156px;" viewBox="4 4 455.6595764160156 1516.7999267578125" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-2{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-2 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-2 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-2 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-2 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-2 .edge-thickness-normal{stroke-width:1px;}#mmd-2 .edge-thickness-thick{stroke-width:3.5px;}#mmd-2 .edge-pattern-solid{stroke-dasharray:0;}#mmd-2 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-2 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-2 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-2 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-2 .marker.cross{stroke:#5b6470;}#mmd-2 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-2 p{margin:0;}#mmd-2 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-2 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-2 .cluster-label span{color:rgb(0, 0, 0);}#mmd-2 .cluster-label span p{background-color:transparent;}#mmd-2 .label text,#mmd-2 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-2 .node rect,#mmd-2 .node circle,#mmd-2 .node ellipse,#mmd-2 .node polygon,#mmd-2 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-2 .rough-node .label text,#mmd-2 .node .label text,#mmd-2 .image-shape .label,#mmd-2 .icon-shape .label{text-anchor:middle;}#mmd-2 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-2 .rough-node .label,#mmd-2 .node .label,#mmd-2 .image-shape .label,#mmd-2 .icon-shape .label{text-align:center;}#mmd-2 .node.clickable{cursor:pointer;}#mmd-2 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-2 .arrowheadPath{fill:#0b0b0b;}#mmd-2 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-2 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-2 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-2 .edgeLabel p{background-color:#ffffff;}#mmd-2 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-2 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-2 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-2 .cluster text{fill:rgb(0, 0, 0);}#mmd-2 .cluster span{color:rgb(0, 0, 0);}#mmd-2 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-2 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-2 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-2 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-2 rect.text{fill:none;stroke-width:0;}#mmd-2 .icon-shape,#mmd-2 .image-shape{background-color:#ffffff;text-align:center;}#mmd-2 .icon-shape p,#mmd-2 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-2 .icon-shape .label rect,#mmd-2 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-2 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-2 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-2 .node .neo-node{stroke:#94a3b8;}#mmd-2 [data-look="neo"].node rect,#mmd-2 [data-look="neo"].cluster rect,#mmd-2 [data-look="neo"].node polygon{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-2 [data-look="neo"].node path{stroke:url(#mmd-2-gradient);stroke-width:1px;}#mmd-2 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-2 [data-look="neo"].node circle{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-2 [data-look="neo"].icon-shape .icon{fill:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-2-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-2 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-2 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-2 .ok rect{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok polygon{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok ellipse{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok circle{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .ok path{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-2 .nav rect{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-2 .nav polygon{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-2 .nav ellipse{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-2 .nav circle{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-2 .nav path{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}</style><g><marker id="mmd-2_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-2_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-2_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-2_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-2_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M254.16927337646484,95.19999694824219L254.16927337646484,131.1999969482422" id="mmd-2-L_E2_N8_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_E2_N8_0" data-points="W3sieCI6MjU0LjE2OTI3MzM3NjQ2NDg0LCJ5Ijo5NS4xOTk5OTY5NDgyNDIxOX0seyJ4IjoyNTQuMTY5MjczMzc2NDY0ODQsInkiOjEzNS4xOTk5OTY5NDgyNDIyfV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M215.93229675292955,189.29999542236328L215.68229675292963,189.04999542236328Q215.4322967529297,188.79999542236328 215.4322967529297,189.1535488129565L215.4322967529297,201.7289276104978Q215.4322967529297,208.79999542236328 208.3612289410642,208.79999542236328L149.52419281186548,208.79999542236328Q142.453125,208.79999542236328 142.453125,215.87106323422876L142.453125,292.7999954223633" id="mmd-2-L_N8_N9_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N8_N9_0" data-points="W3sieCI6MjE1LjkzMjI5Njc1MjkyOTU1LCJ5IjoxODkuMjk5OTk1NDIyMzYzMjh9LHsieCI6MjE1LjQzMjI5Njc1MjkyOTcsInkiOjE4OC43OTk5OTU0MjIzNjMyOH0seyJ4IjoyMTUuNDMyMjk2NzUyOTI5NywieSI6MjA4Ljc5OTk5NTQyMjM2MzI4fSx7IngiOjE0Mi40NTMxMjUsInkiOjIwOC43OTk5OTU0MjIzNjMyOH0seyJ4IjoxNDIuNDUzMTI1LCJ5IjoyOTYuNzk5OTk1NDIyMzYzM31d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M293.4062499999999,189.29999542236328L293.15624999999994,189.04999542236328Q292.90625,188.79999542236328 292.90625,189.1535488129565L292.90625,338.3999938964844L292.90625,415.99999237060547" id="mmd-2-L_N8_N10_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N8_N10_0" data-points="W3sieCI6MjkzLjQwNjI0OTk5OTk5OTksInkiOjE4OS4yOTk5OTU0MjIzNjMyOH0seyJ4IjoyOTIuOTA2MjUsInkiOjE4OC43OTk5OTU0MjIzNjMyOH0seyJ4IjoyOTIuOTA2MjUsInkiOjMzOC4zOTk5OTM4OTY0ODQ0fSx7IngiOjI5Mi45MDYyNSwieSI6NDE5Ljk5OTk5MjM3MDYwNTQ3fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M142.453125,379.99999237060547L142.453125,392.92892455874Q142.453125,399.99999237060547 149.52419281186548,399.99999237060547L186.78830718813452,399.99999237060547Q193.859375,399.99999237060547 193.859375,407.07106018247094L193.859375,415.99999237060547" id="mmd-2-L_N9_N10_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N9_N10_0" data-points="W3sieCI6MTQyLjQ1MzEyNSwieSI6Mzc5Ljk5OTk5MjM3MDYwNTQ3fSx7IngiOjE0Mi40NTMxMjUsInkiOjM5OS45OTk5OTIzNzA2MDU0N30seyJ4IjoxOTMuODU5Mzc1LCJ5IjozOTkuOTk5OTkyMzcwNjA1NDd9LHsieCI6MTkzLjg1OTM3NSwieSI6NDE5Ljk5OTk5MjM3MDYwNTQ3fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M243.3828125,485.59999084472656L243.3828125,521.5999908447266" id="mmd-2-L_N10_N11_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N10_N11_0" data-points="W3sieCI6MjQzLjM4MjgxMjUsInkiOjQ4NS41OTk5OTA4NDQ3MjY1Nn0seyJ4IjoyNDMuMzgyODEyNSwieSI6NTI1LjU5OTk5MDg0NDcyNjZ9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M211.07760365804018,579.6999893188478L210.8276036580403,579.4499893188477Q210.57760365804037,579.1999893188477 210.57760365804037,579.5535427094409L210.57760365804037,592.1289215069821Q210.57760365804037,599.1999893188477 203.5065358461749,599.1999893188477L63.946924847184505,599.1999893188477Q56.87585703531903,599.1999893188477 56.87585703531903,606.2710571307132L56.87585703531903,633.1999893188477L56.87585703531903,728.7999877929688L56.87585703531903,837.1999855041504L56.87585703531903,1013.599983215332L56.87585703531903,1136.7999801635742L56.87585703531903,1232.3999786376953L56.87585703531903,1279.3289108258298Q56.87585703531903,1286.3999786376953 63.946924847184505,1286.3999786376953L157.49134317853168,1286.3999786376953Q164.56241099039715,1286.3999786376953 164.56241099039715,1293.4710464495608L164.56241099039715,1302.3999786376953" id="mmd-2-L_N11_N16_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N11_N16_0" data-points="W3sieCI6MjExLjA3NzYwMzY1ODA0MDE4LCJ5Ijo1NzkuNjk5OTg5MzE4ODQ3OH0seyJ4IjoyMTAuNTc3NjAzNjU4MDQwMzcsInkiOjU3OS4xOTk5ODkzMTg4NDc3fSx7IngiOjIxMC41Nzc2MDM2NTgwNDAzNywieSI6NTk5LjE5OTk4OTMxODg0Nzd9LHsieCI6NTYuODc1ODU3MDM1MzE5MDMsInkiOjU5OS4xOTk5ODkzMTg4NDc3fSx7IngiOjU2Ljg3NTg1NzAzNTMxOTAzLCJ5Ijo2MzMuMTk5OTg5MzE4ODQ3N30seyJ4Ijo1Ni44NzU4NTcwMzUzMTkwMywieSI6NzI4Ljc5OTk4Nzc5Mjk2ODh9LHsieCI6NTYuODc1ODU3MDM1MzE5MDMsInkiOjgzNy4xOTk5ODU1MDQxNTA0fSx7IngiOjU2Ljg3NTg1NzAzNTMxOTAzLCJ5IjoxMDEzLjU5OTk4MzIxNTMzMn0seyJ4Ijo1Ni44NzU4NTcwMzUzMTkwMywieSI6MTEzNi43OTk5ODAxNjM1NzQyfSx7IngiOjU2Ljg3NTg1NzAzNTMxOTAzLCJ5IjoxMjMyLjM5OTk3ODYzNzY5NTN9LHsieCI6NTYuODc1ODU3MDM1MzE5MDMsInkiOjEyODYuMzk5OTc4NjM3Njk1M30seyJ4IjoxNjQuNTYyNDEwOTkwMzk3MTUsInkiOjEyODYuMzk5OTc4NjM3Njk1M30seyJ4IjoxNjQuNTYyNDEwOTkwMzk3MTUsInkiOjEzMDYuMzk5OTc4NjM3Njk1M31d" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M276.68802134196005,579.6999893188478L276.4380213419598,579.4499893188477Q276.18802134195965,579.1999893188477 276.18802134195965,579.5535427094411L276.18802134195965,683.1999893188477" id="mmd-2-L_N11_N12_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N11_N12_0" data-points="W3sieCI6Mjc2LjY4ODAyMTM0MTk2MDA1LCJ5Ijo1NzkuNjk5OTg5MzE4ODQ3OH0seyJ4IjoyNzYuMTg4MDIxMzQxOTU5NjUsInkiOjU3OS4xOTk5ODkzMTg4NDc3fSx7IngiOjI3Ni4xODgwMjEzNDE5NTk2NSwieSI6Njg3LjE5OTk4OTMxODg0Nzd9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M276.18802134195965,770.3999862670898L276.18802134195965,806.3999862670898" id="mmd-2-L_N12_N13_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N12_N13_0" data-points="W3sieCI6Mjc2LjE4ODAyMTM0MTk1OTY1LCJ5Ijo3NzAuMzk5OTg2MjY3MDg5OH0seyJ4IjoyNzYuMTg4MDIxMzQxOTU5NjUsInkiOjgxMC4zOTk5ODYyNjcwODk4fV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M243.88833872477167,864.4999847412109L243.6383387247719,864.2499847412109Q243.38833872477215,863.9999847412109 243.38833872477215,864.353538131804L243.38833872477215,876.9289169293454Q243.38833872477215,883.9999847412109 236.31727091290668,883.9999847412109L109.4469248471845,883.9999847412109Q102.37585703531903,883.9999847412109 102.37585703531903,891.0710525530765L102.37585703531903,917.9999847412109L102.37585703531903,1136.7999801635742L102.37585703531903,1232.3999786376953L102.37585703531903,1259.3289108258298Q102.37585703531903,1266.3999786376953 109.4469248471845,1266.3999786376953L229.70398966290668,1266.3999786376953Q236.77505747477215,1266.3999786376953 236.77505747477215,1273.4710464495608L236.77505747477215,1302.3999786376953" id="mmd-2-L_N13_N16_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N13_N16_0" data-points="W3sieCI6MjQzLjg4ODMzODcyNDc3MTY3LCJ5Ijo4NjQuNDk5OTg0NzQxMjEwOX0seyJ4IjoyNDMuMzg4MzM4NzI0NzcyMTUsInkiOjg2My45OTk5ODQ3NDEyMTA5fSx7IngiOjI0My4zODgzMzg3MjQ3NzIxNSwieSI6ODgzLjk5OTk4NDc0MTIxMDl9LHsieCI6MTAyLjM3NTg1NzAzNTMxOTAzLCJ5Ijo4ODMuOTk5OTg0NzQxMjEwOX0seyJ4IjoxMDIuMzc1ODU3MDM1MzE5MDMsInkiOjkxNy45OTk5ODQ3NDEyMTA5fSx7IngiOjEwMi4zNzU4NTcwMzUzMTkwMywieSI6MTEzNi43OTk5ODAxNjM1NzQyfSx7IngiOjEwMi4zNzU4NTcwMzUzMTkwMywieSI6MTIzMi4zOTk5Nzg2Mzc2OTUzfSx7IngiOjEwMi4zNzU4NTcwMzUzMTkwMywieSI6MTI2Ni4zOTk5Nzg2Mzc2OTUzfSx7IngiOjIzNi43NzUwNTc0NzQ3NzIxNSwieSI6MTI2Ni4zOTk5Nzg2Mzc2OTUzfSx7IngiOjIzNi43NzUwNTc0NzQ3NzIxNSwieSI6MTMwNi4zOTk5Nzg2Mzc2OTUzfV0=" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M309.48770395914744,864.4999847412109L309.2377039591473,864.2499847412109Q308.98770395914715,863.9999847412109 308.98770395914715,864.3535381318043L308.98770395914715,967.9999847412109" id="mmd-2-L_N13_N14_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N13_N14_0" data-points="W3sieCI6MzA5LjQ4NzcwMzk1OTE0NzQ0LCJ5Ijo4NjQuNDk5OTg0NzQxMjEwOX0seyJ4IjozMDguOTg3NzAzOTU5MTQ3MTUsInkiOjg2My45OTk5ODQ3NDEyMTA5fSx7IngiOjMwOC45ODc3MDM5NTkxNDcxNSwieSI6OTcxLjk5OTk4NDc0MTIxMDl9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M308.98770395914715,1055.1999816894531L308.98770395914715,1091.1999816894531" id="mmd-2-L_N14_N15_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N14_N15_0" data-points="W3sieCI6MzA4Ljk4NzcwMzk1OTE0NzE1LCJ5IjoxMDU1LjE5OTk4MTY4OTQ1MzF9LHsieCI6MzA4Ljk4NzcwMzk1OTE0NzE1LCJ5IjoxMDk1LjE5OTk4MTY4OTQ1MzF9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M308.98770395914715,1178.3999786376953L308.98770395914715,1302.3999786376953" id="mmd-2-L_N15_N16_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N15_N16_0" data-points="W3sieCI6MzA4Ljk4NzcwMzk1OTE0NzE1LCJ5IjoxMTc4LjM5OTk3ODYzNzY5NTN9LHsieCI6MzA4Ljk4NzcwMzk1OTE0NzE1LCJ5IjoxMzA2LjM5OTk3ODYzNzY5NTN9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path><path d="M236.77505747477215,1389.5999755859375L236.77505747477215,1425.5999755859375" id="mmd-2-L_N16_N17_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N16_N17_0" data-points="W3sieCI6MjM2Ljc3NTA1NzQ3NDc3MjE1LCJ5IjoxMzg5LjU5OTk3NTU4NTkzNzV9LHsieCI6MjM2Ljc3NTA1NzQ3NDc3MjE1LCJ5IjoxNDI5LjU5OTk3NTU4NTkzNzV9XQ==" data-look="classic" marker-end="url(#mmd-2_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(142.3203125, 242.79999542236328)"><g class="label" data-id="L_N8_N9_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(292.62623596191406, 242.79999542236328)"><g class="label" data-id="L_N8_N10_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(56.74304453531903, 917.9999847412109)"><g class="label" data-id="L_N11_N16_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(275.9080073038737, 633.1999893188477)"><g class="label" data-id="L_N11_N12_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(102.09584299723309, 1013.599983215332)"><g class="label" data-id="L_N13_N16_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(308.86270395914715, 917.9999847412109)"><g class="label" data-id="L_N13_N14_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-40.375" y="-5" width="80.75" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> =</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 불응성</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(308.67520395914715, 1232.3999786376953)"><g class="label" data-id="L_N15_N16_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-33.6875" y="-5" width="67.375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">안정된</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default nav" id="mmd-2-flowchart-E2-0" data-look="classic" transform="translate(254.16927337646484, 53.599998474121094)"><rect class="basic label-container" style="fill:#fff8dc !important;stroke:#b8860b !important" x="-135.34375" y="-41.599998474121094" width="270.6875" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> epinephrine</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑧과</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑩을</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 동시에(사람</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 나눠</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 맡음)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">어디서든</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 맥박</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없음</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> →</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> B1</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N8-2" data-look="classic" transform="translate(254.16927337646484, 161.99999618530273)"><polygon points="13.399999618530273,0 219.0218563079834,0 232.42185592651367,-26.799999237060547 219.0218563079834,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-116.21092796325684,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑧</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 위험?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">협착음·쉰목소리·혀·목</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 부종</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-2-flowchart-N9-4" data-look="classic" transform="translate(142.453125, 338.3999938964844)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-130.453125" y="-41.599998474121094" width="260.90625" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑨</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 조기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 삽관</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 어려운</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 준비</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">마취통증의학과</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 호출(B6)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 되면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 외과적</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기도</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N10-6" data-look="classic" transform="translate(243.3828125, 452.799991607666)"><rect class="basic label-container" style="" x="-148.5703125" y="-32.79999923706055" width="297.140625" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑩</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 굵은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IV</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2개</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 감시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 연속</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">저혈압:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 정질액</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 500–1000</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mL</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 빠르게</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N11-10" data-look="classic" transform="translate(243.3828125, 552.3999900817871)"><polygon points="13.399999618530273,0 183.43124961853027,0 196.83124923706055,-26.799999237060547 183.43124961853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-98.41562461853027,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑪</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 첫</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 5분</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">호흡·순환</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 문제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없어짐?</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-2-flowchart-N16-12" data-look="classic" transform="translate(236.77505747477215, 1347.9999771118164)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-144.42529296875" y="-41.599998474121094" width="288.8505859375" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑯</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 관찰:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2회</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 6시간,</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3회+</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 12시간</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">트립타제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 원인</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">재발하면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ↩</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑤부터</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N12-14" data-look="classic" transform="translate(276.18802134195965, 728.7999877929688)"><rect class="basic label-container" style="" x="-116.47029113769531" y="-41.599998474121094" width="232.94058227539062" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑫</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 0.5</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mg</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 반복</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 5분마다</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">정질액</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 볼루스</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 추가</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">SCC</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 당직</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 전문의</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 호출</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N13-16" data-look="classic" transform="translate(276.18802134195965, 837.1999855041504)"><polygon points="13.399999618530273,0 183.39809226989746,0 196.79809188842773,-26.799999237060547 183.39809226989746,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-98.39904594421387,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑬</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2회째</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 5분</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤에도</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">호흡·순환</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 문제?</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-2-flowchart-N14-20" data-look="classic" transform="translate(308.98770395914715, 1013.599983215332)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-142.671875" y="-41.599998474121094" width="285.34375" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑭</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> epinephrine</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 정맥</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지속주입</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">펌프로</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 2</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> µg/min</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시작,</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 그</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 자리에서</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">준비</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 동안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3번째</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N15-22" data-look="classic" transform="translate(308.98770395914715, 1136.7999801635742)"><rect class="basic label-container" style="" x="-131.515625" y="-41.599998474121094" width="263.03125" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑮</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 그래도</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 저혈압:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안정될</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 때까지</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">β차단제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 복용이면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> glucagon</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">NE·vasopressin</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 추가</tspan></tspan></text></g></g></g><g class="node default" id="mmd-2-flowchart-N17-26" data-look="classic" transform="translate(236.77505747477215, 1471.1999740600586)"><rect class="basic label-container" style="" x="-137.578125" y="-41.599998474121094" width="275.15625" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑰</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 보조약(⑤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 언제든</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 병행</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 가능)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">천명</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> salbutamol</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 두드러기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> H1</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">epinephrine을</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 대신하지</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 않음</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-2-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-2-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-2-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">⑤ IM epinephrine 뒤 ⑧과 ⑩을 동시에(사람 나눠 맡음) 어디서든 맥박 없음 → B1</span><div class="seq">↓ <span class="st q"><b>⑧ 기도 위험? 협착음·쉰목소리·혀·목 부종</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st"><span class="mk red">●</span>⑨ 조기 삽관 · 어려운 기도 준비 마취통증의학과 호출(B6) 안 되면 외과적 기도</span><div class="seq">↓ <span class="st">⑩ 굵은 IV 2개 · 감시 연속 저혈압: 정질액 <span class="nb">500–1000 mL</span> 빠르게</span><div class="seq">↓ <span class="st q"><b>⑪ 첫 IM 5분 뒤 호흡·순환 문제 없어짐?</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st"><span class="mk grn">●</span>⑯ 관찰: IM 2회 <span class="nb">6시간</span>, 3회+ <span class="nb">12시간</span> 트립타제 · 원인 기록 재발하면 ↩ ⑤부터</span><div class="seq">↓ <span class="st">⑰ 보조약(⑤ 뒤 언제든 병행 가능) 천명 salbutamol · 두드러기 H1 epinephrine을 대신하지 않음</span></div></li><li><span class="el">아니오</span>&nbsp;→ <span class="st">⑫ IM <span class="nb">0.5 mg</span> 반복 5분마다 정질액 볼루스 추가 SCC 당직 전문의 호출</span><div class="seq">↓ <span class="st q"><b>⑬ 2회째 IM 5분 뒤에도 호흡·순환 문제?</b></span><ul><li><span class="el">아니오</span>&nbsp;→ <span class="ref"><span class="mk grn">●</span>⑯ 관찰: IM 2회 <span class="nb">6시간</span>, 3회+ <span class="nb">12시간</span> 트립타제 · 원인 기록 재발하면 ↩ ⑤부터 <i>(위 단계)</i></span></li><li><span class="el">예 = 불응성</span>&nbsp;→ <span class="st"><span class="mk red">●</span>⑭ epinephrine 정맥 지속주입 펌프로 2 µg/min 시작, 그 자리에서 준비 동안 IM 3번째</span><div class="seq">↓ <span class="st">⑮ 그래도 저혈압: 안정될 때까지 β차단제 복용이면 glucagon NE·vasopressin 추가</span><ul><li><span class="el">안정된 뒤</span>&nbsp;→ <span class="ref"><span class="mk grn">●</span>⑯ 관찰: IM 2회 <span class="nb">6시간</span>, 3회+ <span class="nb">12시간</span> 트립타제 · 원인 기록 재발하면 ↩ ⑤부터 <i>(위 단계)</i></span></li></ul></div></li></ul></div></li></ul></div></div></li><li><span class="el">아니오</span>&nbsp;→ <span class="ref">⑩ 굵은 IV 2개 · 감시 연속 저혈압: 정질액 <span class="nb">500–1000 mL</span> 빠르게 <i>(위 단계)</i></span></li></ul></div></div></details>
+<p><strong>차트 3. 마취·수술·시술 중 (⑥)</strong></p>
+<div class="flow"><pre class="mermaid" data-processed="true"><svg id="mmd-3" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 368.15625px;" viewBox="4 4 368.15625 1032.800048828125" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#mmd-3{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;fill:#1d1d1f;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#mmd-3 .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#mmd-3 .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#mmd-3 .error-icon{fill:hsl(20, 23.0769230769%, 100%);}#mmd-3 .error-text{fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);}#mmd-3 .edge-thickness-normal{stroke-width:1px;}#mmd-3 .edge-thickness-thick{stroke-width:3.5px;}#mmd-3 .edge-pattern-solid{stroke-dasharray:0;}#mmd-3 .edge-thickness-invisible{stroke-width:0;fill:none;}#mmd-3 .edge-pattern-dashed{stroke-dasharray:3;}#mmd-3 .edge-pattern-dotted{stroke-dasharray:2;}#mmd-3 .marker{fill:#5b6470;stroke:#5b6470;}#mmd-3 .marker.cross{stroke:#5b6470;}#mmd-3 svg{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:16px;}#mmd-3 p{margin:0;}#mmd-3 .label{font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;color:#1d1d1f;}#mmd-3 .cluster-label text{fill:rgb(0, 0, 0);}#mmd-3 .cluster-label span{color:rgb(0, 0, 0);}#mmd-3 .cluster-label span p{background-color:transparent;}#mmd-3 .label text,#mmd-3 span{fill:#1d1d1f;color:#1d1d1f;}#mmd-3 .node rect,#mmd-3 .node circle,#mmd-3 .node ellipse,#mmd-3 .node polygon,#mmd-3 .node path{fill:#f7f9fa;stroke:#94a3b8;stroke-width:1px;}#mmd-3 .rough-node .label text,#mmd-3 .node .label text,#mmd-3 .image-shape .label,#mmd-3 .icon-shape .label{text-anchor:middle;}#mmd-3 .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#mmd-3 .rough-node .label,#mmd-3 .node .label,#mmd-3 .image-shape .label,#mmd-3 .icon-shape .label{text-align:center;}#mmd-3 .node.clickable{cursor:pointer;}#mmd-3 .root .anchor path{fill:#5b6470!important;stroke-width:0;stroke:#5b6470;}#mmd-3 .arrowheadPath{fill:#0b0b0b;}#mmd-3 .edgePaths .path{stroke:#5b6470;stroke-width:1px;}#mmd-3 .flowchart-link{stroke:#5b6470;fill:none;}#mmd-3 .edgeLabel{background-color:#ffffff;text-align:center;}#mmd-3 .edgeLabel p{background-color:#ffffff;}#mmd-3 .edgeLabel rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-3 .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#mmd-3 .cluster rect{fill:hsl(20, 23.0769230769%, 100%);stroke:hsl(20, 0%, 90%);stroke-width:1px;}#mmd-3 .cluster text{fill:rgb(0, 0, 0);}#mmd-3 .cluster span{color:rgb(0, 0, 0);}#mmd-3 .node .collapsed-indicator{fill:hsl(20, 0%, 90%);stroke:none;opacity:0.6;}#mmd-3 .node .collapsed-separator{stroke:hsl(20, 0%, 90%);stroke-width:0.75px;}#mmd-3 div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Noto Sans KR,Apple SD Gothic Neo,Malgun Gothic,sans-serif;font-size:12px;background:hsl(20, 23.0769230769%, 100%);border:1px solid hsl(20, 0%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#mmd-3 .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#1d1d1f;}#mmd-3 rect.text{fill:none;stroke-width:0;}#mmd-3 .icon-shape,#mmd-3 .image-shape{background-color:#ffffff;text-align:center;}#mmd-3 .icon-shape p,#mmd-3 .image-shape p{background-color:#ffffff;padding:2px;}#mmd-3 .icon-shape .label rect,#mmd-3 .image-shape .label rect{opacity:0.5;background-color:#ffffff;fill:#ffffff;}#mmd-3 .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#mmd-3 .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#mmd-3 .node .neo-node{stroke:#94a3b8;}#mmd-3 [data-look="neo"].node rect,#mmd-3 [data-look="neo"].cluster rect,#mmd-3 [data-look="neo"].node polygon{stroke:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].swimlane.cluster rect{filter:none;}#mmd-3 [data-look="neo"].node path{stroke:url(#mmd-3-gradient);stroke-width:1px;}#mmd-3 [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].node .neo-line path{stroke:#94a3b8;filter:none;}#mmd-3 [data-look="neo"].node circle{stroke:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].node circle .state-start{fill:#000000;}#mmd-3 [data-look="neo"].icon-shape .icon{fill:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 [data-look="neo"].icon-shape .icon-neo path{stroke:url(#mmd-3-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#mmd-3 :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}#mmd-3 .op rect{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op polygon{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op ellipse{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op circle{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .op path{fill:rgb(253, 226, 226)!important;stroke:rgb(192, 57, 43)!important;}#mmd-3 .ok rect{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok polygon{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok ellipse{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok circle{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .ok path{fill:rgb(227, 244, 232)!important;stroke:rgb(46, 139, 87)!important;}#mmd-3 .nav rect{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-3 .nav polygon{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-3 .nav ellipse{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-3 .nav circle{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}#mmd-3 .nav path{fill:rgb(255, 248, 220)!important;stroke:rgb(184, 134, 11)!important;}</style><g><marker id="mmd-3_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="mmd-3_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="mmd-3_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="mmd-3_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="mmd-3_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edges edgePath"><path d="M190.64270782470703,95.19999694824219L190.64270782470703,131.1999969482422" id="mmd-3-L_E3_N18_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_E3_N18_0" data-points="W3sieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5Ijo5NS4xOTk5OTY5NDgyNDIxOX0seyJ4IjoxOTAuNjQyNzA3ODI0NzA3MDMsInkiOjEzNS4xOTk5OTY5NDgyNDIyfV0=" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M190.64270782470703,218.39999389648438L190.64270782470703,254.39999389648438" id="mmd-3-L_N18_N19_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N18_N19_0" data-points="W3sieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5IjoyMTguMzk5OTkzODk2NDg0Mzh9LHsieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5IjoyNTguMzk5OTkzODk2NDg0NH1d" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M190.64270782470703,323.99999237060547L190.64270782470703,359.99999237060547" id="mmd-3-L_N19_N20_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N19_N20_0" data-points="W3sieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5IjozMjMuOTk5OTkyMzcwNjA1NDd9LHsieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5IjozNjMuOTk5OTkyMzcwNjA1NDd9XQ==" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M190.64270782470703,447.19998931884766L190.64270782470703,483.19998931884766" id="mmd-3-L_N20_N21_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N20_N21_0" data-points="W3sieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5Ijo0NDcuMTk5OTg5MzE4ODQ3NjZ9LHsieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5Ijo0ODcuMTk5OTg5MzE4ODQ3NjZ9XQ==" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M190.64270782470703,570.3999862670898L190.64270782470703,606.3999862670898" id="mmd-3-L_N21_N22_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N21_N22_0" data-points="W3sieCI6MTkwLjY0MjcwNzgyNDcwNzAzLCJ5Ijo1NzAuMzk5OTg2MjY3MDg5OH0seyJ4IjoxOTAuNjQyNzA3ODI0NzA3MDMsInkiOjYxMC4zOTk5ODYyNjcwODk4fV0=" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M164.34010314941418,664.4999847412109L164.09010314941412,664.2499847412109Q163.84010314941406,663.9999847412109 163.84010314941406,664.3535381318043L163.84010314941406,676.9289169293454Q163.84010314941406,683.9999847412109 156.7690353375486,683.9999847412109L28.571067811865476,683.9999847412109Q21.5,683.9999847412109 21.5,691.0710525530765L21.5,717.9999847412109L21.5,909.1999816894531L21.5,936.1289138775876Q21.5,943.1999816894531 28.571067811865476,943.1999816894531L132.84820302146787,943.1999816894531Q139.91927083333334,943.1999816894531 139.91927083333334,950.2710495013187L139.91927083333334,959.1999816894531" id="mmd-3-L_N22_N24_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N22_N24_0" data-points="W3sieCI6MTY0LjM0MDEwMzE0OTQxNDE4LCJ5Ijo2NjQuNDk5OTg0NzQxMjEwOX0seyJ4IjoxNjMuODQwMTAzMTQ5NDE0MDYsInkiOjY2My45OTk5ODQ3NDEyMTA5fSx7IngiOjE2My44NDAxMDMxNDk0MTQwNiwieSI6NjgzLjk5OTk4NDc0MTIxMDl9LHsieCI6MjEuNSwieSI6NjgzLjk5OTk4NDc0MTIxMDl9LHsieCI6MjEuNSwieSI6NzE3Ljk5OTk4NDc0MTIxMDl9LHsieCI6MjEuNSwieSI6OTA5LjE5OTk4MTY4OTQ1MzF9LHsieCI6MjEuNSwieSI6OTQzLjE5OTk4MTY4OTQ1MzF9LHsieCI6MTM5LjkxOTI3MDgzMzMzMzM0LCJ5Ijo5NDMuMTk5OTgxNjg5NDUzMX0seyJ4IjoxMzkuOTE5MjcwODMzMzMzMzQsInkiOjk2My4xOTk5ODE2ODk0NTMxfV0=" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M217.94531250000026,664.4999847412109L217.6953125000001,664.2499847412109Q217.4453125,663.9999847412109 217.4453125,664.3535381318043L217.4453125,767.9999847412109" id="mmd-3-L_N22_N23_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N22_N23_0" data-points="W3sieCI6MjE3Ljk0NTMxMjUwMDAwMDI2LCJ5Ijo2NjQuNDk5OTg0NzQxMjEwOX0seyJ4IjoyMTcuNDQ1MzEyNSwieSI6NjYzLjk5OTk4NDc0MTIxMDl9LHsieCI6MjE3LjQ0NTMxMjUsInkiOjc3MS45OTk5ODQ3NDEyMTA5fV0=" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path><path d="M217.4453125,855.1999816894531L217.4453125,959.1999816894531" id="mmd-3-L_N23_N24_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_N23_N24_0" data-points="W3sieCI6MjE3LjQ0NTMxMjUsInkiOjg1NS4xOTk5ODE2ODk0NTMxfSx7IngiOjIxNy40NDUzMTI1LCJ5Ijo5NjMuMTk5OTgxNjg5NDUzMX1d" data-look="classic" marker-end="url(#mmd-3_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(21.3671875, 813.599983215332)"><g class="label" data-id="L_N22_N24_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-9.3671875" y="-5" width="18.734375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">예</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(217.16529846191406, 717.9999847412109)"><g class="label" data-id="L_N22_N23_0" transform="translate(-0.1340484619140625, -9)"><g><rect class="background" style="" x="-24.0859375" y="-5" width="48.439971923828125" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">아니오</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(217.1328125, 909.1999816894531)"><g class="label" data-id="L_N23_N24_0" transform="translate(0, -9)"><g><rect class="background" style="" x="-33.6875" y="-5" width="67.375" height="28"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">안정된</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 뒤</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default nav" id="mmd-3-flowchart-E3-0" data-look="classic" transform="translate(190.64270782470703, 53.599998474121094)"><rect class="basic label-container" style="fill:#fff8dc !important;stroke:#b8860b !important" x="-121.296875" y="-41.599998474121094" width="242.59375" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑥</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 마취</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 갑작스런</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 저혈압·</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">기도압</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 상승·SpO₂</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 저하</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">어디서든</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 맥박</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 없음</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> →</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> B1</tspan></tspan></text></g></g></g><g class="node default" id="mmd-3-flowchart-N18-2" data-look="classic" transform="translate(190.64270782470703, 176.79999542236328)"><rect class="basic label-container" style="" x="-123.67749786376953" y="-41.599998474121094" width="247.35499572753906" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑱</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 의심</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 물질</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 모두</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중단·제거</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">근이완제·항생제·콜로이드</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 등</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">100%</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 산소</tspan></tspan></text></g></g></g><g class="node default" id="mmd-3-flowchart-N19-4" data-look="classic" transform="translate(190.64270782470703, 291.1999931335449)"><rect class="basic label-container" style="" x="-130.8984375" y="-32.79999923706055" width="261.796875" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑲</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 도움</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 호출</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 수술</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 단순화</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">집도의·마취과가</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중단</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 여부</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 결정</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-3-flowchart-N20-6" data-look="classic" transform="translate(190.64270782470703, 405.59999084472656)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-144.4671173095703" y="-41.599998474121094" width="288.9342346191406" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">⑳</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 0.5</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mg</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 또는</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 숙련자</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> IV</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 50</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> µg</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">(0.1</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mg/mL</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 0.5</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> mL,</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 감시</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중만)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">이미</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ⑤</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 줬으면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 시각</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 확인</tspan></tspan></text></g></g></g><g class="node default" id="mmd-3-flowchart-N21-8" data-look="classic" transform="translate(190.64270782470703, 528.7999877929688)"><rect class="basic label-container" style="" x="-120.8515625" y="-41.599998474121094" width="241.703125" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">㉑</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 정질액</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 빠르게</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 다리</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 올림</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">콜로이드</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 중이면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 바꿈</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">기관지경련은</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 흡입마취</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 유지</tspan></tspan></text></g></g></g><g class="node default" id="mmd-3-flowchart-N22-10" data-look="classic" transform="translate(190.64270782470703, 637.1999855041504)"><polygon points="13.399999618530273,0 147.41562461853027,0 160.81562423706055,-26.799999237060547 147.41562461853027,-53.599998474121094 13.399999618530273,-53.599998474121094 0,-26.799999237060547" class="label-container" transform="translate(-80.40781211853027,26.799999237060547)"></polygon><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">㉒</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 5분</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 안</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 호전?</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">(IV는</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 연속</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 재평가)</tspan></tspan></text></g></g></g><g class="node default ok" id="mmd-3-flowchart-N24-12" data-look="classic" transform="translate(178.68229166666669, 995.9999809265137)"><rect class="basic label-container" style="fill:#e3f4e8 !important;stroke:#2e8b57 !important" x="-116.2890625" y="-32.79999923706055" width="232.578125" height="65.5999984741211"></rect><g class="label" style="" transform="translate(0, -20.799999237060547)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">㉔</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ICU</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 관찰</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ·</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 트립타제</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 3회</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">의심</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 약</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 기록·알레르기</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 의뢰</tspan></tspan></text></g></g></g><g class="node default op" id="mmd-3-flowchart-N23-14" data-look="classic" transform="translate(217.4453125, 813.599983215332)"><rect class="basic label-container" style="fill:#fde2e2 !important;stroke:#c0392b !important" x="-146.7109375" y="-41.599998474121094" width="293.421875" height="83.19999694824219"></rect><g class="label" style="" transform="translate(0, -29.599998474121094)"><rect></rect><g><rect class="background" style="stroke: none"></rect><text y="-10.1" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">㉓</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 불응:</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 정맥</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 지속주입(⑭)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">β차단제면</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> glucagon·2차</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 승압제(⑮)</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">안정될</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 때까지</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> 반복</tspan></tspan></text></g></g></g></g></g></g><defs><filter id="mmd-3-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="mmd-3-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="mmd-3-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#94a3b8" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(80, 0%, 87.4509803922%)" stop-opacity="1"></stop></linearGradient></svg></pre></div><details class="steps"><summary>단계로 보기 (흐름도와 같은 글)</summary><div class="root"><span class="st">⑥ 마취 중: 갑작스런 저혈압· 기도압 상승·SpO₂ 저하 어디서든 맥박 없음 → B1</span><div class="seq">↓ <span class="st">⑱ 의심 물질 모두 중단·제거 근이완제·항생제·콜로이드 등 <span class="nb">100%</span> 산소</span><div class="seq">↓ <span class="st">⑲ 도움 호출 · 수술 단순화 집도의·마취과가 중단 여부 결정</span><div class="seq">↓ <span class="st"><span class="mk red">●</span>⑳ IM <span class="nb">0.5 mg</span> 또는 숙련자 IV 50 µg (<span class="nb">0.1 mg</span>/mL <span class="nb">0.5 mL</span>, 감시 중만) 이미 ⑤ 줬으면 시각 확인</span><div class="seq">↓ <span class="st">㉑ 정질액 빠르게 · 다리 올림 콜로이드 중이면 바꿈 기관지경련은 흡입마취 유지</span><div class="seq">↓ <span class="st q"><b>㉒ 5분 안 호전? (IV는 연속 재평가)</b></span><ul><li><span class="el">예</span>&nbsp;→ <span class="st"><span class="mk grn">●</span>㉔ ICU 관찰 · 트립타제 3회 의심 약 기록·알레르기 의뢰</span></li><li><span class="el">아니오</span>&nbsp;→ <span class="st"><span class="mk red">●</span>㉓ 불응: 정맥 지속주입(⑭) β차단제면 glucagon·2차 승압제(⑮) 안정될 때까지 반복</span><ul><li><span class="el">안정된 뒤</span>&nbsp;→ <span class="ref"><span class="mk grn">●</span>㉔ ICU 관찰 · 트립타제 3회 의심 약 기록·알레르기 의뢰 <i>(위 단계)</i></span></li></ul></li></ul></div></div></div></div></div></div></details>
+<p><strong><span class="mk wrn">▲</span> 놓치면 안 되는 것:</strong></p>
+<ul>
+<li><strong>epinephrine을 늦추거나 다른 약으로 대신하는 것.</strong> 항히스타민·스테로이드·salbutamol은 epinephrine을 대신하지 않는다. 아나필락시스에서 epinephrine의 절대 금기는 없다.</li>
+<li><strong><span class="nb">1 mg</span>/mL(1:1000) 원액을 정맥으로 바로 주는 것.</strong> 정맥 epinephrine은 희석해 감시 아래 적정한다. 농도 착오와 과량은 부정맥·심근허혈·중증 고혈압을 부른다.</li>
+<li><strong>피부 증상이 없다고 배제하는 것.</strong> 단독 저혈압이나 기관지경련으로만 올 수 있다. 수술 중에는 덮개 때문에 피부를 못 본다.</li>
+<li><strong>β차단제 복용자의 불응성 쇼크.</strong> glucagon을 떠올린다. 서맥이 있어도 아나필락시스일 수 있다.</li>
+</ul>
+<details class="allcards"><summary>차트 숫자 카드 전체 표 (펼치기)</summary>
+<table class="t">
+<thead>
+<tr>
+<th>상자</th>
+<th>기준·용량·시간</th>
+</tr>
+</thead>
+<tbody>
+<tr class="cardrow" data-syms="①"><td>①</td>
+<td>노출 뒤 보통 수 분–<span class="nb">1시간</span> 안에 빠르게 진행(정맥 약은 5분 안에 심정지까지 갈 수 있음). 드물게 늦게(최대 <span class="nb">72시간</span>) 시작할 수 있어 <span class="nb">1시간</span>이 지났다고 배제하지 않음 <sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.289">4</a></sup>. 원인 약을 특정하지 못해도 의심 + 기도(부종·쉰목소리·협착음)·호흡(천명·빈호흡·SpO₂ &lt;<span class="nb">92%</span>·청색증)·순환(저혈압·창백·의식 저하) 문제. 피부·점막 변화는 <span class="nb">80%</span> 넘게 동반하지만 없어도 배제하지 않음. 원인은 최대 <span class="nb">60%</span>에서 못 찾음 <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557–1558">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1163">1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="②"><td>②</td>
+<td>맥박 없음 → ③. 맥박은 있는데 숨을 안 쉬거나 환기가 모자라면: 즉시 백밸브마스크 보조환기 + ⑤ epinephrine + ⑨ 삽관 뒤 기계환기 <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="③"><td>③</td>
+<td>심정지는 B1의 ALS. 심정지가 임박했거나 일어났으면 정맥(또는 골내) epinephrine 볼루스가 맞다(심정지 용량 <span class="nb">1 mg</span> q3–5분은 B1). 수액을 빠르게 함께. 자발순환 회복 뒤 ⑤부터 이 흐름. <strong>맥박이 있는 환자에게 심정지 용량(<span class="nb">1 mg</span> IV)을 주지 않는다</strong> <sup class="ct"><a href="#ref-7" title="지침: RCUK 2021 evidence update">7</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.291(심정지 용량 표)">4</a></sup> · B1</td>
+</tr>
+<tr class="cardrow" data-syms="④"><td>④</td>
+<td>투여 중인 약·수혈·콜로이드·조영제 모두 멈춤(무엇이 원인인지 모르면 다 멈춤), 라텍스 제거. 앉히거나 세우지 않음(순환 허탈 악화). 숨이 차면 반쯤 앉힐 수 있음. 고유량 산소. SpO₂·심전도·혈압 감시. 도움 호출: 병동은 원내 신속대응팀/코드 <span class="hosp">원내 확인</span>, SCC 당직 전문의 <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165">1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑤"><td>⑤</td>
+<td>epinephrine <span class="nb">0.5 mg</span> IM(<span class="nb">1 mg</span>/mL <span class="nb">0.5 mL</span>), 대퇴 중간 1/3 앞바깥쪽 근육. 피하·삼각근보다 흡수가 빠름. 마른 성인·고령은 <span class="nb">0.3 mg</span>도 교과서 범위 안(8절 [대표 결정]). 투여 시각을 적어 둔다(5분 간격 판단·중복 투여 방지). 마취 중이고 숙련자가 감시 중이면 IM 대신 ⑳의 IV 적정을 고를 수 있다 — 이미 IM을 줬으면 그 시각부터 5분을 센다 <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165–1166">1</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.290">4</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021 표 4">7</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑥"><td>⑥</td>
+<td>병동·ICU·응급실 → 차트 2. 마취·수술·시술 중 → 차트 3: 덮개 때문에 피부를 못 보므로 설명 안 되는 갑작스런 저혈압, 기도압 상승·기관지경련, SpO₂ 저하가 신호. 관·회로 문제도 동시에 확인. 두드러기 없이 입술·혀·목만 부으면 ⑦ <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑦"><td>⑦</td>
+<td>두드러기가 없다는 것만으로 아나필락시스를 배제하지 않음: 저혈압·천명이 함께 있으면 ⑤ 반복을 계속. ACE억제제(ARB도 드물게) 혈관부종: 시작 뒤 몇 시간–1주에 흔하지만 수개월–수년 뒤에도 생김(오래 먹었다고 배제하지 않음). epinephrine이 늘 듣지는 않음, 삽관·윤상갑상막절개가 필요할 수 있음, <span class="nb">1–3일</span> 감. 중증·지속이면 icatibant 또는 FFP가 효과 있을 수 있음(교과서 수준 근거, 담당 교수·알레르기내과와 상의, 최신 근거 확인 필요). ACE억제제 계열은 서로 교차반응 — 원인 약 중단·같은 계열 재투여 금지·EMR 등록. 유전성 혈관부종(두드러기 없음, 반복 복통 병력): 항히스타민·스테로이드 효과 없음, C1 억제제 20 units/kg IV 10분, icatibant <span class="nb">30 mg</span> SC; FFP 2단위 <span class="nb">2–4시간</span>마다는 이 약들이 없을 때의 2차 선택. 약 보유 <span class="hosp">원내 확인</span>. 기도는 ⑧·⑨ <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1168–1169">1</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑧"><td>⑧</td>
+<td>협착음·쉰목소리·삼킴 곤란·혀나 목 부종 = 기도 위험. 미루면 삽관이 더 어려워짐 <sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑨"><td>⑨</td>
+<td>조기 삽관, 어려운 기도 장비(비디오후두경·작은 관). 삽관 뒤 조절환기. 안 되면 윤상갑상막절개·기관절개(B6). 후두부종에 분무 epinephrine은 효과가 불분명해 삽관 판단을 늦추지 않음 [근거 약함] <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165–1166">1</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.290">4</a></sup> · B6</td>
+</tr>
+<tr class="cardrow" data-syms="⑩"><td>⑩</td>
+<td>⑧(기도)과 동시에 다른 사람이 맡음. 굵은 IV 2개(IV 잡느라 ⑤를 늦추지 않음). 저혈압·쇼크 또는 IM 1회에 불응이면 정질액 <span class="nb">500–1000 mL</span>를 빠르게, 반응 보며 반복(중증 쇼크는 기다리지 말고 바로 반복, 누적량과 반응을 적음). 쇼크는 10분 안에 혈관 안 용적 <span class="nb">35%</span>까지 빠질 수 있음. 반응 시작 때 콜로이드를 맞고 있었으면 그것이 원인일 수 있어 정질액으로 바꿈 <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.289, p.292">4</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021(불응성은 혈압과 관계없이 볼루스)">7</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑪"><td>⑪</td>
+<td>IM 흡수 첫 정점은 5–10분. 5분 뒤 기도 부종, 호흡곤란·저산소, 저혈압·저관류 중 하나라도 남으면 아니오. 피부 증상만 남으면 예. 나빠지면 5분을 기다리지 않고 바로 ⑫·호출 <sup class="ct"><a href="#ref-7" title="지침: RCUK 2021 근거 갱신">7</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑫"><td>⑫</td>
+<td>IM <span class="nb">0.5 mg</span> 반복, 5분 간격, 반응에 따라. 한 후향 연구(105건)에서 중증 증상의 <span class="nb">70%</span>가 2회 이상 필요했음. 처음부터 기도·순환이 심하면 ①단계에서 바로 SCC 당직 전문의를 부름. 반복은 자동주사기 말고 주사기로 정량 <sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37–38">3</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.290">4</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558">2</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑬"><td>⑬</td>
+<td>불응성 = 적절한 IM 2회 뒤에도 호흡·순환 문제가 남음. 이때 숙련자 도움을 바로 부르고 정맥 지속주입을 준비 <sup class="ct"><a href="#ref-7" title="지침: RCUK 2021(2회 뒤 지속주입, 강한 권고)">7</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑭"><td>⑭</td>
+<td>epinephrine 정맥 지속주입: <strong>주입 펌프로만</strong>, 2 µg/min에서 시작해 MAP ≥65를 목표로 올림. 10 µg/min은 상한이 아니라 담당 교수에게 다시 알리는 문턱(교과서 범위는 8절 D-3). 볼루스보다 지속주입. 희석 농도·펌프 설정은 약제부 표준 한 가지 <span class="hosp">원내 확인</span>(교과서 농도 예는 8절). 동맥관·심전도 연속. 준비에 5분 이상 걸리므로 그동안 IM 3번째. ICU 이송을 기다리지 않고 숙련자·펌프·감시가 갖춰진 그 자리에서 시작. 중심정맥관이 없을 때 말초로 시작할지는 [대표 결정] D-9(D5 <span class="hosp">원내 확인</span>). B3 epinephrine 0.01–0.1 µg/kg/min(원내 csv)과 같은 약·같은 펌프 표준을 쓰고, µg/min과 µg/kg/min 환산은 약제부가 한 표로 정함 [원내 확인] <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166">1</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.291–292">4</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup> · B3 6절 · D5</td>
+</tr>
+<tr class="cardrow" data-syms="⑮"><td>⑮</td>
+<td>β차단제 복용 중 불응: glucagon <span class="nb">1–5 mg</span>을 5분에 걸쳐 IV, 이어 5–15 µg/min 지속주입. 투여 전 흡인기 준비 — 구토가 흔해 의식 저하면 옆으로 눕히고 기도 보호. 그 밖의 지속 저혈압: norepinephrine 또는 vasopressin 추가(용량은 B3 6절 원내 표). 안정되지 않으면 ⑭·⑮ 적정을 계속하며 다른 쇼크 원인(출혈·긴장성 기흉·심장눌림증, B2)을 다시 봄. 심초음파로 심기능·용적 확인, 극단적 불응은 ECMO 문의(B13) <sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.290(glucagon 5분·5–15 µg/min), p.292(NE·dopamine)">4</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166(glucagon 1–5 mg, 1 mg/L 5–15 mL/min)">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558(vasopressin·NE·심폐우회)">2</a></sup> · B3 · B13</td>
+</tr>
+<tr class="cardrow" data-syms="⑯"><td>⑯</td>
+<td>증상이 다 풀린 때부터 관찰. 반응 시작 30분 안에 준 IM 1회에 5–10분 안 완전 호전: <span class="nb">2시간</span> 이상 활력징후 자주(입원 환자는 그 뒤에도 병동 관찰 계속). IM 2회 필요·이전 이상성 반응: <span class="nb">6시간</span> 이상. IM 3회 이상·불응성·중증 호흡 문제·약이 계속 흡수되는 경우(서방형·경구): <span class="nb">12시간</span> 이상, 불응성은 ICU. 트립타제: 소생 뒤 가능한 빨리 · 증상 시작 <span class="nb">1–2시간</span> · <span class="nb">24시간</span>(또는 추적 외래, 기저) [원내 확인: 검사 가능 여부]. 의심 원인을 EMR 알레르기에 등록. 관찰 중 재발하면 ⑤부터 다시 <sup class="ct"><a href="#ref-7" title="지침: RCUK 2021 표 5">7</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558–1559">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑰"><td>⑰</td>
+<td>⑤ 뒤 언제든 병행할 수 있다. 천명이 남으면 salbutamol <span class="nb">2.5 mg</span>(<span class="nb">0.5%</span> <span class="nb">0.5 mL</span> + 생리식염수 <span class="nb">2.5 mL</span>) 분무, 삽관 중이면 MDI 10–20회 20분마다. ipratropium 흡입을 더할 수 있음(용량 <span class="hosp">원내 확인</span>). 계속되는 기관지경련은 epinephrine 반복·지속주입이 먼저. 두드러기·가려움에만 H1 항히스타민(가능하면 진정 적은 경구 — 진정이 의식 저하를 가림), 정맥은 천천히. H2 차단제·스테로이드는 일상 사용하지 않음 — 불응성·조절 안 된 천식에만 hydrocortisone <span class="nb">200 mg</span> IV(8절 [대표 결정]) <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557–1558(ipratropium)">2</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.291">4</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑱"><td>⑱</td>
+<td>마취 중 원인: 근이완제 <span class="nb">50–60%</span>, 라텍스 <span class="nb">약 20%</span>, 항생제 <span class="nb">15–20%</span>, 그 밖에 수면마취제·아편유사제·콜로이드(젤라틴)·클로르헥시딘(카테터 포함)·생체 염료(30–60분 늦게). 근이완제는 서로 교차반응이 있어 "안전한" 근이완제는 검사 전에는 없음 <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1556">2</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑲"><td>⑲</td>
+<td>도움 호출(마취과 상급자·외과 담당 교수). 수술을 계속할지·줄일지·멈출지는 집도의와 마취과가 출혈·오염 상태를 보고 정함 — 교과서에 정한 기준 없음 [원내 확인] <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="⑳"><td>⑳</td>
+<td>IV는 세 조건을 모두 갖출 때만: 정맥 적정 경험이 있는 의사(마취과) + 심전도·SpO₂·혈압(가능하면 동맥관) 연속 감시 + 희석액. 장소(수술장·ICU)만으로는 허용하지 않음. 성인 50 µg 단위로 적정(OTCC2): <span class="nb">1 mg</span>/mL <span class="nb">1 mL</span>를 생리식염수로 <span class="nb">10 mL</span> 만들어 <span class="nb">0.1 mg</span>/mL, 그 <span class="nb">0.5 mL</span> = 50 µg(희석법 WMCC 그림). <span class="nb">1 mg</span>/mL 원액을 정맥에 그대로 주지 않음. 조건이 안 되면 IM <span class="nb">0.5 mg</span>. 차트 1 ⑤에서 이미 IM을 줬으면 그 시각을 확인하고 중복하지 않음. WMCC의 <span class="nb">0.1–0.2 mg</span> 볼루스와 ICU4의 5–10 µg은 실행 용량으로 쓰지 않음(8절 [대표 결정] D-2). 반복이 필요하면 지속주입(⑭) <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38(희석법)">3</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021(수술장은 숙련자 IV 예외, 볼루스보다 지속주입)">7</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="㉑"><td>㉑</td>
+<td>정질액 <span class="nb">500–1000 mL</span> 빠르게 반복. 마취 유지는 흡입마취제로. rocuronium이 의심되고 불응이면 sugammadex 사용 증례 보고만 있음 [근거 약함] — 표준 소생을 대신하지 않으며 마취과 판단 <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557–1558">2</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="㉒"><td>㉒</td>
+<td>IM이면 5분 뒤 판단(IM 첫 정점 5–10분). IV 적정이면 혈압·기도압·산소화를 연속으로 보며 마취과가 간격을 정함 [원내 확인] <sup class="ct"><a href="#ref-7" title="지침: RCUK 2021 근거 갱신(IM 첫 정점 5–10분)">7</a></sup></td>
+</tr>
+<tr class="cardrow" data-syms="㉓"><td>㉓</td>
+<td>차트 2의 ⑭(지속주입)·⑮(glucagon·2차 승압제)와 같다. 심정지면 B1 —</td>
+</tr>
+<tr class="cardrow" data-syms="㉔"><td>㉔</td>
+<td>안정된 뒤 이송. 중증 반응은 ICU에서 관찰(⑯ 기준). 트립타제 3회. 반응 전 <span class="nb">1시간</span> 안에 들어간 모든 약·물질을 시각과 함께 기록. 마취 기록·약물이상반응 보고 <span class="hosp">원내 확인</span>. 퇴원 전 상급 의사 평가, 재발 증상·재방문 교육, 알레르기내과 의뢰(피부검사는 4–6주 뒤), 자가주사기 필요성(원인 불명·회피 어려운 원인)은 알레르기내과와 결정. 다음 마취 계획은 검사 결과를 보고 함께 정함 <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1559">2</a></sup><sup class="ct"><a href="#ref-+1" title="지침: AAAAI/ACAAI 2023 초록(수술 중 아나필락시스 뒤 재마취는 검사 결과로 공동 결정)">+1</a></sup></td>
+</tr>
+</tbody>
+</table></details>
+<p><strong>부를 사람</strong></p>
+<table class="t">
+<thead>
+<tr>
+<th>상황</th>
+<th>누구</th>
+<th>언제</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>심정지</td>
+<td>원내 코드팀(B1)</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>병동 발생 아나필락시스</td>
+<td>원내 신속대응팀 <span class="hosp">원내 확인</span> + SCC 당직 전문의</td>
+<td>즉시(⑤와 동시)</td>
+</tr>
+<tr>
+<td>기도 위험(⑧)</td>
+<td>마취통증의학과 또는 원내 기도팀 <span class="hosp">원내 확인</span> · 외과적 기도 준비</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>IM 1회에 불응(⑫) — 처음부터 기도·순환이 심하면 ①에서</td>
+<td>SCC 당직 전문의 진찰 + SCC 담당 교수에게 알림(A3 1단계)</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>불응성(⑬, IM 2회 뒤) · 정맥 지속주입 시작</td>
+<td>SCC 담당 교수 전화(A3 2단계), ICU 입실</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>지속주입·glucagon에도 저혈압</td>
+<td>SCC 담당 교수 + 집도의(A3 3단계), ECMO 문의(B13)</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>수술 중 발생</td>
+<td>마취과 상급자 + 집도의 + 외과 담당 교수</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>수혈 중 발생</td>
+<td>수혈 중단, 혈액은행 알림(B5b)</td>
+<td>즉시</td>
+</tr>
+<tr>
+<td>안정 뒤 원인 평가</td>
+<td>알레르기내과 [원내 확인: 의뢰 경로]</td>
+<td>퇴원 전</td>
+</tr>
+<tr>
+<td>원인 약 기록</td>
+<td>약제부 약물이상반응 보고 [원내 확인]</td>
+<td>당일</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Scope & Definitions"><span class="no">2</span>범위와 정의</h2>
+<ul>
+<li><strong>정의:</strong> 빠르게 시작해 생명을 위협할 수 있는 전신 과민반응이다. 기도·호흡·순환 문제가 갑자기 생기고 보통 피부·점막 변화가 함께 온다. <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1555">2</a></sup></li>
+<li><strong>다루지 않는 것 → 갈 곳:</strong><ul>
+<li>원인이 다른 쇼크(출혈·패혈증·폐색전·긴장성 기흉) → B2·B3</li>
+<li>수혈 반응 전체 → B5b</li>
+<li>항생제 알레르기에 따른 약 선택 → B28·D3</li>
+<li>소아 → 이 장 대상 아님</li>
+</ul>
+</li>
+<li><strong>IgE 매개(알레르기성)와 비IgE 매개(예전 "아나필락토이드")</strong> 는 임상에서 구별되지 않으므로 똑같이 치료한다. <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1163">1</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1555">2</a></sup></li>
+<li><strong>아나필락시스 쇼크:</strong> 분포성 쇼크의 하나. 혈관 확장(전신혈관저항 최대 <span class="nb">80%</span> 감소), 모세혈관 누출, 심근 억제가 겹친다. 패혈성 쇼크와 비슷하지만 더 심하고 빠르다. <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557, ch.150 p.760">2</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.291">4</a></sup></li>
+<li><strong>불응성 아나필락시스:</strong> 적절한 IM epinephrine 2회 뒤에도 호흡·순환 문제가 남는 경우. <sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></li>
+<li><strong>이상성(biphasic) 반응:</strong> 증상이 풀린 뒤 추가 노출 없이 다시 생기는 것. <sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></li>
+</ul>
+<h2 class="sec" data-en="Key Recommendations"><span class="no">3</span>핵심 권고</h2>
+<h4>인지와 첫 처치</h4>
+<div class="recb"><div class="rec"><span class="rn">1</span><p class="rh">아나필락시스가 의심되면 즉시 epinephrine <span class="nb">0.5 mg</span>을 대퇴 앞바깥쪽에 근육주사한다.</p></div><div class="recbody">
+<ul>
+<li><span class="nb">1 mg</span>/mL(1:1000) <span class="nb">0.5 mL</span>. 피하·삼각근보다 흡수가 빠르다.</li>
+<li>늦게 주면 쇼크·호흡부전·사망으로 이어진다. 절대 금기는 없다.</li>
+<li>피부 증상이 없어도, 혈압이 아직 괜찮아도 기도·호흡·순환 문제가 있으면 준다.</li>
+<li>용량 선택: 8절 [대표 결정] D-1.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165–1166">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.290">4</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37–38">3</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021(강한 권고)">7</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">2</span><p class="rh">원인으로 의심되는 것을 모두 멈추고, 환자를 눕히고, 고유량 산소를 준다.</p></div><div class="recbody">
+<ul>
+<li>원인을 모르면 투여 중인 약·수혈·콜로이드·조영제를 다 멈춘다.</li>
+<li>앉히거나 세우면 순환 허탈이 올 수 있다. 저혈압이면 다리를 올린다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165">1</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">3</span><p class="rh">기도 부종 징후가 있으면 일찍 삽관한다.</p></div><div class="recbody">
+<ul>
+<li>협착음, 쉰목소리, 삼킴 곤란, 혀·목 부종.</li>
+<li>미루면 삽관이 더 어려워진다. 윤상갑상막절개나 기관절개가 필요할 수 있다(B6).</li>
+<li>숨을 안 쉬거나 환기가 모자라면 바로 보조환기하고, 삽관 뒤 조절환기한다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165–1166">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup></span></li>
+</ul>
+</div></div><h4>반복과 불응</h4>
+<div class="recb"><div class="rec"><span class="rn">4</span><p class="rh">호전이 없으면 IM epinephrine을 5분마다 반복한다.</p></div><div class="recbody">
+<ul>
+<li>한 후향 연구(105건)에서 중증 증상의 <span class="nb">70%</span>가 2회 이상 필요했다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.290">4</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165–1166">1</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">5</span><p class="rh">저혈압이거나 IM 1회에 듣지 않으면 정질액 <span class="nb">500–1000 mL</span>를 빠르게 주고 반응을 보며 반복한다.</p></div><div class="recbody">
+<ul>
+<li>심한 반응에서는 10분 안에 혈관 안 용적 <span class="nb">35%</span>까지 빠질 수 있다.</li>
+<li>반응 시작 때 콜로이드를 맞고 있었으면 원인일 수 있으니 바꾼다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.289, p.292">4</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">6</span><p class="rh">IM 2회 뒤에도 호흡·순환 문제가 남으면(불응성) 숙련자를 바로 부르고 epinephrine 정맥 지속주입을 시작한다.</p></div><div class="recbody">
+<ul>
+<li>주입 펌프로 2 µg/min에서 시작해 MAP ≥65를 목표로 적정한다. 10 µg/min을 넘으면 담당 교수에게 다시 알린다(상한이 아님, 8절 [대표 결정] D-3).</li>
+<li>ICU 이송을 기다리지 않고 숙련자·펌프·감시가 갖춰진 자리에서 시작한다. 말초 투여 여부는 [대표 결정] D-9.</li>
+<li>지속주입을 준비하는 동안 IM 3번째를 준다.</li>
+<li>정맥 볼루스보다 지속주입이 안전하다. 병동에서 정맥 볼루스는 쓰지 않는다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166">1</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.291–292">4</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021(강한 권고)">7</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">7</span><p class="rh">정맥 epinephrine은 감시 아래 숙련자만, 희석액으로 적정한다.</p></div><div class="recbody">
+<ul>
+<li>숙련자 + 연속 감시(심전도·SpO₂·혈압) + 희석액(<span class="nb">0.1 mg</span>/mL)을 모두 갖출 때만 성인 50 µg(<span class="nb">0.5 mL</span>) 단위로 적정한다. 장소만으로는 허용하지 않는다.</li>
+<li><span class="nb">1 mg</span>/mL 원액을 바로 정맥에 주지 않는다. IV 볼루스는 IM보다 과량과 심혈관 합병증이 많다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37, p.39">3</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">8</span><p class="rh">β차단제를 먹는 환자가 epinephrine에 듣지 않으면 glucagon을 쓴다.</p></div><div class="recbody">
+<ul>
+<li><span class="nb">1–5 mg</span>을 5분에 걸쳐 IV, 이어 5–15 µg/min 지속주입.</li>
+<li>구토가 흔하다. 의식이 떨어졌으면 옆으로 눕힌다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.290">4</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558">2</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">9</span><p class="rh">epinephrine 지속주입과 수액에도 저혈압이면 norepinephrine이나 vasopressin을 더한다.</p></div><div class="recbody">
+<ul>
+<li>어느 것이 낫다는 근거는 없다. 극단적 불응에서는 체외순환이 도움이 됐다는 보고가 있다(ECMO 문의 B13).</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.292">4</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558">2</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></span></li>
+</ul>
+</div></div><h4>보조약</h4>
+<div class="recb"><div class="rec"><span class="rn">10</span><p class="rh">항히스타민과 스테로이드는 응급 처치에 일상적으로 쓰지 않는다.</p></div><div class="recbody">
+<ul>
+<li>항히스타민은 호흡·순환 증상을 풀지 못한다. 안정된 뒤 남은 피부 증상에만 쓴다.</li>
+<li>스테로이드가 이상성 반응을 막는다는 근거가 없다. 불응성 또는 조절 안 된 천식에만 보조로 쓴다.</li>
+<li>8절 [대표 결정] D-4·D-5.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup><sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.291">4</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165–1166">1</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37–38">3</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">11</span><p class="rh">천명이 남으면 흡입 salbutamol을 더하되 epinephrine을 대신하지 않는다.</p></div><div class="recbody">
+<ul>
+<li>기관지확장제는 상기도 부종·저혈압을 풀지 못한다.</li>
+<li>ipratropium 흡입을 더할 수 있다(OTCC2).</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557–1558">2</a></sup><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021">7</a></sup></span></li>
+</ul>
+</div></div><h4>관찰과 재발 방지</h4>
+<div class="recb"><div class="rec"><span class="rn">12</span><p class="rh">증상이 풀린 뒤 반응의 무게에 따라 관찰 시간을 정한다.</p></div><div class="recbody">
+<ul>
+<li>반응 시작 30분 안에 준 IM 1회에 5–10분 안 완전 호전: <span class="nb">2시간</span> 이상(입원 환자는 그 뒤에도 병동 관찰을 이어 간다). IM 2회: <span class="nb">6시간</span> 이상. 3회 이상·불응성·중증 호흡 문제·약이 계속 흡수됨: <span class="nb">12시간</span> 이상, 불응성은 ICU.</li>
+<li>이상성 반응 빈도·시간: 8절 [대표 결정] D-6.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-7" title="지침: RCUK 2021 표 5">7</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1559">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165">1</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">13</span><p class="rh">트립타제를 세 번 재고, 의심 원인을 기록하고, 알레르기내과로 보낸다.</p></div><div class="recbody">
+<ul>
+<li>소생 뒤 가능한 빨리, 증상 시작 <span class="nb">1–2시간</span>, <span class="nb">24시간</span> 또는 추적 외래(기저). 정상이어도 배제하지 않는다.</li>
+<li>트립타제 채혈 때문에 처치를 늦추지 않는다.</li>
+<li>피부검사는 4–6주 뒤.</li>
+<li>퇴원 전 상급 의사가 보고, 재발 증상과 재방문을 교육한다. 자가주사기는 원인 불명·회피 어려운 원인이면 알레르기내과와 정한다. <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1559">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup></li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558–1559">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1163">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: AAAAI/ACAAI 2023 초록">+1</a></sup></span></li>
+</ul>
+</div></div><div class="recb"><div class="rec"><span class="rn">14</span><p class="rh">수술 중 아나필락시스는 근이완제·라텍스·항생제·클로르헥시딘을 먼저 의심한다.</p></div><div class="recbody">
+<ul>
+<li>근이완제끼리 교차반응이 있어 검사 전에는 "안전한" 근이완제가 없다.</li>
+<li>라텍스 알레르기 환자는 라텍스 없는 수술장·ICU·병실에서 본다.</li>
+<li class="ev"><b>근거</b><span><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1556">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1168">1</a></sup></span></li>
+</ul>
+</div></div><h2 class="sec" data-en="Assessment & Diagnosis"><span class="no">4</span>평가와 진단</h2>
+<p><strong>진단은 임상으로 한다.</strong> 검사를 기다리지 않는다.</p>
+<ul>
+<li><strong>흔한 소견(빈도):</strong> 두드러기·피하 혈관부종 <span class="nb">85–90%</span>, 상기도 혈관부종 <span class="nb">50–60%</span>, 기관지경련 <span class="nb">45–50%</span>, 저혈압 <span class="nb">30–35%</span>, 복통·설사 <span class="nb">25–30%</span>, 흉골 밑 가슴 통증 <span class="nb">4–6%</span>, 발진 없는 가려움 <span class="nb">2–5%</span>. <sup class="ct"><a href="#ref-4" title="교과서: ICU4 2014 ch.14 p.289">4</a></sup></li>
+<li><strong>순환:</strong> 빈맥이 흔하지만 <span class="nb">약 10%</span>는 서맥. 정상 관상동맥에서도 심근허혈·심전도 변화. β차단제 복용자는 역설적 고혈압이 올 수 있음. <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1557">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.38">3</a></sup></li>
+<li><strong>시간 경과:</strong> 보통 수 분–<span class="nb">1시간</span> 안(WMCC p.37), 드물게 <span class="nb">72시간</span>까지 늦게 시작(ICU4 p.289). 정맥 약은 5분 안 심정지까지, 벌 쏘임은 10–15분에 순환 허탈, 음식은 30–35분에 호흡정지가 흔하다. 라텍스·생체 염료는 30–60분 늦게 온다. <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1556–1557">2</a></sup></li>
+<li><strong>외과 환자에서 흔한 원인:</strong> β-lactam·vancomycin 등 항생제, 근이완제, 아편유사제, 조영제, 콜로이드, 프로타민, 수혈(IgA 결핍), 라텍스, 클로르헥시딘. <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1164">1</a></sup><sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1556, ch.150 p.760">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup></li>
+<li><strong>감별:</strong> 다른 쇼크(출혈·패혈증·폐색전·긴장성 기흉, B2), 천식 지속상태, vancomycin 주입 반응(주입 속도 관련), 스콤브로이드 중독, 카르시노이드, 갈색세포종, 비만세포증, 공황. <sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup></li>
+<li><strong>검사:</strong> 트립타제(정상 기저 &lt;1 ng/mL, 정점 <span class="nb">1–2시간</span>, 반감기 <span class="nb">약 2시간</span>이라 <span class="nb">8시간</span> 안에 정상화될 수 있음; WMCC는 <span class="nb">1–6시간</span> 상승으로 적음). 혈장 히스타민은 30–60분에 떨어져 실용성이 낮다. 12유도 심전도, 흉부 X선, 동맥혈가스, 전해질. 트립타제 기준값은 원내 검사실 참고범위를 따른다 <span class="hosp">원내 확인</span>. 소변 methylhistamine은 원인 평가용 보조 검사(응급 검사 아님). <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1558–1559">2</a></sup><sup class="ct"><a href="#ref-3" title="교과서: WMCC 2018 ch.5 p.37">3</a></sup></li>
+<li><strong>혈관부종만 있고 두드러기가 없을 때:</strong> 유전성·후천성 혈관부종을 의심하면 C4, C1 억제제 농도·기능, 필요하면 C1q를 낸다(발작 중 C2·C4 낮음; C1q는 유전형 정상·후천형 낮음). 검사 때문에 기도 처치를 늦추지 않는다. <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1168">1</a></sup></li>
+</ul>
+<h2 class="sec" data-en="Management"><span class="no">5</span>치료: 비수술 / 중재 / 수술</h2>
+<p><strong>시간표(성인)</strong></p>
+<table class="t">
+<thead>
+<tr>
+<th>시간</th>
+<th>할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–1분</td>
+<td>원인 중단 · 도움 호출 · 눕힘 · 산소 · IM epinephrine <span class="nb">0.5 mg</span></td>
+</tr>
+<tr>
+<td>1–5분</td>
+<td>기도 판단(삽관) · IV 2개 · 감시 · 저혈압이면 정질액</td>
+</tr>
+<tr>
+<td>5분</td>
+<td>호전 없으면 IM 반복, 정질액 반복</td>
+</tr>
+<tr>
+<td>10분(IM 2회 뒤)</td>
+<td>불응성 → 숙련자 · 정맥 지속주입 준비 · IM 3번째</td>
+</tr>
+<tr>
+<td>그 뒤</td>
+<td>glucagon(β차단제) · 2차 승압제 · ICU</td>
+</tr>
+<tr>
+<td>안정 뒤</td>
+<td>관찰(권고 12) · 트립타제 · 원인 기록 · 알레르기내과</td>
+</tr>
+</tbody>
+</table>
+<p><strong>외과에서 특히 볼 것</strong></p>
+<ul>
+<li><strong>기도:</strong> 외과적 기도 술기는 B6. 혈관부종으로 입·목이 부으면 일찍 결정한다. <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165">1</a></sup></li>
+<li><strong>수술 중 발생:</strong> 수술 진행 여부는 집도의와 마취과가 정한다. 출혈 조절과 오염 차단만 하고 빨리 끝내는 것도 선택지다. 교과서에 정한 기준은 없다 <span class="hosp">원내 확인</span>.</li>
+<li><strong>경구 원인:</strong> 경구로 들어간 원인은 이상성·지연 반응이 잦다. 활성탄·소르비톨은 일상 처치로 쓰지 않는다(기도 위험, 최신 지침 근거 확인 필요). <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1165">1</a></sup></li>
+</ul>
+<p><strong>재노출 예방(다음 처치 전)</strong></p>
+<ul>
+<li><strong>β-lactam 알레르기:</strong> 반응 종류를 먼저 확인한다. penicillin 즉시형 알레르기여도 cefazolin은 쓸 수 있다(cefazolin 자체 반응·중증 지연형 제외). 상세는 B28·D3. <sup class="ct"><a href="#ref-5" title="스탠포드: SHC Surgical Prophylaxis ABX 2025">5</a></sup><sup class="ct"><a href="#ref-7" title="지침: Khan 2022 약물 알레르기 practice parameter, PMID 36122788">7</a></sup></li>
+<li><strong>조영제 아나필락시스 병력:</strong> 재반응률 <span class="nb">35–60%</span>(2014 교과서의 옛 자료). 다른 영상(초음파·MRI) 또는 다른 조영제를 먼저 생각한다. 응급 전처치 예(교과서): hydrocortisone <span class="nb">200 mg</span> IV 즉시·<span class="nb">4시간</span>마다 + 검사 직전 diphenhydramine <span class="nb">50 mg</span> IV. 원내 영상의학과 프로토콜을 확인하기 전에는 실행 처방으로 쓰지 않는다 <span class="hosp">원내 확인</span>. <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1167–1168">1</a></sup></li>
+<li><strong>역전제:</strong> vitamin K 정맥은 20–30분에 걸쳐 주입(아나필락시스 예방). protamine은 천천히(<span class="nb">5 mg</span>/min 넘지 않음) 주고 과민반응을 감시, 전처치 고려(문서 표 배치상 protamine 칸으로 읽힘, 확인 필요). 상세는 B26. <sup class="ct"><a href="#ref-6" title="스탠포드: Reversal Guidelines for Anticoagulants and Antiplatelets Agents">6</a></sup></li>
+<li><strong>라텍스:</strong> 이분척추, 반복 도뇨·다수 수술, 바나나·키위·아보카도 알레르기는 고위험. 혈청 검사는 민감도 <span class="nb">50–60%</span>라 음성이어도 배제하지 않는다. 수술장·ICU·병실 모두 라텍스 없는 환경을 미리 준비. <sup class="ct"><a href="#ref-2" title="교과서: OTCC2 2016 ch.314 p.1556">2</a></sup><sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1168">1</a></sup></li>
+<li><strong>β차단제:</strong> 재발 위험이 큰 환자에서 끊을지는 담당 교수·심장내과와 개별 결정(교과서와 최신 지침이 다름, 8절). <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1166">1</a></sup><sup class="ct"><a href="#ref-+1" title="지침: AAAAI/ACAAI 2023 초록">+1</a></sup></li>
+<li><strong>ICU 탈감작:</strong> 대체 약이 없고 반응이 덜 중증이면 ICU에서 탈감작을 시도할 수 있다(알레르기내과 주도). <sup class="ct"><a href="#ref-1" title="교과서: IR 2014 ch.140 p.1167">1</a></sup></li>
+</ul>
+<h2 class="sec" data-en="Order Sets"><span class="no">6</span>처방 표 (초안 — 약제부·담당 교수 확인)</h2>
+<table class="t">
+<thead>
+<tr>
+<th>약</th>
+<th>용량·경로</th>
+<th>언제</th>
+<th>주의</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Epinephrine <span class="nb">1 mg</span>/mL</td>
+<td><span class="nb">0.5 mg</span>(<span class="nb">0.5 mL</span>) IM 대퇴, 5분마다 반복</td>
+<td>의심 즉시</td>
+<td>정맥에 원액 금지</td>
+</tr>
+<tr>
+<td>Epinephrine 정맥 지속주입</td>
+<td>주입 펌프, 2 µg/min 시작, MAP ≥65 목표, 10 µg/min 넘으면 담당 교수 재보고</td>
+<td>IM 2회 뒤 불응</td>
+<td>원내 표준 농도 한 가지 <span class="hosp">원내 확인</span>, 동맥관·심전도 연속, 말초 투여 D-9</td>
+</tr>
+<tr>
+<td>Epinephrine 정맥 소량</td>
+<td><span class="nb">0.1 mg</span>/mL(<span class="nb">1 mg</span>을 <span class="nb">10 mL</span>로 희석) <span class="nb">0.5 mL</span> = 50 µg씩 적정</td>
+<td>숙련자 + 연속 감시 + 희석액 세 조건 모두</td>
+<td><span class="nb">1 mg</span>/mL 원액 정맥 금지. WMCC <span class="nb">0.1–0.2 mg</span>은 쓰지 않음. D-2 [대표 결정] 뒤 약제부 확정</td>
+</tr>
+<tr>
+<td>정질액</td>
+<td><span class="nb">500–1000 mL</span> 빠르게, 반복</td>
+<td>저혈압·불응</td>
+<td>콜로이드는 바꿈</td>
+</tr>
+<tr>
+<td>Glucagon</td>
+<td><span class="nb">1–5 mg</span> IV 5분, 이어 5–15 µg/min</td>
+<td>β차단제 복용 불응</td>
+<td>투여 전 흡인기 준비, 의식 저하면 옆으로</td>
+</tr>
+<tr>
+<td>Norepinephrine / vasopressin</td>
+<td>B3 6절 원내 표</td>
+<td>지속주입·수액에도 저혈압</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Salbutamol</td>
+<td><span class="nb">2.5 mg</span> 분무(<span class="nb">0.5%</span> <span class="nb">0.5 mL</span> + 생리식염수 <span class="nb">2.5 mL</span>), 삽관 중 MDI 10–20회 20분마다</td>
+<td>천명 지속</td>
+<td>epinephrine 대신 아님</td>
+</tr>
+<tr>
+<td>H1 항히스타민</td>
+<td>가능하면 진정 적은 경구 H1(약 <span class="hosp">원내 확인</span>). 정맥이 필요하면 chlorphenamine <span class="nb">10 mg</span> IM/천천히 IV(OTCC2 p.1558 그림) 또는 diphenhydramine <span class="nb">25–50 mg</span>(ICU4 p.290); 국내 제형 [원내 확인]</td>
+<td>안정 뒤 피부 증상</td>
+<td>진정이 악화를 가림, 빠른 IV는 저혈압</td>
+</tr>
+<tr>
+<td>Hydrocortisone</td>
+<td><span class="nb">200 mg</span> IV</td>
+<td>불응성·조절 안 된 천식에만</td>
+<td>일상 사용 안 함</td>
+</tr>
+<tr>
+<td>C1 억제제 / icatibant</td>
+<td>20 units/kg IV 10분 / <span class="nb">30 mg</span> SC</td>
+<td>유전성 혈관부종</td>
+<td>보유 [원내 확인]</td>
+</tr>
+<tr>
+<td>- H2 차단제는 초기 치료에 권하지 않아 처방 표에서 뺐다(OTCC2·RCUK). 교과서 용량은 8절 비교에만 둔다.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Monitoring, Reassessment & Escalation"><span class="no">7</span>감시·재평가·연락 기준</h2>
+<table class="t">
+<thead>
+<tr>
+<th>항목</th>
+<th>빈도</th>
+<th>기준값</th>
+<th>할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>혈압·심박·SpO₂·심전도</td>
+<td>처치 중 연속, 안정 뒤 첫 <span class="nb">2시간</span> 15분마다 [원내 확인]</td>
+<td>수축기 &lt;90 또는 MAP &lt;65, SpO₂ &lt;<span class="nb">92%</span></td>
+<td>IM 반복·정질액, 차트 2</td>
+</tr>
+<tr>
+<td>기도</td>
+<td>연속</td>
+<td>협착음·쉰목소리·부종 진행</td>
+<td>⑨ 삽관, 마취과</td>
+</tr>
+<tr>
+<td>IM 횟수</td>
+<td>매회 기록</td>
+<td>2회 뒤 불응</td>
+<td>⑭, SCC 담당 교수(A3 2단계)</td>
+</tr>
+<tr>
+<td>epinephrine 지속주입</td>
+<td>동맥관 연속</td>
+<td>10 µg/min 넘음 또는 30분 안 호전 없음</td>
+<td>A3 3단계, ⑮</td>
+</tr>
+<tr>
+<td>재발</td>
+<td>관찰 기간 내내</td>
+<td>어떤 증상이든 재발</td>
+<td>⑤부터 다시</td>
+</tr>
+<tr>
+<td>트립타제</td>
+<td>즉시·<span class="nb">1–2시간</span>·<span class="nb">24시간</span></td>
+<td>—</td>
+<td>결과는 알레르기내과로</td>
+</tr>
+<tr>
+<td>- "10 µg/min 넘음·30분" 호출 문턱은 이 장의 원내 제안이다 <span class="hosp">원내 확인</span>. 쇼크·저산소·기도 부종이 나빠지면 문턱과 관계없이 바로 부른다. 30분은 처음 호출을 미루는 조건이 아니다.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>- 기준값 출처: MAP 65는 IR의 지속주입 적정 목표(p.1166), SpO₂ &lt;<span class="nb">92%</span>는 OTCC2 그림의 위험 소견(p.1558), 측정 간격 15분은 원내 제안 <span class="hosp">원내 확인</span>.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Evidence Comparison"><span class="no">8</span>근거 비교: 교과서 vs 스탠포드 vs 최신 지침</h2>
+<table class="t wide">
+<thead>
+<tr>
+<th>항목</th>
+<th>교과서(판·쪽)</th>
+<th>스탠포드(문서·연도)</th>
+<th>최신 지침(연도)</th>
+<th>이 장의 선택</th>
+<th>표시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D-1 성인 IM 용량</td>
+<td>IR <span class="nb">0.3–0.5 mg</span> [IR 2014 p.1165–1166] · ICU4 <span class="nb">0.3–0.5 mg</span> [ICU4 2014 p.290] · WMCC <span class="nb">0.3–0.5 mg</span> [WMCC 2018 p.38] · OTCC2 <span class="nb">0.5 mg</span> [OTCC2 2016 p.1557]</td>
+<td>없음</td>
+<td>RCUK 2021 성인 <span class="nb">0.5 mg</span></td>
+<td><span class="nb">0.5 mg</span></td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>D-2 정맥 볼루스</td>
+<td>WMCC <span class="nb">0.1–0.2 mg</span>을 1–2분마다 [WMCC 2018 p.38] · OTCC2 50 µg 적정 [OTCC2 2016 p.1557] · ICU4 5–10 µg 뒤 지속주입 [ICU4 2014 p.292]</td>
+<td>없음</td>
+<td>RCUK 2021: 초기 치료로 IV 쓰지 않음, 수술장 숙련자 예외, 볼루스보다 지속주입</td>
+<td>병동 볼루스 안 함. 수술장·ICU 감시 중 50 µg 단위. WMCC 용량 안 씀</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>D-3 정맥 지속주입</td>
+<td>IR 2–10 µg/min, MAP 65 [IR 2014 p.1166] · WMCC 2–10 µg/min [WMCC 2018 p.38] · ICU4 5–15 µg/min [ICU4 2014 p.291–292]</td>
+<td>없음</td>
+<td>RCUK 2021: IM 2회 뒤 저용량 지속주입(숫자는 RCUK 지침 본문 확인 필요)</td>
+<td>2 µg/min 시작, 보통 ≤10</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>D-4 항히스타민</td>
+<td>WMCC 모두에게 H1+H2 [WMCC 2018 p.38] · IR 임상 평가 뒤 H1+H2 [IR 2014 p.1166] · ICU4 H1+H2 함께 [ICU4 2014 p.290] · OTCC2 H1 유용, H2 초기 비권장 [OTCC2 2016 p.1557]</td>
+<td>프로타민·vitamin K 전처치에만 언급</td>
+<td>RCUK 2021: 초기 응급 처치에 쓰지 않음, 피부 증상에만</td>
+<td>안정 뒤 피부 증상만</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>D-5 스테로이드</td>
+<td>IR hydrocortisone <span class="nb">200 mg</span> 등 q6h <span class="nb">24–48시간</span> [IR 2014 p.1166] · WMCC methylprednisolone <span class="nb">1–2 mg</span>/kg 최대 <span class="nb">4일</span> [WMCC 2018 p.37] · OTCC2 효과 근거 제한 [OTCC2 2016 p.1557] · ICU4 근거 없음 [ICU4 2014 p.291]</td>
+<td>같음(전처치만)</td>
+<td>RCUK 2021: 일상 사용 반대, 불응성·천식에 3차</td>
+<td>불응성·천식에만 hydrocortisone <span class="nb">200 mg</span></td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>D-6 관찰 시간·이상성 반응</td>
+<td>최대 <span class="nb">20%</span>, <span class="nb">1–8시간</span>(최대 72) [WMCC 2018 p.37] · <span class="nb">20%</span> [IR 2014 p.1165] [OTCC2 2016 p.1559] · 최소 관찰 시간 없음</td>
+<td>없음</td>
+<td>RCUK 2021: <span class="nb">약 4.6%</span>, <span class="nb">2시간</span>/<span class="nb">6시간</span>/<span class="nb">12시간</span> 단계</td>
+<td>RCUK 단계를 입원 환자에 맞춤</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>D-7 첫 수액량</td>
+<td>OTCC2 <span class="nb">500–1000 mL</span> [OTCC2 2016 p.1557] · ICU4 1–2 L(<span class="nb">20 mL</span>/kg) 첫 5분 [ICU4 2014 p.292] · WMCC 1–2 L 빠르게 [WMCC 2018 p.38]</td>
+<td>없음</td>
+<td>RCUK 2021: 불응성은 혈압과 관계없이 정질액 볼루스(<span class="nb">500–1000 mL</span> 연구 인용)</td>
+<td><span class="nb">500–1000 mL</span> 빠르게, 중증 쇼크는 바로 반복하며 누적량 기록</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>D-<span class="nb">8 g</span>lucagon</td>
+<td>IR·ICU4 <span class="nb">1–5 mg</span> IV 뒤 5–15 µg/min [IR 2014 p.1166] [ICU4 2014 p.290] · WMCC <span class="nb">1–2 mg</span> IV/IM 5분마다 [WMCC 2018 p.38]</td>
+<td>없음</td>
+<td>이 장에서 원문 확인한 최신 지침 없음</td>
+<td><span class="nb">1–5 mg</span> 5분 IV 뒤 5–15 µg/min</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>IM 반복 간격</td>
+<td>IR 본문 5–15분·표 1–5분 최대 3회 [IR 2014 p.1165–1166] · ICU4·WMCC·OTCC2 5분</td>
+<td>없음</td>
+<td>RCUK 2021 5분</td>
+<td>5분</td>
+<td>교과서 간 차이(IR), 5분 채택</td>
+</tr>
+<tr>
+<td>D-9 지속주입 경로</td>
+<td>IR: 펌프로 중심정맥관 [IR 2014 p.1166] · WMCC·ICU4·OTCC2 경로 언급 없음</td>
+<td>없음</td>
+<td>RCUK 2021 근거 갱신: 경로 언급 없음(지침 본문 확인 필요)</td>
+<td>중심정맥관이 없으면 말초로 시작하고 중심정맥관을 곧 넣는 안(말초 승압제 원내 기준 D5에 따름 <span class="hosp">원내 확인</span>)</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>β차단제</td>
+<td>피하라 [IR 2014 p.1166]</td>
+<td>없음</td>
+<td>AAAAI/ACAAI 2023 초록: 대부분 끊는 위험이 더 큼</td>
+<td>개별 결정(5절)</td>
+<td>차이 기록</td>
+</tr>
+<tr>
+<td>penicillin 알레르기와 cephalosporin</td>
+<td>IR: 피부검사 없으면 탈감작 [IR 2014 p.1167] · OTCC2: 1세대 교차반응 증가 [OTCC2 2016 p.1556]</td>
+<td>SHC Surgical Prophylaxis 2025: cefazolin 사용 가능</td>
+<td>Khan 2022: penicillin 아나필락시스여도 cefazolin 일상 투여 가능</td>
+<td>스탠포드·Khan 2022(B28·D3로 넘김)</td>
+<td>교과서 낡음</td>
+</tr>
+<tr>
+<td>지속주입 희석 농도</td>
+<td>IR <span class="nb">1 mg</span>/<span class="nb">500 mL</span> = 2 µg/mL [IR 2014 p.1166] · WMCC <span class="nb">1 mg</span>/<span class="nb">250 mL</span> = 4 µg/mL [WMCC 2018 p.38] · ICU4 <span class="nb">1 mg</span>/<span class="nb">100 mL</span> = 10 µg/mL [ICU4 2014 p.291–292]</td>
+<td>없음</td>
+<td>—</td>
+<td>원내 표준 한 가지만 씀 [원내 확인]</td>
+<td>차이 기록</td>
+</tr>
+<tr>
+<td>경구 원인 제거</td>
+<td>IR: 활성탄·소르비톨 언급 [IR 2014 p.1165]</td>
+<td>없음</td>
+<td>확인 필요</td>
+<td>일상 처치로 안 씀(기도 위험)</td>
+<td>차이 기록</td>
+</tr>
+<tr>
+<td>지혈대</td>
+<td>IR 표: 주사·쏘임 부위 위에 지혈대 [IR 2014 p.1166]</td>
+<td>없음</td>
+<td>다른 교과서·RCUK 2021에 없음</td>
+<td>쓰지 않음</td>
+<td>—</td>
+</tr>
+<tr>
+<td>스테로이드·H1 기간(퇴원)</td>
+<td>OTCC2: ERC 2010은 <span class="nb">3일</span> 경구 고려 [OTCC2 2016 p.1559]</td>
+<td>없음</td>
+<td>RCUK 2021: 일상 사용 반대</td>
+<td>일상 처방 안 함</td>
+<td>권고 10</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="Institutional Verification"><span class="no">9</span><span class="hosp">원내 확인</span> 항목</h2>
+<table class="t">
+<thead>
+<tr>
+<th>확인 항목</th>
+<th>담당 부서</th>
+<th>배포 차단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>병동 아나필락시스 키트(epinephrine <span class="nb">1 mg</span>/mL 앰플·주사기) 위치와 신속대응팀 호출 경로</td>
+<td>간호부</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>epinephrine 정맥 지속주입 표준 희석 농도와 말초 사용 허용(D5)</td>
+<td>약제부</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>트립타제 검사 가능 여부, 채혈 용기, 결과 소요 시간</td>
+<td>진단검사의학과</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>glucagon, C1 억제제, icatibant 보유 여부</td>
+<td>약제부</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>H1 항히스타민 정맥 제형(chlorphenamine 등)과 H2 차단제 국내 공급</td>
+<td>약제부</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>원내 기도팀 구성과 야간 호출</td>
+<td>마취통증의학과</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>수술 중 아나필락시스 때 수술 진행 여부를 정하는 절차(마취과·외과)</td>
+<td>마취통증의학과·외과</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>약물이상반응 보고와 EMR 알레르기 등록 방식</td>
+<td>약제부</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>알레르기내과 의뢰 경로</td>
+<td>알레르기내과</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>조영제 반응 전처치 원내 프로토콜(영상의학과)</td>
+<td>영상의학과</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>라텍스 없는 수술장·병실 준비 절차</td>
+<td>간호부</td>
+<td>[대표 결정]</td>
+</tr>
+<tr>
+<td>안정 뒤 활력징후 측정 간격과 지속주입 호출 문턱(7절)</td>
+<td>외과(ACS팀)</td>
+<td>[대표 결정]</td>
+</tr>
+</tbody>
+</table>
+<h2 class="sec" data-en="References"><span class="no">10</span>참고문헌</h2>
+<h3>(가) 교과서 — 책, 판, 연도, 장, PDF 쪽</h3>
+<ul class="refl">
+<li id="ref-1"><b class="rn2">1</b>IR: Irwin &amp; Rippe's Manual of Intensive Care Medicine, 6판, 2014. ch.140 Anaphylaxis, PDF p.1163–1170. ch.107 Shock: An Overview, PDF p.934–943(분포성 쇼크 분류만 참고).<span class="used">본문에서 쓴 곳: ch.140 p.1163–1169</span></li>
+<li id="ref-2"><b class="rn2">2</b>OTCC2: Oxford Textbook of Critical Care, 2판, 2016. ch.314 Pathophysiology and management of anaphylaxis in the critically ill, PDF p.1555–1559. ch.150 Diagnosis and management of shock, PDF p.759–761(발췌 범위; 인용은 p.760).<span class="used">본문에서 쓴 곳: ch.314 p.1555–1559 · ch.150 p.760</span></li>
+<li id="ref-3"><b class="rn2">3</b>WMCC: The Washington Manual of Critical Care, 3판, 2018. ch.5 Anaphylactic Shock, PDF p.37–39(Algorithm 5.1은 p.38 그림에서 직접 읽음).<span class="used">본문에서 쓴 곳: ch.5 p.37–39</span></li>
+<li id="ref-4"><b class="rn2">4</b>ICU4: Marino's The ICU Book, 4판, 2014. ch.14 Inflammatory Shock Syndromes, PDF p.289–292.<span class="used">본문에서 쓴 곳: ch.14 p.289–292</span></li>
+</ul>
+<h3>(나) 스탠포드 원내 문서 — 문서명, 검토일</h3>
+<ul class="refl">
+<li id="ref-5"><b class="rn2">5</b>SHC Surgical Prophylaxis ABX Guideline (2025-06-20 받음): cefazolin과 penicillin 즉시형 알레르기.</li>
+
+
+<li id="ref-6"><b class="rn2">6</b>Reversal Guidelines for Anticoagulants and Antiplatelets Agents: vitamin K 정맥 20–30분 주입, protamine 천천히·과민반응 감시.</li>
+
+</ul>
+<h3>(다) 학회 지침·논문</h3>
+<ul class="refl">
+<li id="ref-7"><b class="rn2">7</b>지금 장이 신규라 옮길 검증 서지는 없다. B16(→B28) v0.1의 검증 서지 1건을 함께 쓴다.
+1. Dodd A, Hughes A, Sargant N, Whyte AF, Soar J, Turner PJ. Evidence update for the treatment of anaphylaxis. Resuscitation 2021;163:86-96. PMID 33895231. doi:10.1016/j.resuscitation.2021.04.010. <span class="nb">[원문(PMC) 확인 — RCUK 2021 지침의 근거 문서. RCUK 지침 본문 자체는 서지 확인 필요]</span>
+2. Golden DBK, et al. Anaphylaxis: A 2023 practice parameter update. Ann Allergy Asthma Immunol 2024;132:124-176. PMID 38108678. doi:10.1016/j.anai.2023.09.015. [초록만 확인 — 본문 숫자 확인 필요]
+3. Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333(끝 쪽 확인 필요). PMID 36122788. <span class="nb">[원문 evidence/PDF, B16 v0.1에서 인용]</span>
+4. Muraro A, et al. EAACI guidelines: Anaphylaxis (2021 update). Allergy 2022;77:357(끝 쪽 확인 필요). PMID 34343358. [서지 확인 필요 — 본문 미확인]<span class="used">본문에서 쓴 곳: evidence update · 표 4 · (불응성은 혈압과 관계없이 볼루스) · 근거 갱신 · (2회 뒤 지속주입, 강한 권고) · 표 5</span></li>
+</ul>
+<h3>(라) 국내 법령·고시·급여 기준</h3>
+<ul class="refl">
+<li class="plain">약물이상반응 보고(의약품 부작용 보고)와 원내 절차 <span class="hosp">원내 확인</span>. 이 장에서 원문을 확인한 국내 기준은 없다.</li>
+</ul><h3>(마) 더 읽을거리 — 본문 번호는 없지만 배경으로 참고한 자료</h3><ul class="refl further"><li class="nocite">SHC Sepsis ABX Guide (2025-06-20 받음): 고위험 β-lactam 알레르기 정의(혈관부종·아나필락시스·천명·후두부종·저혈압 등).</li><li class="nocite">Sepsis Antimicrobial Guideline: 즉시형 과민반응 이력이면 aztreonam 대체(ceftazidime 반응 제외).</li><li class="nocite">아나필락시스 치료 프로토콜: 해당 자료 없음.</li></ul><div class="refx"><b>참고문헌 보완 필요</b> — 본문에는 있는데 위 목록에서 짝을 못 찾은 출처<ul class="refl"><li id="ref-+1"><b class="rn2">+1</b>지침: AAAAI/ACAAI 2023<span class="used">본문에서 쓴 곳: 초록(수술 중 아나필락시스 뒤 재마취는 검사 결과로 공동 결정) · 초록</span></li></ul></div></main>
+<section class="app"><div class="app-h">장 정보</div><h2 data-en="Document Information">문서 정보</h2>
+<ul>
+<li>근거 기준일: 2026-12-20. 주요 근거: 교과서 IR 2014 ch.140, OTCC2 2016 ch.314·ch.150, WMCC 2018 ch.5, ICU4 2014 ch.14 · 지침 RCUK 2021 근거 갱신(원문 확인), AAAAI/ACAAI 2023(초록 확인).</li>
+<li>스탠포드 원내 문서에는 아나필락시스 치료 프로토콜이 없다. 알레르기 관련 항생제 선택과 역전제 투여 주의만 있다(8절).</li>
+</ul>
+<aside class="note">
+<p>초안 v0.4 · 근거 순위 교과서 → 스탠포드 → 지침 · 처방·용량은 초안(약제부·담당 교수 확인) · 개별 환자는 담당 의사 판단이 우선한다.</p>
+</aside>
+<h2 data-en="Revision History">개정 기록</h2>
+<ul>
+<li>2026-12-20 원점 검토 v0.4 초안(근거·프로토콜 연구원 역할, Claude): 원본 신규. 변경표 notes/원점검토/B4_변경표.md</li>
+<li>2026-12-20 Codex 반론 검증 반영(인용 검증·검토 연구원 역할, Claude): 차트 진입·심정지 탈출·중복 투여 방지·안정 확인 분기, 지속주입 펌프·농도 정리, IV 50 µg 희석법, D-9 추가. 검증기록 notes/원점검토/B4_검증기록.md</li>
+<li>2026-12-20 차트 규칙 v2로 차트 재구성(내용 변경 없음)(진료흐름 차트 편집자, Claude): 차트 1 상황 고르기+차트 2·3 상황별 구조 확인, 상자 글·분기·폭 점검 통과</li>
+<li>2026-12-21 군더더기 정리(내용 변경 없음)</li>
+</ul></section>
+<nav class="top bot"><a href="index.html#B">B. SCC 중환자 · 목차</a><span class="pn"><a href="B3.html">← B3</a><a href="B5.html">B5 →</a></span></nav>
+
+
+<div class="flowzoom" id="fz"><button class="x" onclick="document.getElementById('fz').classList.remove('on');document.body.style.overflow=''">닫기 ✕</button></div>
+<script>/* 폰: 흐름도는 화면 폭에 맞춰 한눈에, 누르면 전체 화면(두 손가락 확대) */
+(function(){var fz=document.getElementById('fz');
+document.querySelectorAll('.flow').forEach(function(f){f.addEventListener('click',function(e){
+ if(innerWidth>700)return;if(window.__cardNodeAt&&window.__cardNodeAt(e,f))return;var v=f.querySelector('svg');if(!v)return;var c=v.cloneNode(true);var b=v.viewBox&&v.viewBox.baseVal;
+ c.removeAttribute('style');c.style.width=(b?b.width*0.85:900)+'px';c.style.maxWidth='none';c.style.height='auto';
+ var old=fz.querySelector('svg');if(old)old.remove();fz.appendChild(c);fz.classList.add('on');document.body.style.overflow='hidden';
+ fz.scrollTop=0;fz.scrollLeft=0;var n=c.querySelector('g.node');if(n){var r=n.getBoundingClientRect(),cr=c.getBoundingClientRect();fz.scrollLeft=Math.max(0,r.left-cr.left+r.width/2-innerWidth/2);}});});})();
+</script><div id="chap-toc" hidden><div class="pt">A. 운영 체계</div><a href="A1.html"><b>A1</b> ACS 구조·역할·closed ICU·당직 범위</a><a href="A2.html"><b>A2</b> 회진·인계·회진 양식·ICU 기본 처방 세트</a><a href="A3.html"><b>A3</b> 연락 기준·연락 체계·조기 경고</a><a href="A4.html"><b>A4</b> 중환자실 입실·퇴실·병동 전동</a><a href="A5.html"><b>A5</b> 치료 목표 대화·연명의료·수술 전후 완화의료</a><a href="A6.html"><b>A6</b> 사망 확인·뇌사 판정·장기기증 연계</a><a href="A7.html"><b>A7</b> 억제대(신체보호대)·중환자실 밖 이동(검사·시술·수술실·실외 동행)</a><a href="A8.html"><b>A8</b> 외상 초기 대응·협진·전원</a><div class="pt">B. SCC 중환자</div><a href="B1.html"><b>B1</b> 심정지 · 수술 후 가역 원인(재개복·재개흉 판단) · ROSC 후 관리</a><a href="B2.html"><b>B2</b> 수술 후 급성 악화·쇼크 감별 (저혈량·심인성·폐쇄성·분포성)</a><a href="B3.html"><b>B3</b> 패혈증·패혈성 쇼크 첫 6시간 (선별 → 1시간 묶음 → 수액·승압제·스테로이드)</a><a href="B4.html"><b>B4</b> 아나필락시스</a><a href="B5.html"><b>B5</b> 대량 출혈·대량수혈 프로토콜(MTP)</a><a href="B5b.html"><b>B5b</b> 수혈 역치·혈액 보존·급성 수혈 반응(TRALI·TACO·용혈)</a><a href="B6.html"><b>B6</b> 응급 기도·어려운 기도·외과적 기도</a><a href="B6b.html"><b>B6b</b> 기관절개관 응급(막힘·빠짐·출혈)</a><a href="B7.html"><b>B7</b> 급성 호흡부전·산소치료·HFNC·NIV·첫 인공호흡기 설정</a><a href="B8.html"><b>B8</b> ARDS 관리</a><a href="B9.html"><b>B9</b> 인공호흡 중 급변: 갑작스러운 저산소·고기도압(DOPE)</a><a href="B10.html"><b>B10</b> 인공호흡기 이탈·SBT·발관·발관 실패</a><a href="B11.html"><b>B11</b> 기흉·혈흉·농흉, 흉관 관리</a><a href="B12.html"><b>B12</b> 급성 폐색전증</a><a href="B13.html"><b>B13</b> ECMO 의뢰·이송</a><a href="B14.html"><b>B14</b> 수술 후 부정맥(심방세동 중심)</a><a href="B15.html"><b>B15</b> 수술 후 심근손상(MINS)·급성관동맥증후군·심인성 쇼크 연결</a><a href="B15b.html"><b>B15b</b> 고혈압 응급</a><a href="B16.html"><b>B16</b> 급성 의식저하·수술 후 뇌졸중(혈전제거술 호출 기준)·경련 첫 대응</a><a href="B17.html"><b>B17</b> 진정·통증·섬망(PADIS)·조기 재활·알코올 금단</a><a href="B18.html"><b>B18</b> 중증 외상성 뇌손상·ICP</a><a href="B19.html"><b>B19</b> AKI·RRT</a><a href="B20.html"><b>B20</b> 위험한 전해질 이상(고칼륨·저나트륨·칼슘·마그네슘·인)</a><a href="B20b.html"><b>B20b</b> 산염기 장애</a><a href="B21.html"><b>B21</b> 혈당 관리(TPN 고혈당 포함)·DKA/HHS</a><a href="B22.html"><b>B22</b> 부신 위기·스테로이드 보충 (갑상선 응급은 호출 카드)</a><a href="B23.html"><b>B23</b> 영양(경장·정맥)</a><div class="pt">C. EGS 응급수술</div><a href="C1.html"><b>C1</b> 급성 복증 평가·영상·진단적 복강경</a><a href="C2.html"><b>C2</b> 응급수술 공통 경로 (결정 → 준비 → 수술실 → 수술 후 병상)</a><a href="C3.html"><b>C3</b> 복강내 감염: 원천 조절·경피 배액·항생제 기간</a><a href="C4.html"><b>C4</b> 복부구획증후군(ACS)·복강내고혈압(IAH)</a><a href="C5.html"><b>C5</b> 손상통제수술·개방복부 (비외상 응급외과)</a><a href="C6.html"><b>C6</b> 장피누공·장대기누공</a><a href="C7.html"><b>C7</b> 수술 후 출혈·재수술 판단(가성동맥류 포함)</a><a href="C8.html"><b>C8</b> 문합부 누출·수술 후 복강내 농양</a><a href="C9.html"><b>C9</b> 담즙 누출·담관 손상</a><a href="C10.html"><b>C10</b> 췌장루·췌장 수술 후 합병증</a><a href="C11.html"><b>C11</b> 복강경·내시경 시술 후 의인성 손상, 근막 열개</a><a href="C11b.html"><b>C11b</b> 수술 부위 감염(SSI) 진단과 처치</a><a href="C12.html"><b>C12</b> 식도 천공 (흉부외과와 경계 명시)</a><a href="C13.html"><b>C13</b> 감돈 식도열공탈장·위염전</a><a href="C14.html"><b>C14</b> 천공성 소화성궤양</a><a href="C15.html"><b>C15</b> 상부 위장관 출혈: 외과 구제</a><a href="C16.html"><b>C16</b> 하부·소장 위장관 출혈: 외과 구제</a><a href="C17.html"><b>C17</b> 급성 담낭염 (PTGBD·안전한 절제·ICG)</a><a href="C18.html"><b>C18</b> 급성 담관염·총담관결석(ERCP·PTBD)</a><a href="C19.html"><b>C19</b> 급성 췌장염 초기 관리</a><a href="C20.html"><b>C20</b> 괴사성 췌장염·중재 결정</a><a href="C21.html"><b>C21</b> 간농양 (화농성·아메바성, 포충낭 감별) [권장]</a><a href="C22.html"><b>C22</b> 유착성 소장폐색·소장 염전·장중첩증·담석 장폐색</a><a href="C23.html"><b>C23</b> 소장 천공 (이물 천공 포함)</a><a href="C24.html"><b>C24</b> 염증성 장질환 외과 응급</a><a href="C25.html"><b>C25</b> 급성 장간막 허혈 (동맥 색전·혈전, NOMI, 장간막정맥 혈전)</a><a href="C26.html"><b>C26</b> 급성 충수염</a><a href="C27.html"><b>C27</b> 급성 게실염</a><a href="C28.html"><b>C28</b> 기계적 대장 폐색·결장 염전</a><a href="C29.html"><b>C29</b> 급성 가성 대장폐색(Ogilvie 증후군, ACPO)</a><a href="C30.html"><b>C30</b> 허혈성 대장염</a><a href="C31.html"><b>C31</b> 항문직장 응급: 항문주위 농양·치핵 응급·항문 출혈·직장 이물</a><a href="C32.html"><b>C32</b> 감돈·교액 탈장 (+ 복직근초 혈종)</a><a href="C33.html"><b>C33</b> 괴사성 연조직 감염 (NSTI: 괴사성 근막염·근괴사·Fournier 괴저·가스 괴저)</a><a href="C34.html"><b>C34</b> 일반 피부·연조직 감염(봉와직염·단독·피부 농양·화농성 근염) + 유방 감염·유방 농양</a><a href="C35.html"><b>C35</b> 고령·노쇠 환자 응급수술 — 평가, 위험 설명, 수술·비수술·완화 결정, 수술 후 고령 관리</a><a href="C36.html"><b>C36</b> 혈액질환·면역저하·이식 환자 응급수술 (+ 호중구감소성 장염)</a><a href="C37.html"><b>C37</b> 비만대사수술 후 응급 합병증</a><a href="C38.html"><b>C38</b> 임신부의 비산과 응급수술</a><a href="C39.html"><b>C39</b> 복막투석 환자의 복막염 vs 장천공</a></div><style>
+/* PC 넓은 화면: 왼쪽에 목차를 고정, 오른쪽은 본문 */
+.side{display:none}
+@media screen and (min-width:1200px){
+  html.sd{background:#fff}
+  html.sd body{margin:0 0 0 calc((300px + max(0px, (100vw - 300px - 1000px) / 2)) / 1.32);width:min(calc(1000px / 1.32), calc((100vw - 300px) / 1.32));max-width:none;box-sizing:border-box;padding:6mm 10mm 18mm;box-shadow:none}
+  html.sd .side{display:block;position:fixed;top:0;left:0;bottom:0;width:300px;zoom:calc(1 / 1.32);overflow-y:auto;
+    background:#f7f9fa;border-right:1px solid #dde3e8;padding:18px 14px 30px 18px;box-sizing:border-box;
+    font:400 13.5px/1.45 "Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;color:#3d4650}
+  html.sd .side .sc{font:800 22px/1.1 "Noto Sans KR",sans-serif;color:var(--ac)}
+  html.sd .side .st{font-weight:700;color:#1d1d1f;margin:4px 0 12px;font-size:14px}
+  html.sd .side a{color:inherit;text-decoration:none;display:block;border-radius:5px;padding:3px 8px}
+  html.sd .side a:hover{background:#e9eef2}
+  html.sd .side ol{list-style:none;margin:0;padding:0}
+  html.sd .side li.h2>a{font-weight:700;color:#1d1d1f;margin-top:4px}
+  html.sd .side li.h2>a b{display:inline-block;min-width:1.6em;color:var(--ac)}
+  html.sd .side li.h3>a{padding-left:30px;font-size:12.5px;color:#5b6470}
+  html.sd .side a.on{background:#e1edf0;color:var(--ac)!important}
+  html.sd .side .nv{margin-top:16px;padding-top:10px;border-top:1px solid #dde3e8;display:flex;flex-wrap:wrap;gap:4px}
+  html.sd .side .nv a{font-weight:600;color:var(--ac)}
+  html.sd .side details{margin-top:10px;border-top:1px solid #dde3e8;padding-top:8px}
+  html.sd .side summary{cursor:pointer;font-weight:700;color:var(--ac);padding:3px 8px}
+  html.sd .side details a{font-size:12.5px;padding:2px 8px}
+  html.sd .side details a.cur{background:#e1edf0;font-weight:700}
+  html.sd .side details .pt{font-weight:700;color:#1d1d1f;margin:8px 8px 2px;font-size:12.5px}
+  html.sd nav.top{display:none}
+  html.sd .flow svg{width:auto!important;max-width:100%!important;height:auto!important;display:block;margin:0 auto}
+  html.sd h2,html.sd h3{scroll-margin-top:12px}
+}
+</style>
+<script>/* PC(폭 1200px 이상): 왼쪽 목차 */
+(function(){
+var b=document.body,H=document.documentElement;
+var hs=[].slice.call(document.querySelectorAll('main h2, main h3, section.app h2'));if(!hs.length)return;
+var code=(document.querySelector('.opener .num')||{}).textContent||'',title=(document.querySelector('.opener h1')||{}).textContent||'';
+var nav=document.querySelector('nav.top');
+var s='<div class="sc">'+code+'</div><div class="st">'+title+'</div><ol>';
+hs.forEach(function(h,i){if(!h.id)h.id='s'+i;var no=h.querySelector('.no'),t=h.textContent;
+ if(h.tagName=='H2'){var n=no?no.textContent:'';t=no?t.replace(n,''):t;s+='<li class="h2"><a href="#'+h.id+'"><b>'+n+'</b>'+t+'</a></li>'}
+ else s+='<li class="h3"><a href="#'+h.id+'">'+t+'</a></li>'});
+s+='</ol>';
+if(nav)s+='<div class="nv">'+nav.innerHTML.replace(/<span class="pn">|<\/span>/g,'')+'</div>';
+var all=document.getElementById('chap-toc');if(all){s+='<details><summary>다른 장 보기</summary>'+all.innerHTML.replace('href="'+code+'.html"','class="cur" href="'+code+'.html"')+'</details>';all.remove()}
+var d=document.createElement('aside');d.className='side';d.innerHTML=s;b.insertBefore(d,b.firstChild);H.classList.add('sd');
+var links={};d.querySelectorAll('ol a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+function spy(){var cur=null;for(var i=0;i<hs.length;i++){if(hs[i].getBoundingClientRect().top<120)cur=hs[i];else break}
+ d.querySelectorAll('a.on').forEach(function(a){a.classList.remove('on')});var a=cur&&links[cur.id];
+ if(a){a.classList.add('on');var r=a.getBoundingClientRect();if(r.top<60||r.bottom>innerHeight-40)a.scrollIntoView({block:'center'})}}
+var tk;addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(function(){tk=0;spy()})},{passive:true});spy();
+})();
+</script>
+<div id="cdrawer"><div class="hd"><b id="cdt"></b><button id="cdp">◀ 이전</button><button id="cdn">다음 ▶</button><button class="x" id="cdx">닫기 ✕</button></div><div class="bd" id="cdb"></div></div>
+<script>
+(function(){
+var RE=/[\u2460-\u2473\u3251-\u325F\u32B1-\u32BF]/;
+var G={},C={};/* G[번호]=[행], C['차트:번호']=[행] */
+document.querySelectorAll('tr.cardrow').forEach(function(r){(r.dataset.syms||'').split(',').forEach(function(s){if(!s)return;
+  var k=r.dataset.chart?r.dataset.chart+':'+s:s,M=r.dataset.chart?C:G;(M[k]=M[k]||[]).push(r);});});
+var flows=[].slice.call(document.querySelectorAll('.flow'));
+var dr=document.getElementById('cdrawer'),bd=document.getElementById('cdb'),tt=document.getElementById('cdt');
+function fixZoom(){var z=parseFloat(getComputedStyle(document.body).zoom)||1;dr.style.zoom=(1/z);}
+function chartNo(svg){var real=svg&&svg.id?document.querySelector('.flow svg#'+svg.id):svg;var f=real&&real.closest('.flow');return f?flows.indexOf(f)+1:0;}
+function rowsFor(svg,s){var n=chartNo(svg);return C[n+':'+s]||G[s]||null;}
+function symOf(g){var l=g.querySelector('.nodeLabel, foreignObject, text');var s=(l?l.textContent:g.textContent).trim();
+  var m=s.match(RE);return (m&&s.indexOf(m[0])<3)?m[0]:null;}
+function nodesOf(svg){var out=[];svg.querySelectorAll('g.node').forEach(function(g){var s=symOf(g);if(s&&rowsFor(svg,s)&&out.indexOf(s)<0)out.push(s);});return out;}
+var cur=null,list=[],curSvg=null;
+function mark(svg,s){document.querySelectorAll('g.node.on').forEach(function(g){g.classList.remove('on');});if(!s)return;
+  var ids=svg&&svg.id;document.querySelectorAll('svg').forEach(function(v){if(v===svg||(ids&&v.id===ids))v.querySelectorAll('g.node').forEach(function(g){if(symOf(g)===s)g.classList.add('on');});});}
+function render(){bd.innerHTML='';var seen=[];list.forEach(function(s){rowsFor(curSvg,s).forEach(function(r){if(seen.indexOf(r)>=0)return;seen.push(r);
+  var d=document.createElement('div');d.className='cd'+(s===cur?' on':'');d.innerHTML='<span class="n">'+r.cells[0].innerHTML+'</span>'+r.cells[1].innerHTML;
+  d.onclick=function(){if(s!==cur)open(curSvg,s);};bd.appendChild(d);});});
+  var on=bd.querySelector('.cd.on');if(on)on.scrollIntoView({block:'nearest'});
+  var k=list.indexOf(cur);document.getElementById('cdp').disabled=k<=0;document.getElementById('cdn').disabled=k>=list.length-1;}
+function open(svg,s){fixZoom();curSvg=svg;list=nodesOf(svg);cur=s;tt.textContent='카드 '+s;dr.classList.add('on');document.documentElement.classList.add('cdopen');render();mark(svg,s);}
+function step(d){var k=list.indexOf(cur)+d;if(k>=0&&k<list.length)open(curSvg,list[k]);}
+function close(){dr.classList.remove('on');document.documentElement.classList.remove('cdopen');mark(null,null);}
+document.getElementById('cdp').onclick=function(){step(-1)};document.getElementById('cdn').onclick=function(){step(1)};document.getElementById('cdx').onclick=close;
+document.addEventListener('keydown',function(e){if(!dr.classList.contains('on'))return;if(e.key==='Escape')close();
+  if(e.key==='ArrowRight'||e.key==='ArrowDown'){step(1);e.preventDefault();}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){step(-1);e.preventDefault();}});
+function findNode(e,root){var g=e.target&&e.target.closest?e.target.closest('g.node'):null;if(g)return g;
+  var x=e.clientX,y=e.clientY,hit=null;root.querySelectorAll('g.node').forEach(function(n){var r=n.getBoundingClientRect();
+  if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom)hit=n;});return hit;}
+/* 상자를 누르면 크게 보기는 열지 않는다. '→ 차트 N' 상자는 그 차트로 이동, 카드가 있으면 카드 */
+window.__cardNodeAt=function(e,root){return findNode(e,root);};
+function jumpOf(g){var s=(g.textContent||'').replace(/\s+/g,' ').trim();var m=s.match(/^[^가-힣A-Za-z0-9]{0,4}→\s*차트\s*(\d+)/);return m?+m[1]:0;}
+function goChart(n){var f=flows[n-1];if(!f)return;var fz=document.getElementById('fz');if(fz)fz.classList.remove('on');close();
+  var tg=f,p=f.previousElementSibling,k=0;while(p&&k<3){if((p.textContent||'').indexOf('차트 '+n)>=0){tg=p;break;}p=p.previousElementSibling;k++;}
+  var y=tg.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:'smooth'});}
+function hook(root){root.addEventListener('click',function(e){var g=findNode(e,root);if(!g)return;
+  e.stopPropagation();e.stopImmediatePropagation();e.preventDefault();
+  var j=jumpOf(g);if(j){goChart(j);return;}
+  var svg=g.ownerSVGElement||g.closest('svg'),s=symOf(g);if(s&&rowsFor(svg,s))open(svg,s);},true);}
+var any=false;
+flows.forEach(function(f){var sv=f.querySelector('svg');if(!sv)return;var n=0;sv.querySelectorAll('g.node').forEach(function(g){var s=symOf(g);if(s&&rowsFor(sv,s)){g.classList.add('hascard');n++;}});
+  [].forEach.call(sv.querySelectorAll('g.node'),function(g){if(jumpOf(g)){g.classList.add('hascard');g.style.cursor='pointer';}});
+  any=true;hook(f);if(!n)return;var h=document.createElement('div');h.className='cardhint';h.textContent=innerWidth>700?'상자를 누르면 그 상자의 카드가 열립니다':'상자 = 카드 · 빈 곳 = 크게 보기';f.parentNode.insertBefore(h,f);});
+var fz=document.getElementById('fz');if(fz&&any)hook(fz);
+addEventListener('beforeprint',function(){document.querySelectorAll('details.allcards').forEach(function(d){d.open=true;});});
+})();
+</script><div id="pwa-up" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:80;background:#0e5e6f;color:#fff;
+font:600 14px/1.4 sans-serif;padding:10px 16px;border-radius:22px;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer;zoom:1">새 판이 있습니다 · 눌러서 다시 열기</div>
+<script>
+(function(){if(!('serviceWorker' in navigator)||location.protocol!=='https:'&&location.hostname!=='127.0.0.1'&&location.hostname!=='localhost')return;
+var up=document.getElementById('pwa-up');
+navigator.serviceWorker.register('sw.js').then(function(reg){
+ function show(){var z=parseFloat(getComputedStyle(document.body).zoom)||1;up.style.zoom=1/z;up.style.display='block';}
+ if(reg.waiting&&navigator.serviceWorker.controller)show();
+ reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;w.addEventListener('statechange',function(){
+  if(w.state==='installed'&&navigator.serviceWorker.controller)show();});});
+ up.onclick=function(){if(reg.waiting)reg.waiting.postMessage('skip');else location.reload();};
+});
+var done=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(done)return;done=true;location.reload();});
+})();
+</script></body></html>
